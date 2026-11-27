@@ -50,7 +50,7 @@ export const SITE_CONFIG = {
       "Hello DPS Gaming Hub! I want to rent a 43\" Smart TV (₹1,499 for 1 day / ₹999/day for 10+ days). Please share availability and delivery details for my location.",
     whatsappLoungeMessage:
       "Hello DPS Gaming Hub! I want to pre-book a 24/7 PS5 station at the Korani lounge.",
-    email: "gaming@digitalproductsolutions.in",
+    email: "hello@digitalproductsolutions.in",
     instagram: "@dpsgaminghub",
     instagramUrl: "https://www.instagram.com/dpsgaminghub/",
     facebookUrl: "https://facebook.com/dpsgaminghub",
