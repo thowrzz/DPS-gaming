@@ -30,6 +30,18 @@ const GALLERY_IMAGES = [
     aspect: "col-span-2 row-span-2",
   },
   {
+    title: "Grand Theft Auto V (GTA 5) on PS5",
+    category: "Free Included Game",
+    src: "/games/gtav.png",
+    aspect: "col-span-1 row-span-1",
+  },
+  {
+    title: "Grand Theft Auto VI (GTA 6) Next-Gen",
+    category: "Premium Title",
+    src: "/games/gta6.png",
+    aspect: "col-span-1 row-span-1",
+  },
+  {
     title: "DualSense PS5 Controller",
     category: "Hardware",
     src: "/ps5-controller.png",
@@ -42,15 +54,9 @@ const GALLERY_IMAGES = [
     aspect: "col-span-1 row-span-1",
   },
   {
-    title: "Official Brand Badge",
-    category: "Identity",
-    src: "/logo-circle.jpg",
-    aspect: "col-span-1 row-span-1",
-  },
-  {
-    title: "Official Brand Emblem",
-    category: "Identity",
-    src: "/logo.jpg",
+    title: "FIFA / EA SPORTS FC 24 Arena",
+    category: "Free Included Game",
+    src: "/games/eafc24.png",
     aspect: "col-span-1 row-span-1",
   },
 ];

@@ -26,7 +26,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "PS5 Rental Trivandrum Price",
       "43 Inch TV Rental Trivandrum 10 Days",
     ],
-    image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop",
+    image: "/games/gta6.png",
     content: `
 # Rent PS5 with GTA 6 in Trivandrum: Free Games vs Premium Titles Guide
 
@@ -63,7 +63,7 @@ Book online today via our [Interactive Booking Calculator](/book)!
     category: "Game Guides",
     author: "DPS Gaming Staff",
     keywords: ["Best PS5 Games Kerala", "EA FC 24 Trivandrum", "Tekken 8 Kerala", "PS5 Multiplayer Games"],
-    image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop",
+    image: "/games/gtav.png",
     content: `
 # Top 8 Must-Play PS5 Games at DPS Gaming Hub Kerala
 

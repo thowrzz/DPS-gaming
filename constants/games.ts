@@ -24,7 +24,7 @@ export const GAMES_LIBRARY: GameItem[] = [
     pricingTier: "Premium Add-On",
     pricingNote: "Extra Game Charge Applies",
     description: "Experience Vice City and Leonida on PlayStation 5 with breathtaking next-gen ray tracing, DualSense adaptive triggers, and haptic immersion. Available for doorstep rental & lounge sessions.",
-    image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop",
+    image: "/games/gta6.png",
   },
   {
     id: "ea-fc-24",
@@ -76,7 +76,7 @@ export const GAMES_LIBRARY: GameItem[] = [
     pricingTier: "Free Included",
     pricingNote: "Included in Free Bundle",
     description: "Experience Los Santos enhanced for PS5 with fast loading times, haptic feedback triggers, and vibrant visual modes.",
-    image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop",
+    image: "/games/gtav.png",
   },
   {
     id: "god-of-war-ragnarok",
