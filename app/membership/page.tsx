@@ -22,7 +22,7 @@ export const metadata = {
 
 export default function MembershipPage() {
   return (
-    <div className="pt-28 pb-20 bg-[#030712] space-y-16">
+    <div className="pt-10 sm:pt-14 pb-20 bg-[#030712] space-y-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-4">
         <BadgeTag variant="glow">VIP Player Clubs</BadgeTag>
         <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight">

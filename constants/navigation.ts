@@ -2,19 +2,24 @@ export interface NavItem {
   label: string;
   href: string;
   badge?: string;
+  priority?: "primary" | "secondary";
 }
 
 export const MAIN_NAV_ITEMS: NavItem[] = [
-  { label: "Overview", href: "/" },
-  { label: "TV Rental", href: "/tv-rental", badge: "₹999/10d+" },
-  { label: "PS5 & Rentals", href: "/rentals", badge: "GTA 6" },
-  { label: "Games", href: "/gaming", badge: "GTA 6" },
-  { label: "Book Now", href: "/book", badge: "Instant" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "Membership", href: "/membership" },
-  { label: "Tournaments", href: "/tournaments" },
-  { label: "FAQ", href: "/faq" },
-  { label: "Contact", href: "/contact" },
+  { label: "Home", href: "/", priority: "primary" },
+  { label: "TV Rental", href: "/tv-rental", badge: "₹999", priority: "primary" },
+  { label: "PS5 Rental", href: "/rentals", badge: "GTA 6", priority: "primary" },
+  { label: "Games", href: "/gaming", priority: "primary" },
+  { label: "Pricing", href: "/pricing", priority: "primary" },
+  { label: "Book Now", href: "/book", badge: "Hot", priority: "primary" },
+  { label: "FAQ", href: "/faq", priority: "primary" },
+  { label: "Contact", href: "/contact", priority: "primary" },
+  { label: "Membership", href: "/membership", priority: "secondary" },
+  { label: "Tournaments", href: "/tournaments", priority: "secondary" },
+  { label: "Gallery", href: "/gallery", priority: "secondary" },
+  { label: "Reviews", href: "/reviews", priority: "secondary" },
+  { label: "Blog", href: "/blog", priority: "secondary" },
+  { label: "About", href: "/about", priority: "secondary" },
 ];
 
 

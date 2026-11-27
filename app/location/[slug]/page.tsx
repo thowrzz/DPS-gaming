@@ -67,7 +67,7 @@ export default async function LocalSEOPage({ params }: { params: Promise<{ slug:
       <SchemaScript schemaData={rentalSchema} />
       <SchemaScript schemaData={breadcrumbSchema} />
 
-      <div className="pt-28 pb-20 bg-[#030712] space-y-20">
+      <div className="pt-10 sm:pt-14 pb-20 bg-[#030712] space-y-20">
         {/* Local Page Hero */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-6">
           <BadgeTag variant="glow" icon={<MapPin className="w-3.5 h-3.5 text-[#38BDF8]" />}>

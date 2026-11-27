@@ -157,7 +157,7 @@ export default async function TvRentalLocationPage({
       <SchemaScript schemaData={tvProductSchema} />
       <SchemaScript schemaData={faqSchema} />
 
-      <div className="pt-28 pb-20 bg-[#030712] space-y-20">
+      <div className="pt-10 sm:pt-14 pb-20 bg-[#030712] space-y-20">
         {/* ── HERO ─────────────────────────────────────────── */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-6">
           <BadgeTag variant="glow" icon={<Tv className="w-3.5 h-3.5 text-[#38BDF8]" />}>

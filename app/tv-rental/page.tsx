@@ -227,7 +227,7 @@ export default function TvRentalHubPage() {
       <SchemaScript schemaData={faqSchema} />
       <SchemaScript schemaData={breadcrumbSchema} />
 
-      <div className="pt-28 pb-20 bg-[#030712] space-y-24">
+      <div className="pt-10 sm:pt-14 pb-20 bg-[#030712] space-y-24">
 
         {/* ── HERO ─────────────────────────────────────────────── */}
         <section className="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-6">

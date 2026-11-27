@@ -26,7 +26,7 @@ export const metadata = {
 
 export default function BlogHubPage() {
   return (
-    <div className="pt-28 pb-20 bg-[#030712] space-y-16">
+    <div className="pt-10 sm:pt-14 pb-20 bg-[#030712] space-y-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-4">
         <BadgeTag variant="glow" icon={<BookOpen className="w-3.5 h-3.5 text-[#38BDF8]" />}>
           Official Gaming Journal

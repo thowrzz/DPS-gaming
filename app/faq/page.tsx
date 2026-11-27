@@ -33,7 +33,7 @@ export default function FAQPage() {
     <>
       <SchemaScript schemaData={faqSchema} />
       <SchemaScript schemaData={breadcrumbSchema} />
-      <div className="pt-28 pb-20 bg-[#030712] space-y-16">
+      <div className="pt-8 sm:pt-12 pb-20 bg-[#030712] space-y-16">
         <FAQSection />
         <BookingCTA />
       </div>

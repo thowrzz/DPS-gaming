@@ -84,7 +84,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   ]);
 
   return (
-    <div className="pt-28 pb-20 bg-[#030712] space-y-16">
+    <div className="pt-10 sm:pt-14 pb-20 bg-[#030712] space-y-16">
       <SchemaScript schemaData={articleSchema} />
       <SchemaScript schemaData={breadcrumbSchema} />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-6">

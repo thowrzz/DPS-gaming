@@ -22,7 +22,7 @@ export default function GamingPage() {
       : GAMES_LIBRARY.filter((g) => g.category === activeCategory);
 
   return (
-    <div className="pt-28 pb-20 space-y-16 bg-[#030712]">
+    <div className="pt-10 sm:pt-14 pb-20 space-y-16 bg-[#030712]">
       {/* Gaming Hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-6">
         <BadgeTag variant="glow" icon={<Gamepad2 className="w-3.5 h-3.5 text-[#38BDF8]" />}>
