@@ -77,7 +77,7 @@ export function FloatingNavbar() {
           <a
             href="https://digitalproductsolutions.in"
             target="_blank"
-            rel="noopener dofollow"
+            rel="noopener noreferrer"
             className="text-[11px] text-[#94A3B8] hover:text-[#7DD3FC] transition-colors font-medium flex items-center gap-1"
             title="Digital Product Solutions Parent Website"
           >
@@ -145,7 +145,7 @@ export function FloatingNavbar() {
                 <a
                   href="https://digitalproductsolutions.in"
                   target="_blank"
-                  rel="noopener dofollow"
+                  rel="noopener noreferrer"
                   className="block text-center text-xs text-[#7DD3FC] hover:underline pt-1"
                 >
                   Visit Digital Product Solutions (Parent Company) →

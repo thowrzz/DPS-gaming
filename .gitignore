@@ -36,6 +36,11 @@ yarn-error.log*
 # vercel
 .vercel
 
+# seo credentials & temporary logs
+gsc-credentials.json
+scripts/gsc-inspection-results.json
+scripts/seo-audit-results.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

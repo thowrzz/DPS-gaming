@@ -2,12 +2,23 @@ import React from "react";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
 import { BookingCTA } from "@/components/sections/BookingCTA";
 import { BadgeTag } from "@/components/ui/BadgeTag";
+import { SITE_CONFIG } from "@/constants/site";
 import { Star } from "lucide-react";
 
 export const metadata = {
   title: "Gamer Reviews & Google Ratings | DPS Gaming Hub Korani",
   description:
-    "Read verified reviews from console gamers, college students, and Technopark software engineers about DPS Gaming Hub in Korani, Kerala.",
+    "Read verified reviews from console gamers, event organizers, college students, and Technopark software engineers about DPS Gaming Hub in Korani, Kerala.",
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/reviews`,
+  },
+  openGraph: {
+    title: "Gamer Reviews & Google Ratings | DPS Gaming Hub Korani",
+    description:
+      "Read verified reviews from console gamers, event organizers, college students, and Technopark software engineers about DPS Gaming Hub in Korani, Kerala.",
+    url: `${SITE_CONFIG.url}/reviews`,
+    type: "website",
+  },
 };
 
 export default function ReviewsPage() {

@@ -16,6 +16,7 @@ import {
   ShieldCheck,
   Zap,
   Wrench,
+  Calendar,
 } from "lucide-react";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 import { BadgeTag } from "@/components/ui/BadgeTag";
@@ -38,7 +39,7 @@ export function Hero() {
         <div className="absolute inset-0 z-0">
           <Image
             src="/hero-bg.png"
-            alt="DPS Gaming Hub PS5 & TV Rentals Trivandrum"
+            alt="DPS Gaming Hub PS5 (with GTA 6) & 43 Inch Smart TV Rentals Trivandrum"
             fill
             priority
             className="object-cover object-center opacity-25 scale-105 filter blur-[1px]"
@@ -57,19 +58,18 @@ export function Hero() {
             className="mb-4"
           >
             <BadgeTag variant="glow" icon={<Rocket className="w-3.5 h-3.5 text-[#38BDF8]" />}>
-              ⚡ FAST DELIVERY: ATTINGAL • ALAMCODE • MANGALAPURAM • POTHENCODE • PALLIPPURAM • VARKALA • KAZHAKKOOTTAM
+              🔥 GTA 6 PS5 &amp; 43&quot; TV RENTALS • ATTINGAL • KAZHAKKOOTTAM • VARKALA • TRIVANDRUM
             </BadgeTag>
           </motion.div>
-
 
           {/* Main H1 Headline */}
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="text-4xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[1.08] text-white max-w-5xl"
+            className="text-3xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[1.08] text-white max-w-5xl"
           >
-            Rent <span className="text-gradient-blue">PS5 Console</span> &amp;{" "}
+            Rent <span className="text-gradient-blue">PS5 Console (GTA 6)</span> &amp;{" "}
             <span className="text-gradient-cyan">43&quot; Smart TV</span> in Trivandrum
           </motion.h1>
 
@@ -77,9 +77,9 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="mt-4 text-base sm:text-lg md:text-xl text-[#CBD5E1] max-w-3xl leading-relaxed font-normal"
+            className="mt-4 text-sm sm:text-lg md:text-xl text-[#CBD5E1] max-w-3xl leading-relaxed font-normal px-2"
           >
-            Play high-end games at home or upgrade your events in Trivandrum. Fast doorstep delivery, full installation, pre-installed games &amp; 24/7 support.
+            Play next-gen games including <strong className="text-white">GTA 6, EA FC &amp; Tekken 8</strong> at home or upgrade your events in Trivandrum. Doorstep delivery, full tripod setup &amp; 24/7 support.
           </motion.p>
 
           {/* Parent Company SEO Backlink Pill */}
@@ -93,15 +93,14 @@ export function Hero() {
             <a
               href="https://digitalproductsolutions.in"
               target="_blank"
-              rel="noopener dofollow"
+              rel="noopener noreferrer"
               className="text-[#7DD3FC] hover:text-white font-semibold underline underline-offset-2 transition-colors"
             >
               Digital Product Solutions
             </a>
           </motion.div>
 
-
-          {/* RENTAL HIGHLIGHT CARDS (MATCHING POSTERS DIRECTLY) */}
+          {/* RENTAL HIGHLIGHT CARDS */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -117,18 +116,21 @@ export function Hero() {
                       <Gamepad2 className="w-7 h-7" />
                     </div>
                     <div>
-                      <h2 className="text-2xl font-bold text-white tracking-wide">PS5 Console Rental</h2>
-                      <p className="text-xs text-[#94A3B8] font-mono uppercase tracking-wider">Play More • Pay Less</p>
+                      <h2 className="text-xl sm:text-2xl font-bold text-white tracking-wide">PS5 Console Rental</h2>
+                      <p className="text-xs text-[#94A3B8] font-mono uppercase tracking-wider">GTA 6 &amp; Top Titles Ready</p>
                     </div>
                   </div>
                   <div className="bg-[#2563EB]/20 border border-[#38BDF8]/40 px-3 py-1 rounded-full text-xs font-semibold text-[#38BDF8] shrink-0">
-                    🔥 Popular Rental
+                    🔥 GTA 6 Available
                   </div>
                 </div>
 
                 {/* Price Display */}
                 <div className="my-4 p-4 rounded-2xl bg-[#030712]/80 border border-[#1E293B] flex items-baseline justify-between">
-                  <span className="text-xs uppercase tracking-widest text-[#94A3B8] font-semibold">1 DAY PASS</span>
+                  <div>
+                    <span className="text-xs uppercase tracking-widest text-[#94A3B8] font-semibold block">1 DAY RENTAL</span>
+                    <span className="text-[11px] text-[#38BDF8]">Multi-day discounts available</span>
+                  </div>
                   <div className="flex items-baseline gap-1">
                     <span className="text-3xl sm:text-4xl font-extrabold text-white">₹949</span>
                     <span className="text-xs text-[#94A3B8]">/ day</span>
@@ -137,40 +139,48 @@ export function Hero() {
 
                 {/* Poster Features */}
                 <ul className="space-y-2.5 my-6 text-sm text-[#CBD5E1]">
-                  <li className="flex items-center gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#38BDF8] shrink-0" />
-                    <span><strong>Latest Games Included</strong> (Unlimited Fun)</span>
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
+                    <span><strong>Limited Free Games Included</strong> (EA FC, eFootball, Tekken 8, GTA V)</span>
                   </li>
-                  <li className="flex items-center gap-2.5">
-                    <Truck className="w-4 h-4 text-[#38BDF8] shrink-0" />
-                    <span><strong>On-Time Doorstep Delivery</strong> across Trivandrum</span>
+                  <li className="flex items-start gap-2.5">
+                    <Sparkles className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
+                    <span><strong>GTA 6 &amp; Premium Games:</strong> Available with small extra charge accordingly</span>
                   </li>
-                  <li className="flex items-center gap-2.5">
-                    <ShieldCheck className="w-4 h-4 text-[#38BDF8] shrink-0" />
-                    <span><strong>Well Maintained</strong> (100% Quality &amp; Sanitized)</span>
+                  <li className="flex items-start gap-2.5">
+                    <Truck className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
+                    <span><strong>Doorstep Delivery</strong> across Trivandrum (Delivery charge applies by location)</span>
                   </li>
-                  <li className="flex items-center gap-2.5">
-                    <Zap className="w-4 h-4 text-[#38BDF8] shrink-0" />
-                    <span><strong>24/7 Customer Support</strong> &amp; Setup Help</span>
+                  <li className="flex items-start gap-2.5">
+                    <ShieldCheck className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
+                    <span><strong>DualSense Controller &amp; HDMI Kit</strong> (100% Sanitized &amp; Tested)</span>
                   </li>
                 </ul>
               </div>
 
-              {/* Instant WhatsApp CTA */}
-              <a
-                href={getWhatsAppLink(SITE_CONFIG.contact.whatsappPs5Message)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full mt-2"
-              >
-                <MagneticButton variant="primary" size="lg" className="w-full justify-center">
-                  <MessageCircle className="w-5 h-5 text-white" />
-                  Rent PS5 on WhatsApp
-                </MagneticButton>
-              </a>
+              {/* Action Buttons */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+                <Link href="/book?type=ps5" className="w-full">
+                  <MagneticButton variant="primary" size="md" className="w-full justify-center">
+                    <Calendar className="w-4 h-4 text-white" />
+                    Book Online
+                  </MagneticButton>
+                </Link>
+                <a
+                  href={getWhatsAppLink(SITE_CONFIG.contact.whatsappPs5Message)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full"
+                >
+                  <MagneticButton variant="whatsapp" size="md" className="w-full justify-center">
+                    <MessageCircle className="w-4 h-4 text-white" />
+                    WhatsApp
+                  </MagneticButton>
+                </a>
+              </div>
             </div>
 
-            {/* CARD 2: 43" QLED TV RENTAL */}
+            {/* CARD 2: 43" SMART TV RENTAL */}
             <div className="relative group rounded-3xl p-6 sm:p-8 bg-gradient-to-b from-[#0B132B]/90 via-[#070D1F]/90 to-[#030712] border border-[#06B6D4]/40 hover:border-[#22D3EE] transition-all duration-300 shadow-[0_0_50px_rgba(6,182,212,0.15)] flex flex-col justify-between">
               <div>
                 <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
@@ -179,63 +189,69 @@ export function Hero() {
                       <Tv className="w-7 h-7" />
                     </div>
                     <div>
-                      <h2 className="text-2xl font-bold text-white tracking-wide">43&quot; QLED TV Rental</h2>
-                      <p className="text-xs text-[#94A3B8] font-mono uppercase tracking-wider">Rent It • Love It</p>
+                      <h2 className="text-xl sm:text-2xl font-bold text-white tracking-wide">43&quot; Smart TV Rental</h2>
+                      <p className="text-xs text-[#94A3B8] font-mono uppercase tracking-wider">Events • Parties • Home</p>
                     </div>
                   </div>
                   <div className="bg-[#06B6D4]/20 border border-[#22D3EE]/40 px-3 py-1 rounded-full text-xs font-semibold text-[#22D3EE] shrink-0">
-                    📺 Event Display
+                    📺 ₹999/day (10+ Days)
                   </div>
                 </div>
 
                 {/* Price Display */}
                 <div className="my-4 p-4 rounded-2xl bg-[#030712]/80 border border-[#1E293B] flex items-baseline justify-between">
-                  <span className="text-xs uppercase tracking-widest text-[#94A3B8] font-semibold">1-DAY EVENT</span>
+                  <div>
+                    <span className="text-xs uppercase tracking-widest text-[#94A3B8] font-semibold block">1-DAY EVENT</span>
+                    <span className="text-[11px] text-[#22D3EE] font-semibold">10+ Days: ₹999/day</span>
+                  </div>
                   <div className="flex items-baseline gap-1">
                     <span className="text-3xl sm:text-4xl font-extrabold text-white">₹1,499</span>
-                    <span className="text-xs text-[#94A3B8]">/day</span>
+                    <span className="text-xs text-[#94A3B8]">/ day</span>
                   </div>
                 </div>
 
                 {/* Poster Features */}
                 <ul className="space-y-2.5 my-6 text-sm text-[#CBD5E1]">
-                  <li className="flex items-center gap-2.5">
-                    <Tv className="w-4 h-4 text-[#22D3EE] shrink-0" />
-                    <span><strong>43&quot; QLED TV + Tripod Stand</strong> Included</span>
+                  <li className="flex items-start gap-2.5">
+                    <Tv className="w-4 h-4 text-[#22D3EE] shrink-0 mt-0.5" />
+                    <span><strong>43&quot; 4K Smart TV + Tripod Stand</strong> Included</span>
                   </li>
-                  <li className="flex items-center gap-2.5">
-                    <Sparkles className="w-4 h-4 text-[#22D3EE] shrink-0" />
-                    <span><strong>Long-Term Rate:</strong> Down to ₹499/day (&gt;7 days)</span>
+                  <li className="flex items-start gap-2.5">
+                    <Sparkles className="w-4 h-4 text-[#22D3EE] shrink-0 mt-0.5" />
+                    <span><strong>10+ Days Special Rate:</strong> Just <strong>₹999/day</strong> for 10+ days</span>
                   </li>
-                  <li className="flex items-center gap-2.5">
-                    <Truck className="w-4 h-4 text-[#22D3EE] shrink-0" />
-                    <span><strong>We Handle Transport</strong> (Delivery &amp; Pickup)</span>
+                  <li className="flex items-start gap-2.5">
+                    <Truck className="w-4 h-4 text-[#22D3EE] shrink-0 mt-0.5" />
+                    <span><strong>Doorstep Delivery &amp; Pickup</strong> (Delivery charge applies by location)</span>
                   </li>
-                  <li className="flex items-center gap-2.5">
-                    <Wrench className="w-4 h-4 text-[#22D3EE] shrink-0" />
-                    <span><strong>We Handle Installation</strong> &amp; Cable Setup</span>
-                  </li>
-                  <li className="flex items-center gap-2.5">
-                    <Sparkles className="w-4 h-4 text-[#22D3EE] shrink-0" />
-                    <span><strong>Weddings, Birthdays, Corporate &amp; Expos</strong></span>
+                  <li className="flex items-start gap-2.5">
+                    <Wrench className="w-4 h-4 text-[#22D3EE] shrink-0 mt-0.5" />
+                    <span><strong>Full On-Site Setup</strong> for Weddings, Birthdays &amp; Expos</span>
                   </li>
                 </ul>
               </div>
 
-              {/* Instant WhatsApp CTA */}
-              <a
-                href={getWhatsAppLink(SITE_CONFIG.contact.whatsappTvMessage)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full mt-2"
-              >
-                <MagneticButton variant="secondary" size="lg" className="w-full justify-center border-[#06B6D4]/50 text-[#22D3EE]">
-                  <MessageCircle className="w-5 h-5 text-[#22D3EE]" />
-                  Rent QLED TV on WhatsApp
-                </MagneticButton>
-              </a>
+              {/* Action Buttons */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+                <Link href="/book?type=tv" className="w-full">
+                  <MagneticButton variant="secondary" size="md" className="w-full justify-center border-[#06B6D4]/50 text-[#22D3EE]">
+                    <Calendar className="w-4 h-4 text-[#22D3EE]" />
+                    Book Online
+                  </MagneticButton>
+                </Link>
+                <a
+                  href={getWhatsAppLink(SITE_CONFIG.contact.whatsappTvMessage)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full"
+                >
+                  <MagneticButton variant="whatsapp" size="md" className="w-full justify-center">
+                    <MessageCircle className="w-4 h-4 text-white" />
+                    WhatsApp
+                  </MagneticButton>
+                </a>
+              </div>
             </div>
-
           </motion.div>
 
           {/* Lounge Visit Bar */}
@@ -243,19 +259,21 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.5 }}
-            className="mt-8 p-4 rounded-2xl bg-[#0B132B]/50 border border-[#1E293B] max-w-3xl w-full flex flex-col sm:flex-row items-center justify-between gap-4 text-sm"
+            className="mt-8 p-4 sm:p-5 rounded-2xl bg-[#0B132B]/60 border border-[#1E293B] max-w-5xl w-full flex flex-col sm:flex-row items-center justify-between gap-4 text-sm"
           >
-            <div className="flex items-center gap-3 text-left">
-              <span className="text-xl">🎮</span>
+            <div className="flex items-center gap-3 text-center sm:text-left flex-col sm:flex-row">
+              <span className="text-2xl">🎮</span>
               <div>
-                <span className="font-semibold text-white">Prefer to visit our Korani Lounge?</span>
-                <p className="text-xs text-[#94A3B8]">24/7 PS5 stations with 4K high-refresh displays starting at ₹89/hr.</p>
+                <span className="font-bold text-white block">Want to book a PS5 + TV Combo or visit our Korani Lounge?</span>
+                <p className="text-xs text-[#94A3B8]">
+                  Use our interactive booking calculator to see exact multi-day rates, GTA 6 add-ons &amp; location delivery.
+                </p>
               </div>
             </div>
-            <div className="flex items-center gap-2 shrink-0">
-              <Link href="/book">
-                <MagneticButton variant="outline" size="sm">
-                  Book Lounge Station →
+            <div className="flex items-center gap-2 shrink-0 w-full sm:w-auto justify-center">
+              <Link href="/book" className="w-full sm:w-auto">
+                <MagneticButton variant="primary" size="sm" className="w-full sm:w-auto justify-center">
+                  Open Booking Calculator →
                 </MagneticButton>
               </Link>
             </div>
@@ -267,7 +285,7 @@ export function Hero() {
             transition={{ duration: 2, repeat: Infinity }}
             className="mt-10 flex flex-col items-center gap-2 text-[11px] uppercase tracking-widest text-[#64748B]"
           >
-            <span>Scroll for event details &amp; locations</span>
+            <span>Scroll for pricing, games &amp; delivery locations</span>
             <ChevronDown className="w-4 h-4 text-[#38BDF8]" />
           </motion.div>
         </div>

@@ -3,12 +3,23 @@ import { TournamentsSection } from "@/components/sections/TournamentsSection";
 import { BookingCTA } from "@/components/sections/BookingCTA";
 import { BadgeTag } from "@/components/ui/BadgeTag";
 import { GlassCard } from "@/components/ui/GlassCard";
+import { SITE_CONFIG } from "@/constants/site";
 import { Trophy, Award, ShieldCheck, Flame, Bell } from "lucide-react";
 
 export const metadata = {
   title: "Tournaments Coming Soon | DPS Gaming Hub Korani, Kerala",
   description:
     "Official PS5 esports tournaments for EA FC 24, Tekken 8, and Call of Duty are coming soon at DPS Gaming Hub Korani. Sign up for early registration notifications.",
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/tournaments`,
+  },
+  openGraph: {
+    title: "Tournaments Coming Soon | DPS Gaming Hub Korani, Kerala",
+    description:
+      "Official PS5 esports tournaments for EA FC 24, Tekken 8, and Call of Duty are coming soon at DPS Gaming Hub Korani. Sign up for early registration notifications.",
+    url: `${SITE_CONFIG.url}/tournaments`,
+    type: "website",
+  },
 };
 
 export default function TournamentsPage() {

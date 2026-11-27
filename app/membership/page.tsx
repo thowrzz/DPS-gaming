@@ -2,11 +2,22 @@ import React from "react";
 import { MembershipSection } from "@/components/sections/MembershipSection";
 import { BookingCTA } from "@/components/sections/BookingCTA";
 import { BadgeTag } from "@/components/ui/BadgeTag";
+import { SITE_CONFIG } from "@/constants/site";
 
 export const metadata = {
   title: "DPS Lounge VIP Membership | Premium PS5 Gaming Kerala",
   description:
-    "Join the DPS Silver, Gold Pro, or Black Elite VIP Club. Exclusive station reservations, gear lockers, and tournament entry at Korani lounge.",
+    "Join the DPS Bronze, Silver, or Gold VIP Club. Exclusive station reservations, gear lockers, and tournament entry at Korani lounge.",
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/membership`,
+  },
+  openGraph: {
+    title: "DPS Lounge VIP Membership | Premium PS5 Gaming Kerala",
+    description:
+      "Join the DPS Bronze, Silver, or Gold VIP Club. Exclusive station reservations, gear lockers, and tournament entry at Korani lounge.",
+    url: `${SITE_CONFIG.url}/membership`,
+    type: "website",
+  },
 };
 
 export default function MembershipPage() {

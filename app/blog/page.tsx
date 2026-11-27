@@ -5,12 +5,23 @@ import { BLOG_POSTS } from "@/constants/blog";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { BadgeTag } from "@/components/ui/BadgeTag";
 import { BookingCTA } from "@/components/sections/BookingCTA";
+import { SITE_CONFIG } from "@/constants/site";
 import { BookOpen, Clock, ArrowRight } from "lucide-react";
 
 export const metadata = {
   title: "DPS Gaming Journal & SEO Blog | PS5 Lounge Trivandrum",
   description:
     "Read guides on best PS5 games, high-definition display optimizations, esports tournament tips, and gaming lounge reviews near Attingal & Technopark.",
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/blog`,
+  },
+  openGraph: {
+    title: "DPS Gaming Journal & SEO Blog | PS5 Lounge Trivandrum",
+    description:
+      "Read guides on best PS5 games, high-definition display optimizations, esports tournament tips, and gaming lounge reviews near Attingal & Technopark.",
+    url: `${SITE_CONFIG.url}/blog`,
+    type: "website",
+  },
 };
 
 export default function BlogHubPage() {

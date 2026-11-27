@@ -6,6 +6,9 @@ import { BLOG_POSTS } from "@/constants/blog";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { BadgeTag } from "@/components/ui/BadgeTag";
 import { BookingCTA } from "@/components/sections/BookingCTA";
+import { SchemaScript } from "@/components/common/SchemaScript";
+import { getBreadcrumbSchema } from "@/lib/schema";
+import { SITE_CONFIG } from "@/constants/site";
 import { Clock, ArrowLeft, Share2 } from "lucide-react";
 
 export async function generateStaticParams() {
@@ -26,6 +29,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${post.title} | DPS Gaming Hub`,
     description: post.excerpt,
     keywords: post.keywords,
+    alternates: {
+      canonical: `${SITE_CONFIG.url}/blog/${post.slug}`,
+    },
+    openGraph: {
+      title: `${post.title} | DPS Gaming Hub`,
+      description: post.excerpt,
+      url: `${SITE_CONFIG.url}/blog/${post.slug}`,
+      type: "article",
+      images: [{ url: post.image }],
+    },
   };
 }
 
@@ -37,8 +50,43 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     notFound();
   }
 
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    image: post.image,
+    author: {
+      "@type": "Organization",
+      name: post.author,
+      url: SITE_CONFIG.url,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_CONFIG.name,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.url}/logo-circle.jpg`,
+      },
+    },
+    datePublished: "2026-08-01",
+    dateModified: SITE_CONFIG.lastUpdated,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${SITE_CONFIG.url}/blog/${post.slug}`,
+    },
+  };
+
+  const breadcrumbSchema = getBreadcrumbSchema([
+    { name: "Home", item: "/" },
+    { name: "Blog", item: "/blog" },
+    { name: post.title, item: `/blog/${post.slug}` },
+  ]);
+
   return (
     <div className="pt-28 pb-20 bg-[#030712] space-y-16">
+      <SchemaScript schemaData={articleSchema} />
+      <SchemaScript schemaData={breadcrumbSchema} />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-6">
         <Link
           href="/blog"

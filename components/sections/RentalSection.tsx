@@ -31,14 +31,14 @@ export function RentalSection() {
   const steps = [
     {
       step: "01",
-      title: "Choose Gear & Date",
-      description: "Select PS5 Console (₹949/day) or 43\" Smart TV with Tripod Stand (₹1,499/day, multi-day from ₹799/day) or Combo.",
+      title: "Choose Gear & Games",
+      description: "Select PS5 Console (₹949/day with limited free games; GTA 6 & premium games extra) or 43\" Smart TV (₹1,499/day; ₹999/day for 10+ days).",
       icon: Gamepad2,
     },
     {
       step: "02",
-      title: "Instant WhatsApp Booking",
-      description: "Send a quick WhatsApp message to reserve your dates and confirm your Trivandrum location.",
+      title: "Online or WhatsApp Booking",
+      description: "Use our online booking calculator or WhatsApp to lock your dates and check exact delivery charges for your Trivandrum location.",
       icon: MessageCircle,
     },
     {
@@ -207,7 +207,7 @@ export function RentalSection() {
               </div>
               <h3 className="text-2xl font-bold text-white">We Deliver &amp; Install Across All Places in Trivandrum</h3>
               <p className="text-sm text-[#94A3B8] mt-1 max-w-2xl">
-                On-time doorstep delivery for PS5 rentals (₹949/day) &amp; Smart TV rentals (₹1,499/day with tripod stand, multi-day from ₹799/day).
+                On-time doorstep delivery for PS5 rentals (₹949/day • GTA 6 available, limited free games included) &amp; 43&quot; Smart TV rentals (₹1,499/day | ₹999/day for 10+ days). Extra delivery charges apply according to location.
               </p>
             </div>
             <a

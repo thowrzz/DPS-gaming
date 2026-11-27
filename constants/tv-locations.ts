@@ -25,7 +25,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Attingal for gaming sessions, birthday parties, wedding functions, and any event. Doorstep delivery with full setup included.",
     metaTitle: "43 Inch TV Rental in Attingal | TV for Events, Gaming & Functions",
     metaDescription:
-      "Rent 43-inch Smart TV in Attingal starting ₹1,499/day (multi-day from ₹799/day). Perfect for birthday parties, weddings, gaming events & corporate functions. Doorstep delivery with setup. Call or WhatsApp now.",
+      "Rent 43-inch Smart TV in Attingal starting ₹1,499/day (multi-day from ₹999/day). Perfect for birthday parties, weddings, gaming events & corporate functions. Doorstep delivery with setup. Call or WhatsApp now.",
     keywords: [
       "TV rental Attingal",
       "43 inch TV rental Attingal",
@@ -79,7 +79,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "Can I rent a TV for just one day in Attingal?",
-        a: "Yes! Our 1-day TV rental in Attingal is ₹1,499 + delivery charges (with multi-day rates reducing down to ₹799/day). We deliver, set up, and pick up the TV at your convenience.",
+        a: "Yes! Our 1-day TV rental in Attingal is ₹1,499 + delivery charges (with multi-day rates reducing down to ₹999/day). We deliver, set up, and pick up the TV at your convenience.",
       },
       {
         q: "Do you deliver TV rental to Attingal for events?",
@@ -105,7 +105,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Affordable 43-inch Smart TV on rent in Chirayinkeezhu. Daily, weekly & monthly rental available for parties, functions, and gaming. We deliver and install at your doorstep.",
     metaTitle: "TV Rental in Chirayinkeezhu | Smart TV for Rent | DPS Gaming Hub",
     metaDescription:
-      "Rent Smart TV in Chirayinkeezhu from ₹1,499/day (multi-day from ₹799/day). We deliver 43-inch TVs with stand for events, birthday parties & home use across Chirayinkeezhu, Sharkara & Kadakkavoor.",
+      "Rent Smart TV in Chirayinkeezhu from ₹1,499/day (multi-day from ₹999/day). We deliver 43-inch TVs with stand for events, birthday parties & home use across Chirayinkeezhu, Sharkara & Kadakkavoor.",
     keywords: [
       "TV rental Chirayinkeezhu",
       "Smart TV rent Chirayinkeezhu",
@@ -132,7 +132,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         title: "Temporary Home Setup",
-        desc: "Need a TV for a few days in Chirayinkeezhu? Our flexible multi-day plans starting ₹799/day save you from buying.",
+        desc: "Need a TV for a few days in Chirayinkeezhu? Our flexible multi-day plans starting ₹999/day save you from buying.",
       },
     ],
     landmarks: [
@@ -157,7 +157,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "Do you rent TVs in Chirayinkeezhu?",
-        a: "Yes! We deliver 43-inch Smart TVs to Chirayinkeezhu and nearby areas like Sharkara, Kadakkavoor, and Perunguzhi. 1-Day booking is ₹1,499, and multi-day rates reduce down to ₹799/day.",
+        a: "Yes! We deliver 43-inch Smart TVs to Chirayinkeezhu and nearby areas like Sharkara, Kadakkavoor, and Perunguzhi. 1-Day booking is ₹1,499, and multi-day rates reduce down to ₹999/day.",
       },
       {
         q: "What is included in the TV rental in Chirayinkeezhu?",
@@ -179,7 +179,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Premium 43-inch Smart TV on rent in Kazhakkoottam and Technopark area. Ideal for IT team events, gaming tournaments, corporate expos, and home entertainment.",
     metaTitle: "43 Inch Smart TV Rental in Kazhakkoottam | Gaming & Event TV Rent",
     metaDescription:
-      "Rent 43-inch Smart TV in Kazhakkoottam from ₹1,499/day (multi-day from ₹799/day). Best TV rental for Technopark events, corporate meets, gaming setups & birthday parties. Fast doorstep delivery.",
+      "Rent 43-inch Smart TV in Kazhakkoottam from ₹1,499/day (multi-day from ₹999/day). Best TV rental for Technopark events, corporate meets, gaming setups & birthday parties. Fast doorstep delivery.",
     keywords: [
       "TV rental Kazhakkoottam",
       "43 inch TV rental Kazhakkoottam",
@@ -236,7 +236,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the rental rate for a TV in Kazhakkoottam?",
-        a: "TV rental is ₹1,499/day for 1 day. Multi-day plans: ₹1,199/day (2-3 days), ₹999/day (4-7 days), ₹799/day (7-18 days).",
+        a: "TV rental is ₹1,499/day for 1 day. Multi-day plans: ₹999/day (2-3 days), ₹699/day (4-10+ days), ₹999/day (10+ days).",
       },
       {
         q: "Can I rent a PS5 with the TV near Kazhakkoottam?",
@@ -255,10 +255,10 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     district: "Thiruvananthapuram",
     heroHeading: "Smart TV Rental in Vamanapuram | 43 Inch TV for Rent",
     subheading:
-      "Get a 43-inch Smart TV delivered to your home or event venue in Vamanapuram. Flexible daily and weekly rental plans starting ₹1,499 (multi-day from ₹799/day). Setup included.",
+      "Get a 43-inch Smart TV delivered to your home or event venue in Vamanapuram. Flexible daily and weekly rental plans starting ₹1,499 (multi-day from ₹999/day). Setup included.",
     metaTitle: "Smart TV Rental in Vamanapuram | 43 Inch TV for Rent | DPS Gaming Hub",
     metaDescription:
-      "Rent 43-inch Smart TV in Vamanapuram from ₹1,499/day (multi-day from ₹799/day). We deliver to homes, event halls, and venues across Vamanapuram with full setup. WhatsApp to book now.",
+      "Rent 43-inch Smart TV in Vamanapuram from ₹1,499/day (multi-day from ₹999/day). We deliver to homes, event halls, and venues across Vamanapuram with full setup. WhatsApp to book now.",
     keywords: [
       "TV rental Vamanapuram",
       "Smart TV rent Vamanapuram",
@@ -307,7 +307,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "Do you offer TV rental in Vamanapuram?",
-        a: "Yes! We deliver 43-inch Smart TVs to Vamanapuram and nearby areas. Rental is ₹1,499 for 1 day with full setup included (multi-day from ₹799/day).",
+        a: "Yes! We deliver 43-inch Smart TVs to Vamanapuram and nearby areas. Rental is ₹1,499 for 1 day with full setup included (multi-day from ₹999/day).",
       },
       {
         q: "What sizes of TV are available for rent near Vamanapuram?",
@@ -315,7 +315,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "Can I rent a TV for a week in Vamanapuram?",
-        a: "Yes! Our 4-7 day plan is ₹999/day and the 7-18 day plan is ₹799/day. Great for extended family visits or longer events.",
+        a: "Yes! Our 4-7 day plan is ₹699/day and the 10+ days plan is ₹999/day. Great for extended family visits or longer events.",
       },
     ],
   },
@@ -329,7 +329,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Kallambalam for parties, wedding functions, gaming events, and temporary home use. We deliver, setup, and pickup at your convenience.",
     metaTitle: "TV Rental Kallambalam | 43 Inch Smart TV for Rent | DPS Gaming Hub",
     metaDescription:
-      "43-inch Smart TV on rent in Kallambalam starting ₹1,499/day (multi-day from ₹799/day). Doorstep delivery for events, parties, gaming setups and temporary home use. Full setup included. WhatsApp to book.",
+      "43-inch Smart TV on rent in Kallambalam starting ₹1,499/day (multi-day from ₹999/day). Doorstep delivery for events, parties, gaming setups and temporary home use. Full setup included. WhatsApp to book.",
     keywords: [
       "TV rental Kallambalam",
       "43 inch TV rental Kallambalam",
@@ -378,7 +378,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "Is TV rental available in Kallambalam?",
-        a: "Yes! We deliver 43-inch Smart TVs to Kallambalam and surrounding areas starting at ₹1,499/day (multi-day from ₹799/day) with full setup included.",
+        a: "Yes! We deliver 43-inch Smart TVs to Kallambalam and surrounding areas starting at ₹1,499/day (multi-day from ₹999/day) with full setup included.",
       },
       {
         q: "How do I book a TV rental in Kallambalam?",
@@ -400,7 +400,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent 43-inch Smart TV in Varkala for beach resorts, homestays, party events, and gaming sessions. We deliver to Varkala Cliff, North Cliff, South Cliff, and Varkala town.",
     metaTitle: "TV Rental in Varkala | 43 Inch Smart TV for Rent | DPS Gaming Hub",
     metaDescription:
-      "43-inch Smart TV rental in Varkala starting ₹1,499/day (multi-day from ₹799/day). Delivered to resorts, homestays, party venues across Varkala Cliff & town. Full setup included. WhatsApp to book.",
+      "43-inch Smart TV rental in Varkala starting ₹1,499/day (multi-day from ₹999/day). Delivered to resorts, homestays, party venues across Varkala Cliff & town. Full setup included. WhatsApp to book.",
     keywords: [
       "TV rental Varkala",
       "Smart TV rent Varkala",
@@ -457,7 +457,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the TV rental rate in Varkala?",
-        a: "TV rental in Varkala is ₹1,499/day (1 day) with reduced multi-day rates: ₹1,199/day (2-3 days), ₹999/day (4-7 days), ₹799/day (7-18 days).",
+        a: "TV rental in Varkala is ₹1,499/day (1 day) with reduced multi-day rates: ₹999/day (2-3 days), ₹699/day (4-10+ days), ₹999/day (10+ days).",
       },
       {
         q: "Can you set up the TV at a beach resort in Varkala?",
@@ -479,7 +479,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Kilimanoor for home use, wedding functions, birthday parties, and gaming events. Doorstep delivery with setup across Kilimanoor and nearby areas.",
     metaTitle: "TV Rental in Kilimanoor | Smart TV for Rent | DPS Gaming Hub",
     metaDescription:
-      "43-inch Smart TV rental in Kilimanoor from ₹1,499/day (multi-day from ₹799/day). We deliver to homes and events across Kilimanoor, Vamanapuram & nearby areas with full installation. WhatsApp to book.",
+      "43-inch Smart TV rental in Kilimanoor from ₹1,499/day (multi-day from ₹999/day). We deliver to homes and events across Kilimanoor, Vamanapuram & nearby areas with full installation. WhatsApp to book.",
     keywords: [
       "TV rental Kilimanoor",
       "Smart TV rent Kilimanoor",
@@ -529,7 +529,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "Do you provide TV rental service in Kilimanoor?",
-        a: "Yes! We deliver 43-inch Smart TVs to Kilimanoor and nearby areas including Vamanapuram and Kallambalam. Starts at ₹1,499 for 1-day (multi-day from ₹799/day).",
+        a: "Yes! We deliver 43-inch Smart TVs to Kilimanoor and nearby areas including Vamanapuram and Kallambalam. Starts at ₹1,499 for 1-day (multi-day from ₹999/day).",
       },
       {
         q: "What is included in the TV rental in Kilimanoor?",
@@ -555,7 +555,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Pothencode for birthday parties, family functions, wedding receptions, and gaming sessions. Doorstep delivery with full tripod stand setup included.",
     metaTitle: "43 Inch TV Rental in Pothencode | Smart TV for Rent | DPS Gaming Hub",
     metaDescription:
-      "Rent 43-inch Smart TV in Pothencode starting ₹1,499/day (longer rentals from ₹499/day). Doorstep delivery with tripod stand setup for parties, weddings & gaming across Pothencode.",
+      "Rent 43-inch Smart TV in Pothencode starting ₹1,499/day (longer rentals from ₹999/day). Doorstep delivery with tripod stand setup for parties, weddings & gaming across Pothencode.",
     keywords: [
       "TV rental Pothencode",
       "43 inch TV rental Pothencode",
@@ -599,13 +599,13 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Kazhakkoottam",
     ],
     contentStory:
-      "DPS Gaming Hub provides fast doorstep delivery of 43-inch Smart TVs to Pothencode and Santhigiri. We handle complete equipment transportation, adjustable tripod stand setup, and testing before handing over. Whether you need a display for a one-day function or a multi-week rental, we offer flexible rates starting at ₹1,499/day and down to ₹499/day for longer periods.",
+      "DPS Gaming Hub provides fast doorstep delivery of 43-inch Smart TVs to Pothencode and Santhigiri. We handle complete equipment transportation, adjustable tripod stand setup, and testing before handing over. Whether you need a display for a one-day function or a multi-week rental, we offer flexible rates starting at ₹1,499/day and down to ₹999/day for longer periods.",
     deliveryNote:
       "Express delivery covers Pothencode town, Santhigiri, Kattayikonam, and Vembayam Road within 30–45 minutes of booking confirmation.",
     faqs: [
       {
         q: "Can I rent a TV for 1 day in Pothencode?",
-        a: "Yes! 1-day TV rental in Pothencode is ₹1,499 with complete setup and delivery included. Long-term rentals (>7 days) reduce down to ₹499/day.",
+        a: "Yes! 1-day TV rental in Pothencode is ₹1,499 with complete setup and delivery included. Long-term rentals (10+ days) reduce down to ₹999/day.",
       },
       {
         q: "Do you provide stand and cables with the TV in Pothencode?",
@@ -627,7 +627,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Ultra-fast 5-minute TV rental delivery to Mangalapuram, Technocity, Life Science Park & Thonnakkal. High-definition 43-inch Smart TV with heavy-duty stand for corporate & private events.",
     metaTitle: "Smart TV Rental in Mangalapuram | 5-Min Delivery | DPS Gaming Hub",
     metaDescription:
-      "Rent 43-inch Smart TV in Mangalapuram from ₹1,499/day (longer rentals from ₹499/day). 5-min doorstep delivery to Technocity & Life Science Park with stand and setup.",
+      "Rent 43-inch Smart TV in Mangalapuram from ₹1,499/day (longer rentals from ₹999/day). 5-min doorstep delivery to Technocity & Life Science Park with stand and setup.",
     keywords: [
       "TV rental Mangalapuram",
       "43 inch TV rental Mangalapuram",
@@ -681,7 +681,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the TV rental rate in Mangalapuram?",
-        a: "1-day TV rental is ₹1,499. For multi-day and long-term bookings (>7 days), the price drops down to ₹499/day.",
+        a: "1-day TV rental is ₹1,499. For multi-day and long-term bookings (10+ days), the price drops down to ₹999/day.",
       },
       {
         q: "Do you deliver to Technocity office spaces in Mangalapuram?",
@@ -699,7 +699,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Alamcode for weddings, birthday parties, reception halls, and home use. Doorstep delivery with full tripod setup from our nearby Korani hub.",
     metaTitle: "43 Inch TV Rental in Alamcode | Smart TV for Rent | DPS Gaming Hub",
     metaDescription:
-      "Rent 43-inch Smart TV in Alamcode Attingal starting ₹1,499/day (longer rentals from ₹499/day). Fast doorstep delivery with stand & setup for wedding halls & events.",
+      "Rent 43-inch Smart TV in Alamcode Attingal starting ₹1,499/day (longer rentals from ₹999/day). Fast doorstep delivery with stand & setup for wedding halls & events.",
     keywords: [
       "TV rental Alamcode",
       "Smart TV rent Alamcode",
@@ -753,7 +753,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the cost of renting a TV in Alamcode?",
-        a: "1-day TV rental is ₹1,499 with stand and delivery included. Long-term rentals (>7 days) reduce down to ₹499/day.",
+        a: "1-day TV rental is ₹1,499 with stand and delivery included. Long-term rentals (10+ days) reduce down to ₹999/day.",
       },
       {
         q: "Can I combine a PS5 with the TV in Alamcode?",
@@ -771,7 +771,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Pallippuram, CRPF Camp, Technocity & Kaniyapuram. Fast doorstep delivery with heavy-duty stand, cables & full installation included.",
     metaTitle: "43 Inch Smart TV Rental in Pallippuram | Doorstep Delivery | DPS",
     metaDescription:
-      "Rent 43-inch Smart TV in Pallippuram from ₹1,499/day (longer rentals from ₹499/day). Express delivery to CRPF Camp, Technocity & Kaniyapuram with stand & setup.",
+      "Rent 43-inch Smart TV in Pallippuram from ₹1,499/day (longer rentals from ₹999/day). Express delivery to CRPF Camp, Technocity & Kaniyapuram with stand & setup.",
     keywords: [
       "TV rental Pallippuram",
       "43 inch TV rental Pallippuram",
@@ -824,7 +824,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the TV rental rate in Pallippuram?",
-        a: "1-day rental is ₹1,499. For rentals longer than 7 days, the price drops to ₹499/day.",
+        a: "1-day rental is ₹1,499. For rentals longer than 10+ days, the price drops to ₹999/day.",
       },
       {
         q: "Is a tripod stand included with the TV in Pallippuram?",
@@ -842,7 +842,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Kaniyapuram for events, marriage functions, community gatherings, and home entertainment. Doorstep delivery with full heavy-duty tripod stand setup.",
     metaTitle: "43 Inch Smart TV Rental in Kaniyapuram | Doorstep Setup | DPS",
     metaDescription:
-      "Rent 43-inch Smart TV in Kaniyapuram from ₹1,499/day (longer rentals from ₹499/day). Express delivery along NH66 & Pallippuram with tripod stand & on-site setup.",
+      "Rent 43-inch Smart TV in Kaniyapuram from ₹1,499/day (longer rentals from ₹999/day). Express delivery along NH66 & Pallippuram with tripod stand & on-site setup.",
     keywords: [
       "TV rental Kaniyapuram",
       "43 inch TV rental Kaniyapuram",
@@ -889,7 +889,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "What is the TV rental rate in Kaniyapuram?",
-        a: "1-day rental is ₹1,499 with delivery, stand, and installation included. Long-term rentals (>7 days) reduce down to ₹499/day.",
+        a: "1-day rental is ₹1,499 with delivery, stand, and installation included. Long-term rentals (10+ days) reduce down to ₹999/day.",
       },
       {
         q: "Do you deliver to apartments in Kaniyapuram?",
@@ -911,7 +911,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Nedumangad for wedding auditoriums, birthday parties, stage presentations, and home functions. Complete doorstep delivery with tripod stand setup.",
     metaTitle: "43 Inch TV Rental in Nedumangad | Smart TV on Rent | DPS",
     metaDescription:
-      "Rent 43-inch Smart TV in Nedumangad starting ₹1,499/day (longer rentals from ₹499/day). Doorstep delivery with tripod stand for wedding halls, expos & birthday parties.",
+      "Rent 43-inch Smart TV in Nedumangad starting ₹1,499/day (longer rentals from ₹999/day). Doorstep delivery with tripod stand for wedding halls, expos & birthday parties.",
     keywords: [
       "TV rental Nedumangad",
       "Smart TV rent Nedumangad",
@@ -963,7 +963,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the cost of renting a TV in Nedumangad?",
-        a: "1-day TV rental is ₹1,499 with tripod stand and delivery. Rentals longer than 7 days reduce down to ₹499/day.",
+        a: "1-day TV rental is ₹1,499 with tripod stand and delivery. Rentals longer than 10+ days reduce down to ₹999/day.",
       },
       {
         q: "How early should I book for an event in Nedumangad?",
@@ -981,7 +981,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Get a 43-inch Smart TV delivered to your event hall or residence in Vembayam. Flexible daily and weekly rental plans with heavy-duty stand and complete installation included.",
     metaTitle: "Smart TV Rental in Vembayam | 43 Inch TV for Rent | DPS Gaming Hub",
     metaDescription:
-      "Rent 43-inch Smart TV in Vembayam from ₹1,499/day (longer rentals from ₹499/day). Express delivery to MC Road, Thekkada & Pirappancode with full setup.",
+      "Rent 43-inch Smart TV in Vembayam from ₹1,499/day (longer rentals from ₹999/day). Express delivery to MC Road, Thekkada & Pirappancode with full setup.",
     keywords: [
       "TV rental Vembayam",
       "Smart TV rent Vembayam",
@@ -1028,7 +1028,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "What is the rental rate for a TV in Vembayam?",
-        a: "1-day TV rental is ₹1,499. For long-term bookings (>7 days), the daily rate reduces down to ₹499/day.",
+        a: "1-day TV rental is ₹1,499. For long-term bookings (10+ days), the daily rate reduces down to ₹999/day.",
       },
       {
         q: "Is delivery and setup included in Vembayam?",
@@ -1050,7 +1050,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Affordable 43-inch Smart TV on rent in Kadakkavoor, Nilakkamukku & Anjengo. Perfect for wedding functions, birthday parties, and gaming nights with full setup included.",
     metaTitle: "43 Inch TV Rental in Kadakkavoor | Doorstep Delivery | DPS",
     metaDescription:
-      "Rent 43-inch Smart TV in Kadakkavoor starting ₹1,499/day (longer rentals from ₹499/day). Doorstep delivery across Railway Station & Nilakkamukku with stand setup.",
+      "Rent 43-inch Smart TV in Kadakkavoor starting ₹1,499/day (longer rentals from ₹999/day). Doorstep delivery across Railway Station & Nilakkamukku with stand setup.",
     keywords: [
       "TV rental Kadakkavoor",
       "Smart TV rent Kadakkavoor",
@@ -1101,7 +1101,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the TV rental rate in Kadakkavoor?",
-        a: "1-day TV rental is ₹1,499 with complete setup. For multi-day rentals (>7 days), rates reduce down to ₹499/day.",
+        a: "1-day TV rental is ₹1,499 with complete setup. For multi-day rentals (10+ days), rates reduce down to ₹999/day.",
       },
       {
         q: "Can I rent both a PS5 and TV in Kadakkavoor?",
@@ -1119,7 +1119,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Navaikulam along the NH66 corridor. Ideal for wedding halls, birthday parties, cricket watch-parties, and temporary home setups.",
     metaTitle: "43 Inch Smart TV Rental in Navaikulam | Doorstep Delivery | DPS",
     metaDescription:
-      "Rent 43-inch Smart TV in Navaikulam starting ₹1,499/day (longer rentals from ₹499/day). Free doorstep delivery to 28th Mile & Sankaranarayana Temple with stand & setup.",
+      "Rent 43-inch Smart TV in Navaikulam starting ₹1,499/day (longer rentals from ₹999/day). Free doorstep delivery to 28th Mile & Sankaranarayana Temple with stand & setup.",
     keywords: [
       "TV rental Navaikulam",
       "43 inch TV rental Navaikulam",
@@ -1166,7 +1166,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "What is the cost of renting a TV in Navaikulam?",
-        a: "1-day TV rental is ₹1,499 with tripod stand and delivery. Rentals over 7 days drop to ₹499/day.",
+        a: "1-day TV rental is ₹1,499 with tripod stand and delivery. Rentals over 10+ days drop to ₹999/day.",
       },
       {
         q: "Do you deliver to wedding halls in Navaikulam?",
@@ -1188,7 +1188,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Doorstep 43-inch Smart TV rental in Parippally, Government Medical College & NH66. Perfect for medical college festivals, weddings, private parties, and gaming setups.",
     metaTitle: "43 Inch TV Rental in Parippally | Doorstep Delivery | DPS",
     metaDescription:
-      "Rent 43-inch Smart TV in Parippally starting ₹1,499/day (longer rentals from ₹499/day). Express delivery to Medical College, event auditoriums & homes with tripod stand.",
+      "Rent 43-inch Smart TV in Parippally starting ₹1,499/day (longer rentals from ₹999/day). Express delivery to Medical College, event auditoriums & homes with tripod stand.",
     keywords: [
       "TV rental Parippally",
       "Smart TV rent Parippally",
@@ -1239,7 +1239,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the TV rental rate in Parippally?",
-        a: "1-day rental is ₹1,499. For rentals longer than 7 days, the daily price reduces down to ₹499/day.",
+        a: "1-day rental is ₹1,499. For rentals longer than 10+ days, the daily price reduces down to ₹999/day.",
       },
       {
         q: "Can I book a PS5 + TV combo in Parippally?",
@@ -1257,7 +1257,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Thiruvallam with heavy-duty tripod stand. Fast doorstep delivery for wedding receptions, birthday parties, resort events & gaming setups along NH66 Bypass.",
     metaTitle: "43 Inch TV Rental in Thiruvallam | Smart TV for Events & Functions",
     metaDescription:
-      "Rent 43-inch Smart TV in Thiruvallam starting ₹1,499/day (>7 days from ₹499/day). Heavy-duty tripod stand, transport & setup included for wedding auditoriums, resorts & birthday parties.",
+      "Rent 43-inch Smart TV in Thiruvallam starting ₹1,499/day (10+ days from ₹999/day). Heavy-duty tripod stand, transport & setup included for wedding auditoriums, resorts & birthday parties.",
     keywords: [
       "TV rental Thiruvallam",
       "43 inch TV rental Thiruvallam",
@@ -1311,7 +1311,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "How much does it cost to rent a 43-inch TV in Thiruvallam?",
-        a: "Our 1-day rental is ₹1,499. For extended bookings longer than 7 days, the daily price drops down to ₹499/day.",
+        a: "Our 1-day rental is ₹1,499. For extended bookings longer than 10+ days, the daily price drops down to ₹999/day.",
       },
       {
         q: "Do you supply a tripod stand with the TV in Thiruvallam?",
@@ -1337,7 +1337,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Thirumala for birthday celebrations, marriage functions, and gaming weekends. Fast doorstep delivery with adjustable tripod stand included.",
     metaTitle: "43 Inch TV Rental in Thirumala | Smart TV for Events & Parties",
     metaDescription:
-      "Rent 43-inch Smart TV in Thirumala starting ₹1,499/day (>7 days from ₹499/day). Professional tripod stand & doorstep delivery for wedding auditoriums, home cinema & birthdays.",
+      "Rent 43-inch Smart TV in Thirumala starting ₹1,499/day (10+ days from ₹999/day). Professional tripod stand & doorstep delivery for wedding auditoriums, home cinema & birthdays.",
     keywords: [
       "TV rental Thirumala",
       "43 inch TV rental Thirumala",
@@ -1390,7 +1390,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "What is the 1-day TV rental price in Thirumala?",
-        a: "A 1-day rental is ₹1,499. For rentals exceeding 7 days, the daily price decreases to ₹499/day.",
+        a: "A 1-day rental is ₹1,499. For rentals exceeding 10+ days, the daily price decreases to ₹999/day.",
       },
       {
         q: "Does the rental include a stand and cables?",
@@ -1412,7 +1412,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Ultra-fast 5-minute TV rental delivery in Thonnakkal, Technocity & Bio 360 Life Sciences Park. Rent a 43\" Smart TV with tripod stand for expos, corporate demos & home events.",
     metaTitle: "43 Inch TV Rental in Thonnakkal | 5-Min Delivery | DPS Gaming Hub",
     metaDescription:
-      "Rent 43-inch Smart TV in Thonnakkal starting ₹1,499/day (>7 days from ₹499/day). 5-minute delivery to Technocity & Bio 360 Life Sciences Park with tripod stand & full setup.",
+      "Rent 43-inch Smart TV in Thonnakkal starting ₹1,499/day (10+ days from ₹999/day). 5-minute delivery to Technocity & Bio 360 Life Sciences Park with tripod stand & full setup.",
     keywords: [
       "TV rental Thonnakkal",
       "43 inch TV rental Thonnakkal",
@@ -1466,7 +1466,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       },
       {
         q: "What is the TV rental rate in Thonnakkal?",
-        a: "1-day rental is ₹1,499. For extended bookings (>7 days), the price drops down to ₹499/day.",
+        a: "1-day rental is ₹1,499. For extended bookings (10+ days), the price drops down to ₹999/day.",
       },
       {
         q: "Is a tripod stand included?",
@@ -1484,7 +1484,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Murukkumpuzha for marriage halls, community events, birthday bashes, and gaming parties. Fast delivery with heavy-duty tripod stand included.",
     metaTitle: "43 Inch TV Rental in Murukkumpuzha | Smart TV for Events & Functions",
     metaDescription:
-      "Rent 43-inch Smart TV in Murukkumpuzha starting ₹1,499/day (>7 days from ₹499/day). Free doorstep setup, tripod stand & cables for wedding halls & birthday parties.",
+      "Rent 43-inch Smart TV in Murukkumpuzha starting ₹1,499/day (10+ days from ₹999/day). Free doorstep setup, tripod stand & cables for wedding halls & birthday parties.",
     keywords: [
       "TV rental Murukkumpuzha",
       "43 inch TV rental Murukkumpuzha",
@@ -1533,7 +1533,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "What is the TV rental cost in Murukkumpuzha?",
-        a: "1-day rental is ₹1,499. For bookings longer than 7 days, the daily price reduces to ₹499/day.",
+        a: "1-day rental is ₹1,499. For bookings longer than 10+ days, the daily price reduces to ₹999/day.",
       },
       {
         q: "Can I get the TV delivered to an auditorium in Murukkumpuzha?",
@@ -1551,7 +1551,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Kallara for weddings, birthdays, sports watch parties, and gaming nights. Doorstep delivery with heavy-duty tripod stand included.",
     metaTitle: "43 Inch TV Rental in Kallara | Smart TV for Events & Weddings",
     metaDescription:
-      "Rent 43-inch Smart TV in Kallara starting ₹1,499/day (>7 days from ₹499/day). Professional tripod stand & doorstep delivery for marriage auditoriums & celebrations.",
+      "Rent 43-inch Smart TV in Kallara starting ₹1,499/day (10+ days from ₹999/day). Professional tripod stand & doorstep delivery for marriage auditoriums & celebrations.",
     keywords: [
       "TV rental Kallara",
       "43 inch TV rental Kallara",
@@ -1603,7 +1603,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "What is the 1-day rental rate for a TV in Kallara?",
-        a: "1-day rental is ₹1,499. For rentals longer than 7 days, the price drops to ₹499/day.",
+        a: "1-day rental is ₹1,499. For rentals longer than 10+ days, the price drops to ₹999/day.",
       },
       {
         q: "Do you deliver to auditoriums in Kallara?",
@@ -1621,7 +1621,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Kariavattom for Greenfield Stadium events, campus festivals, apartment parties & gaming marathons. Doorstep delivery with tripod stand included.",
     metaTitle: "43 Inch TV Rental in Kariavattom | TV for Greenfield Stadium & Events",
     metaDescription:
-      "Rent 43-inch Smart TV in Kariavattom starting ₹1,499/day (>7 days from ₹499/day). Fast delivery to Greenfield Stadium, University hostels & Technopark Phase 3 apartments.",
+      "Rent 43-inch Smart TV in Kariavattom starting ₹1,499/day (10+ days from ₹999/day). Fast delivery to Greenfield Stadium, University hostels & Technopark Phase 3 apartments.",
     keywords: [
       "TV rental Kariavattom",
       "43 inch TV rental Kariavattom",
@@ -1671,7 +1671,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "How much is TV rental in Kariavattom?",
-        a: "A 1-day rental is ₹1,499. For rentals exceeding 7 days, the price drops down to ₹499/day.",
+        a: "A 1-day rental is ₹1,499. For rentals exceeding 10+ days, the price drops down to ₹999/day.",
       },
       {
         q: "Can students rent a TV for weekend gaming?",
@@ -1689,7 +1689,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Sreekaryam for CET college fests, apartment parties, birthday events, and esports tournaments. Fast doorstep delivery with tripod stand included.",
     metaTitle: "43 Inch TV Rental in Sreekaryam | TV for CET & Events",
     metaDescription:
-      "Rent 43-inch Smart TV in Sreekaryam starting ₹1,499/day (>7 days from ₹499/day). Quick delivery to CET Engineering College, hostels & apartments with tripod stand & cables.",
+      "Rent 43-inch Smart TV in Sreekaryam starting ₹1,499/day (10+ days from ₹999/day). Quick delivery to CET Engineering College, hostels & apartments with tripod stand & cables.",
     keywords: [
       "TV rental Sreekaryam",
       "43 inch TV rental Sreekaryam",
@@ -1740,7 +1740,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "What is the TV rental price in Sreekaryam?",
-        a: "1-day rental is ₹1,499. For bookings longer than 7 days, the daily price decreases to ₹499/day.",
+        a: "1-day rental is ₹1,499. For bookings longer than 10+ days, the daily price decreases to ₹999/day.",
       },
       {
         q: "Can we rent a PS5 together with the TV?",
@@ -1758,7 +1758,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
       "Rent a 43-inch Smart TV in Ulloor for Medical College events, wedding halls, birthday celebrations, and gaming sessions. Fast doorstep delivery with heavy-duty tripod stand included.",
     metaTitle: "43 Inch TV Rental in Ulloor | TV for Medical College & Functions",
     metaDescription:
-      "Rent 43-inch Smart TV in Ulloor starting ₹1,499/day (>7 days from ₹499/day). Doorstep delivery with tripod stand for Trivandrum Medical College, wedding halls & parties.",
+      "Rent 43-inch Smart TV in Ulloor starting ₹1,499/day (10+ days from ₹999/day). Doorstep delivery with tripod stand for Trivandrum Medical College, wedding halls & parties.",
     keywords: [
       "TV rental Ulloor",
       "43 inch TV rental Ulloor",
@@ -1810,7 +1810,7 @@ export const TV_LOCATION_PAGES: Record<string, TvLocationPage> = {
     faqs: [
       {
         q: "What is the TV rental rate in Ulloor?",
-        a: "1-day rental is ₹1,499. For rentals longer than 7 days, the daily price drops to ₹499/day.",
+        a: "1-day rental is ₹1,499. For rentals longer than 10+ days, the daily price drops to ₹999/day.",
       },
       {
         q: "Is transport and setup included in Ulloor?",

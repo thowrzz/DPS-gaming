@@ -6,14 +6,13 @@ export interface NavItem {
 
 export const MAIN_NAV_ITEMS: NavItem[] = [
   { label: "Overview", href: "/" },
-  { label: "TV Rental", href: "/tv-rental", badge: "New" },
-  { label: "Rentals", href: "/rentals", badge: "Hot" },
-  { label: "Gaming Setups", href: "/gaming" },
+  { label: "TV Rental", href: "/tv-rental", badge: "₹999/10d+" },
+  { label: "PS5 & Rentals", href: "/rentals", badge: "GTA 6" },
+  { label: "Games", href: "/gaming", badge: "GTA 6" },
+  { label: "Book Now", href: "/book", badge: "Instant" },
   { label: "Pricing", href: "/pricing" },
   { label: "Membership", href: "/membership" },
-  { label: "Tournaments", href: "/tournaments", badge: "Live" },
-  { label: "Gallery", href: "/gallery" },
-  { label: "About", href: "/about" },
+  { label: "Tournaments", href: "/tournaments" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
 ];
@@ -24,11 +23,11 @@ export const FOOTER_SECTIONS = [
   {
     title: "TV & Console Rentals",
     links: [
-      { label: "PS5 Console Rental (₹949/day)", href: "/rentals#ps5-rental" },
-      { label: "43\" Smart TV Rental (from ₹1,499/day)", href: "/tv-rental" },
-      { label: "PS5 + TV Combo Setup", href: "/tv-rental" },
-      { label: "Wedding & Event Displays", href: "/tv-rental" },
-      { label: "Corporate Expo Rentals", href: "/tv-rental" },
+      { label: "PS5 Rental (₹949/day • GTA 6 Ready)", href: "/rentals" },
+      { label: "43\" Smart TV (₹1,499 | 10+d: ₹999/day)", href: "/tv-rental" },
+      { label: "Online Rental Booking Calculator", href: "/book" },
+      { label: "PS5 Games (Free & Premium List)", href: "/gaming" },
+      { label: "Wedding & Corporate Event TVs", href: "/tv-rental" },
     ],
   },
   {

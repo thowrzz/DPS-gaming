@@ -3,11 +3,34 @@ import { SITE_CONFIG } from "@/constants/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-      disallow: ["/api/", "/_next/"],
-    },
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/api/", "/_next/"],
+      },
+      {
+        userAgent: [
+          "GPTBot",
+          "ChatGPT-User",
+          "OAI-SearchBot",
+          "ClaudeBot",
+          "Claude-Web",
+          "anthropic-ai",
+          "PerplexityBot",
+          "Google-Extended",
+          "Googlebot",
+          "Bingbot",
+          "Applebot",
+          "Applebot-Extended",
+          "Meta-ExternalAgent",
+          "DuckAssistBot",
+          "cohere-ai",
+        ],
+        allow: "/",
+      },
+    ],
     sitemap: `${SITE_CONFIG.url}/sitemap.xml`,
+    host: SITE_CONFIG.url,
   };
 }

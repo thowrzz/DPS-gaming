@@ -9,7 +9,8 @@ import { BadgeTag } from "@/components/ui/BadgeTag";
 import { BookingCTA } from "@/components/sections/BookingCTA";
 import { LocationMapSection } from "@/components/sections/LocationMapSection";
 import { SchemaScript } from "@/components/common/SchemaScript";
-import { getLocalBusinessSchema, getBreadcrumbSchema } from "@/lib/schema";
+import { getLocalBusinessSchema, getBreadcrumbSchema, getRentalServiceSchema } from "@/lib/schema";
+import { SITE_CONFIG } from "@/constants/site";
 import { MapPin, CheckCircle2, Navigation, Gamepad2, ArrowRight } from "lucide-react";
 
 export async function generateStaticParams() {
@@ -32,6 +33,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: pageData.metaTitle,
     description: pageData.metaDescription,
     keywords: pageData.keywords,
+    alternates: {
+      canonical: `${SITE_CONFIG.url}/location/${pageData.slug}`,
+    },
+    openGraph: {
+      title: pageData.metaTitle,
+      description: pageData.metaDescription,
+      url: `${SITE_CONFIG.url}/location/${pageData.slug}`,
+      type: "website",
+    },
   };
 }
 
@@ -44,6 +54,7 @@ export default async function LocalSEOPage({ params }: { params: Promise<{ slug:
   }
 
   const localSchema = getLocalBusinessSchema();
+  const rentalSchema = getRentalServiceSchema();
   const breadcrumbSchema = getBreadcrumbSchema([
     { name: "Home", item: "/" },
     { name: "Locations", item: "/contact" },
@@ -53,6 +64,7 @@ export default async function LocalSEOPage({ params }: { params: Promise<{ slug:
   return (
     <>
       <SchemaScript schemaData={localSchema} />
+      <SchemaScript schemaData={rentalSchema} />
       <SchemaScript schemaData={breadcrumbSchema} />
 
       <div className="pt-28 pb-20 bg-[#030712] space-y-20">

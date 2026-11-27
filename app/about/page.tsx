@@ -10,7 +10,17 @@ import { Sparkles, Shield, Cpu, HeartHandshake, ArrowRight } from "lucide-react"
 export const metadata = {
   title: "About DPS Gaming Hub | Luxury PS5 Lounge in Korani, Kerala",
   description:
-    "Learn about DPS Gaming Hub, created by Digital Product Solutions. Kerala's premier luxury technology lounge situated between Attingal and Kazhakkoottam.",
+    "Learn about DPS Gaming Hub, created by Digital Product Solutions. Kerala's premier luxury technology lounge and PS5 & 43\" Smart TV rental hub situated between Attingal and Kazhakkoottam.",
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/about`,
+  },
+  openGraph: {
+    title: "About DPS Gaming Hub | Luxury PS5 Lounge in Korani, Kerala",
+    description:
+      "Learn about DPS Gaming Hub, created by Digital Product Solutions. Kerala's premier luxury technology lounge situated between Attingal and Kazhakkoottam.",
+    url: `${SITE_CONFIG.url}/about`,
+    type: "website",
+  },
 };
 
 export default function AboutPage() {

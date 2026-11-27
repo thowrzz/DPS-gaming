@@ -22,7 +22,7 @@ export function LaunchBanner() {
             <a
               href="https://digitalproductsolutions.in"
               target="_blank"
-              rel="noopener dofollow"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-[#7DD3FC] hover:text-white font-semibold underline underline-offset-2 transition-colors"
               title="Visit Digital Product Solutions - Parent Company"
             >

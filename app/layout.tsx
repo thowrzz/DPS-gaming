@@ -30,8 +30,11 @@ export const metadata: Metadata = {
     google: SITE_CONFIG.googleSiteVerification,
   },
   keywords: [
-    // PS5 Rental Keywords
+    // PS5 & GTA 6 Rental Keywords
     "PS5 Rental Trivandrum",
+    "GTA 6 PS5 Rental Trivandrum",
+    "Rent PS5 with GTA 6 Kerala",
+    "GTA 6 Gaming Lounge Trivandrum",
     "PS5 Rental Attingal",
     "PS5 Rental Kazhakkoottam",
     "PS5 Rental Technopark",
@@ -119,6 +122,9 @@ export default function RootLayout({
         <link rel="icon" href="/icon.png" type="image/png" sizes="any" />
         <link rel="shortcut icon" href="/favicon.png" type="image/png" />
         <link rel="apple-touch-icon" href="/apple-icon.png" />
+        <link rel="author" href="/llms.txt" />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Summary" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM Full Knowledge Base" />
         <SchemaScript schemaData={localSchema} />
         <SchemaScript schemaData={rentalSchema} />
         <GoogleAnalytics />

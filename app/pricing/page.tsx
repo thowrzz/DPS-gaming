@@ -3,12 +3,23 @@ import { PricingSection } from "@/components/sections/PricingSection";
 import { BookingCTA } from "@/components/sections/BookingCTA";
 import { BadgeTag } from "@/components/ui/BadgeTag";
 import { GlassCard } from "@/components/ui/GlassCard";
+import { SITE_CONFIG } from "@/constants/site";
 import { GraduationCap, Moon, Gift } from "lucide-react";
 
 export const metadata = {
-  title: "Gaming Pricing & Night Passes | DPS Gaming Hub Korani",
+  title: "PS5 & TV Rental Rates + Gaming Passes | DPS Gaming Hub",
   description:
-    "Explore transparent PS5 lounge hourly rates, student passes, night owl passes, and squad birthday packages at Korani, between Attingal and Kazhakkoottam.",
+    "Explore transparent PS5 rental rates (₹949/day with limited free games; GTA 6 & premium games extra), 43\" Smart TV rental plans (₹1,499/day for 1-day, ₹999/day for 10+ days), and PS5 lounge hourly passes at Korani, Trivandrum.",
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/pricing`,
+  },
+  openGraph: {
+    title: "PS5 & TV Rental Rates + Gaming Passes | DPS Gaming Hub",
+    description:
+      "Explore transparent PS5 rental rates (₹949/day with limited free games; GTA 6 & premium games extra), 43\" Smart TV rental plans (₹1,499/day for 1-day, ₹999/day for 10+ days), and PS5 lounge hourly passes at Korani, Trivandrum.",
+    url: `${SITE_CONFIG.url}/pricing`,
+    type: "website",
+  },
 };
 
 export default function PricingPage() {

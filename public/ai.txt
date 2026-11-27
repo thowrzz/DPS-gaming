@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# AI & LLM Discovery Resources
+LLMs-Txt: https://gaming.digitalproductsolutions.in/llms.txt
+LLMs-Full-Txt: https://gaming.digitalproductsolutions.in/llms-full.txt
+Sitemap: https://gaming.digitalproductsolutions.in/sitemap.xml

@@ -129,8 +129,8 @@ export function getRentalServiceSchema() {
       itemListElement: [
         {
           "@type": "Product",
-          name: "PS5 Console Rental",
-          description: "PlayStation 5 console rental with pre-installed games, DualSense controller, doorstep delivery across Trivandrum.",
+          name: "PS5 Console Rental (GTA 6 & Top Titles Available)",
+          description: "PlayStation 5 console rental at ₹949/day with limited free games included (EA FC, eFootball, Tekken 8, GTA V). Premium blockbuster titles like GTA 6 and Spider-Man 2 available with an extra game charge accordingly. Doorstep delivery across Trivandrum (delivery charges apply by location).",
           image: [
             `${SITE_CONFIG.url}/ps5-controller.png`,
             `${SITE_CONFIG.url}/hero-bg.png`,
@@ -194,8 +194,8 @@ export function getRentalServiceSchema() {
           },
           aggregateRating: {
             "@type": "AggregateRating",
-            ratingValue: "4.8",
-            reviewCount: "150",
+            ratingValue: "4.9",
+            reviewCount: "165",
             bestRating: "5",
             worstRating: "1",
           },
@@ -204,7 +204,7 @@ export function getRentalServiceSchema() {
               "@type": "Review",
               author: { "@type": "Person", name: "Akhil V." },
               reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-              reviewBody: "Awesome PS5 rental service! Delivered right to my room with all games pre-installed.",
+              reviewBody: "Awesome PS5 rental service! Delivered right to my room with free games included and GTA 6 option.",
               datePublished: "2026-07-10",
             },
           ],
@@ -212,7 +212,7 @@ export function getRentalServiceSchema() {
         {
           "@type": "Product",
           name: "43\" Smart TV Rental with Tripod Stand",
-          description: "43 inch Smart TV rental with heavy-duty tripod stand, transport, and installation for weddings, birthdays, corporate events, and trade shows in Trivandrum. 1-Day rental at ₹1,499, multi-day from ₹799/day.",
+          description: "43 inch 4K Smart TV rental with heavy-duty tripod stand, transport, and installation for weddings, birthdays, corporate events, and home use in Trivandrum. 1-Day rental at ₹1,499/day, 10+ days at ₹999/day (delivery charges apply by location).",
           image: [
             `${SITE_CONFIG.url}/lounge-setup.png`,
             `${SITE_CONFIG.url}/hero-bg.png`,
@@ -223,8 +223,8 @@ export function getRentalServiceSchema() {
           },
           offers: {
             "@type": "AggregateOffer",
-            url: `${SITE_CONFIG.url}/rentals`,
-            lowPrice: "499",
+            url: `${SITE_CONFIG.url}/tv-rental`,
+            lowPrice: "999",
             highPrice: "1499",
             priceCurrency: "INR",
             offerCount: "4",

@@ -3,12 +3,23 @@ import Image from "next/image";
 import { BadgeTag } from "@/components/ui/BadgeTag";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { BookingCTA } from "@/components/sections/BookingCTA";
+import { SITE_CONFIG } from "@/constants/site";
 import { Camera, Sparkles } from "lucide-react";
 
 export const metadata = {
   title: "Lounge Gallery & Visual Showcase | DPS Gaming Hub Korani",
   description:
     "Explore the high-resolution visual gallery of DPS Gaming Hub Korani. Luxury dark gaming interior, Ultra High-Definition displays, DualSense Edge controllers, and VIP recliners.",
+  alternates: {
+    canonical: `${SITE_CONFIG.url}/gallery`,
+  },
+  openGraph: {
+    title: "Lounge Gallery & Visual Showcase | DPS Gaming Hub Korani",
+    description:
+      "Explore the high-resolution visual gallery of DPS Gaming Hub Korani. Luxury dark gaming interior, Ultra High-Definition displays, DualSense Edge controllers, and VIP recliners.",
+    url: `${SITE_CONFIG.url}/gallery`,
+    type: "website",
+  },
 };
 
 const GALLERY_IMAGES = [
