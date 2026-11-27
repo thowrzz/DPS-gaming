@@ -292,6 +292,54 @@ export function getRentalServiceSchema() {
             },
           ],
         },
+        {
+          "@type": "Product",
+          name: "PS5 Console + 43\" Smart TV Combo Rental",
+          description: "Complete portable gaming and event entertainment combo in Trivandrum: PlayStation 5 console, DualSense controllers, limited free games (GTA 6 & premium games available as add-on), and 43-inch 4K Smart TV with heavy-duty tripod stand. Starting at ₹2,299/day (delivery charges apply by location).",
+          image: [
+            `${SITE_CONFIG.url}/hero-bg.png`,
+            `${SITE_CONFIG.url}/lounge-setup.png`,
+          ],
+          brand: {
+            "@type": "Brand",
+            name: SITE_CONFIG.name,
+          },
+          offers: {
+            "@type": "Offer",
+            url: `${SITE_CONFIG.url}/rentals`,
+            price: "2299",
+            priceCurrency: "INR",
+            priceValidUntil: "2027-12-31",
+            validFrom: "2025-01-01",
+            availability: "https://schema.org/InStock",
+            itemCondition: "https://schema.org/NewCondition",
+            seller: {
+              "@type": "Organization",
+              name: SITE_CONFIG.name,
+            },
+            eligibleDuration: {
+              "@type": "QuantitativeValue",
+              value: 1,
+              unitCode: "DAY",
+            },
+          },
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: "4.9",
+            reviewCount: "94",
+            bestRating: "5",
+            worstRating: "1",
+          },
+          review: [
+            {
+              "@type": "Review",
+              author: { "@type": "Person", name: "Arun Kumar" },
+              reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+              reviewBody: "Rented the PS5 + 43 inch Smart TV combo for a birthday gaming party near Kazhakkoottam. Full setup with tripod stand was seamless!",
+              datePublished: "2026-08-01",
+            },
+          ],
+        },
       ],
     },
   };
