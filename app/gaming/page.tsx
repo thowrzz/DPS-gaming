@@ -33,7 +33,7 @@ export default function GamingPage() {
           <span className="text-gradient-blue">Free Bundle + Premium Add-Ons.</span>
         </h1>
         <p className="text-[#CBD5E1] text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-          Every PS5 console rental (₹949/day) includes a curated bundle of <strong className="text-white">limited free games</strong> (EA FC, eFootball, Tekken 8, GTA V, It Takes Two). Want <strong className="text-[#38BDF8]">Grand Theft Auto VI (GTA 6)</strong>, Spider-Man 2, or other blockbuster releases? Add any premium title for a small extra charge accordingly!
+          Every PS5 console rental (<strong className="text-white">starting at ₹949/day</strong>) includes a curated bundle of <strong className="text-white">limited free games</strong> (EA FC, eFootball, Tekken 8, GTA V, It Takes Two). Want <strong className="text-[#38BDF8]">Grand Theft Auto VI (GTA 6)</strong>, Spider-Man 2, or other blockbuster releases? Add any premium title for a small extra charge accordingly!
         </p>
 
         {/* Transparent Policy Pill */}
@@ -43,7 +43,7 @@ export default function GamingPage() {
             <div>
               <strong className="text-white block">How Our PS5 Game Pricing Works:</strong>
               <span className="text-[#94A3B8]">
-                • <strong className="text-[#22C55E]">Limited Free Games:</strong> Included free with every ₹949/day PS5 rental.<br />
+                • <strong className="text-[#22C55E]">Limited Free Games:</strong> Included free with every PS5 rental (starting at ₹949/day).<br />
                 • <strong className="text-[#38BDF8]">Premium Titles (GTA 6, etc.):</strong> Extra game charges apply accordingly per title/duration.
               </span>
             </div>

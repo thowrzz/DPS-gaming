@@ -128,8 +128,8 @@ export function Hero() {
                 {/* Price Display */}
                 <div className="my-4 p-4 rounded-2xl bg-[#030712]/80 border border-[#1E293B] flex items-baseline justify-between">
                   <div>
-                    <span className="text-xs uppercase tracking-widest text-[#94A3B8] font-semibold block">1 DAY RENTAL</span>
-                    <span className="text-[11px] text-[#38BDF8]">Multi-day discounts available</span>
+                    <span className="text-xs uppercase tracking-widest text-[#38BDF8] font-bold block">STARTING AT</span>
+                    <span className="text-[11px] text-[#94A3B8]">With limited free games • Premium extra</span>
                   </div>
                   <div className="flex items-baseline gap-1">
                     <span className="text-3xl sm:text-4xl font-extrabold text-white">₹949</span>

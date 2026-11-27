@@ -196,6 +196,11 @@ export function PricingSection() {
                   </div>
 
                   <div className="pt-2">
+                    {activeTab === "rental" && (
+                      <span className="text-[10px] uppercase tracking-widest text-[#38BDF8] font-extrabold block mb-0.5">
+                        Starting at
+                      </span>
+                    )}
                     <div className="flex items-baseline gap-1">
                       <span className="text-4xl sm:text-5xl font-black text-white">{tier.price}</span>
                     </div>

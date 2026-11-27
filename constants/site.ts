@@ -11,13 +11,13 @@ export const SITE_CONFIG = {
   googleSiteVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "GSC-DPS-GAMING-HUB-VERIFICATION-TOKEN",
   metaTitle: "TV & PS5 Rental Trivandrum | GTA 6 PS5 & 43\" Smart TV for Rent | DPS Gaming Hub",
   metaDescription:
-    "#1 PS5 & TV Rental in Trivandrum. Rent PS5 Console (₹949/day with GTA 6 & top games; limited free games included, premium titles extra as applicable) & 43\" Smart TV (₹1,499/day for 1-day, ₹999/day for 10+ days). Doorstep delivery across Attingal, Alamcode, Mangalapuram, Pothencode, Pallippuram, Kilimanoor, Varkala & Kazhakkoottam (extra delivery charges apply by location).",
+    "#1 PS5 & TV Rental in Trivandrum. Rent PS5 Console (starting at ₹949/day with limited free games included; GTA 6 & premium titles extra as applicable) & 43\" Smart TV (₹1,499/day for 1-day, ₹999/day for 10+ days). Doorstep delivery across Attingal, Alamcode, Mangalapuram, Pothencode, Pallippuram, Kilimanoor, Varkala & Kazhakkoottam (extra delivery charges apply by location).",
 
   rentals: {
     ps5PerDay: "₹949",
-    ps5PerDayText: "₹949 / Day (Limited Free Games • Premium Titles Extra)",
+    ps5PerDayText: "Starting at ₹949 / Day (Limited Free Games • Premium Titles Extra)",
     tvPerDay: "₹1,499",
-    tvPerDayText: "₹1,499 / Day (1-Day) | ₹999/Day (10+ Days)",
+    tvPerDayText: "Starting at ₹1,499 / Day (1-Day) | ₹999/Day (10+ Days)",
     tvSpecs: "43\" Smart TV with Heavy Duty Tripod Stand",
     deliveryAreas: "Attingal, Alamcode, Mangalapuram, Thonnakkal, Pothencode, Pallippuram, Murukkumpuzha, Kaniyapuram, Kilimanoor, Venjaramoodu, Varkala, Chirayinkeezhu, Kadakkavoor, Kallambalam, Navaikulam, Parippally, Nedumangad, Vembayam, Kallara, Kariavattom, Sreekaryam, Ulloor, Thiruvallam, Thirumala, Kattakada, Kazhakkoottam & Technopark",
     deliveryNote: "Free delivery in select nearby hubs; extra delivery charges apply depending on your exact location and distance.",
@@ -45,7 +45,7 @@ export const SITE_CONFIG = {
     whatsappMessage:
       "Hello DPS Gaming Hub, I want to inquire about renting a PS5 (GTA 6 / FIFA) or 43\" Smart TV, or booking a lounge session.",
     whatsappPs5Message:
-      "Hello DPS Gaming Hub! I want to rent a PS5 Console (₹949/day). Please share available free games, GTA 6 / premium game charges & delivery details for my location.",
+      "Hello DPS Gaming Hub! I want to rent a PS5 Console (starting at ₹949/day). Please share available free games, GTA 6 / premium game charges & delivery details for my location.",
     whatsappTvMessage:
       "Hello DPS Gaming Hub! I want to rent a 43\" Smart TV (₹1,499 for 1 day / ₹999/day for 10+ days). Please share availability and delivery details for my location.",
     whatsappLoungeMessage:

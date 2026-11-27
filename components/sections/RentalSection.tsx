@@ -32,7 +32,7 @@ export function RentalSection() {
     {
       step: "01",
       title: "Choose Gear & Games",
-      description: "Select PS5 Console (₹949/day with limited free games; GTA 6 & premium games extra) or 43\" Smart TV (₹1,499/day; ₹999/day for 10+ days).",
+      description: "Select PS5 Console (starting at ₹949/day with limited free games; GTA 6 & premium games extra) or 43\" Smart TV (₹1,499/day; ₹999/day for 10+ days).",
       icon: Gamepad2,
     },
     {
@@ -207,7 +207,7 @@ export function RentalSection() {
               </div>
               <h3 className="text-2xl font-bold text-white">We Deliver &amp; Install Across All Places in Trivandrum</h3>
               <p className="text-sm text-[#94A3B8] mt-1 max-w-2xl">
-                On-time doorstep delivery for PS5 rentals (₹949/day • GTA 6 available, limited free games included) &amp; 43&quot; Smart TV rentals (₹1,499/day | ₹999/day for 10+ days). Extra delivery charges apply according to location.
+                On-time doorstep delivery for PS5 rentals (starting at ₹949/day • GTA 6 available, limited free games included) &amp; 43&quot; Smart TV rentals (₹1,499/day | ₹999/day for 10+ days). Extra delivery charges apply according to location.
               </p>
             </div>
             <a

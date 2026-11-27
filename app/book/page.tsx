@@ -123,8 +123,8 @@ Please confirm my station reservation!`;
 *Phone:* ${phone || "Not provided"}
 *Delivery Location:* ${deliveryLocation} (${isNearHub ? "Hub Zone" : "Extra location delivery charge as applicable"})
 *Start Date:* ${date} (${time})
-*Duration:* ${rentalDays} Day(s) @ ₹${perDayRate}/day
-*Estimated Base Total:* ₹${totalBaseEstimate.toLocaleString("en-IN")} + applicable game/delivery charges
+*Duration:* ${rentalDays} Day(s) (Starting at ₹${perDayRate}/day)
+*Estimated Base Total:* Starting at ₹${totalBaseEstimate.toLocaleString("en-IN")} + applicable game/delivery charges
 ${
   mode !== "tv"
     ? `*Included Free Game:* ${selectedFreeGame}
@@ -174,10 +174,10 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
       {/* Mode Switcher Tabs */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-8">
         {[
-          { id: "ps5", label: "PS5 Rental", sub: "₹949/day • GTA 6", icon: Gamepad2 },
+          { id: "ps5", label: "PS5 Rental", sub: "Starting at ₹949/day", icon: Gamepad2 },
           { id: "tv", label: "43\" TV Rental", sub: "₹1,499 (10+d: ₹999)", icon: Tv },
-          { id: "combo", label: "PS5 + TV Combo", sub: "Full Event Setup", icon: Sparkles },
-          { id: "lounge", label: "Korani Lounge", sub: "From ₹89/hr", icon: Users },
+          { id: "combo", label: "PS5 + TV Combo", sub: "Starting at ₹2,299/d", icon: Sparkles },
+          { id: "lounge", label: "Korani Lounge", sub: "Starting at ₹89/hr", icon: Users },
         ].map((tab) => {
           const Icon = tab.icon;
           const active = mode === tab.id;
@@ -233,7 +233,7 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
                     Number of Rental Days: <strong className="text-white text-base">{rentalDays} {rentalDays === 1 ? "Day" : "Days"}</strong>
                   </span>
                   <span className="text-xs font-bold text-[#38BDF8]">
-                    Rate: ₹{perDayRate}/day
+                    Starting at ₹{perDayRate}/day
                   </span>
                 </div>
 
@@ -514,7 +514,7 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
               </span>
               <span className="text-xs text-[#38BDF8] font-medium block">
                 {mode !== "lounge"
-                  ? `Location: ${deliveryLocation} • Rate: ₹${perDayRate}/day`
+                  ? `Location: ${deliveryLocation} • Starting at ₹${perDayRate}/day`
                   : `${currentPass.duration}`}
               </span>
               <span className="text-[11px] text-[#94A3B8] block">
@@ -524,8 +524,8 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
               </span>
             </div>
             <div className="text-center sm:text-right shrink-0">
-              <span className="text-[10px] uppercase tracking-wider text-[#94A3B8] block">
-                Estimated Base Price
+              <span className="text-[10px] uppercase tracking-wider text-[#38BDF8] font-bold block">
+                Starting At (Base Estimate)
               </span>
               <span className="text-3xl font-black text-white">
                 ₹{totalBaseEstimate.toLocaleString("en-IN")}

@@ -10,7 +10,7 @@ export const FAQS_LIST: FAQItem[] = [
     id: "faq-gta6-games-policy",
     question: "Is GTA 6 available, and are all PS5 games free with the rental?",
     answer:
-      "Yes, we have Grand Theft Auto VI (GTA 6) along with 50+ flagship PS5 titles! Every PS5 rental (₹949/day) includes a curated bundle of limited free games (such as EA FC / FIFA, eFootball, Tekken 8, GTA V, and It Takes Two). Specific premium or blockbuster titles like GTA 6, Marvel's Spider-Man 2, or custom game requests carry a small extra game charge accordingly.",
+      "Yes, we have Grand Theft Auto VI (GTA 6) along with 50+ flagship PS5 titles! Every PS5 rental (starting at ₹949/day) includes a curated bundle of limited free games (such as EA FC / FIFA, eFootball, Tekken 8, GTA V, and It Takes Two). Specific premium or blockbuster titles like GTA 6, Marvel's Spider-Man 2, or custom game requests carry a small extra game charge accordingly.",
     category: "Hardware & Displays",
   },
   {

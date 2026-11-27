@@ -8,9 +8,9 @@ import { LocationMapSection } from "@/components/sections/LocationMapSection";
 import { SITE_CONFIG } from "@/constants/site";
 
 export const metadata: Metadata = {
-  title: "PS5 Rental Trivandrum (GTA 6 Ready) | 43\" Smart TV for Rent | DPS Gaming Hub",
+  title: "PS5 Rental Trivandrum (Starting at ₹949/day • GTA 6) | 43\" Smart TV for Rent",
   description:
-    "Rent PS5 Console for ₹949/day (limited free games included; GTA 6 & premium titles available with extra charge accordingly) and 43\" Smart TV at ₹1,499/day (₹999/day for 10+ days) in Trivandrum, Attingal, Kazhakkoottam & Varkala. Doorstep delivery & setup (delivery charges apply by location).",
+    "Rent PS5 Console starting at ₹949/day (limited free games included; GTA 6 & premium titles available with extra charge accordingly) and 43\" Smart TV starting at ₹1,499/day (₹999/day for 10+ days) in Trivandrum, Attingal, Kazhakkoottam & Varkala. Doorstep delivery & setup (delivery charges apply by location).",
   keywords: [
     // PS5 & GTA 6 Keywords
     "PS5 Rental Trivandrum",

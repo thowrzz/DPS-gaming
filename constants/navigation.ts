@@ -23,7 +23,7 @@ export const FOOTER_SECTIONS = [
   {
     title: "TV & Console Rentals",
     links: [
-      { label: "PS5 Rental (₹949/day • GTA 6 Ready)", href: "/rentals" },
+      { label: "PS5 Rental (From ₹949/day • GTA 6 Ready)", href: "/rentals" },
       { label: "43\" Smart TV (₹1,499 | 10+d: ₹999/day)", href: "/tv-rental" },
       { label: "Online Rental Booking Calculator", href: "/book" },
       { label: "PS5 Games (Free & Premium List)", href: "/gaming" },

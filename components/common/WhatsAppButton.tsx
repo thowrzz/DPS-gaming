@@ -45,7 +45,7 @@ export function WhatsAppButton() {
                 <span>Rent PS5 (GTA 6 Ready)</span>
               </div>
               <span className="px-2 py-0.5 rounded bg-[#2563EB]/20 text-[#38BDF8] font-bold text-[10px]">
-                ₹949/day
+                From ₹949/day
               </span>
             </a>
 
