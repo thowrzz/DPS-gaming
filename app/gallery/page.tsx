@@ -36,7 +36,7 @@ const GALLERY_IMAGES = [
     aspect: "col-span-1 row-span-1",
   },
   {
-    title: "Grand Theft Auto VI (GTA 6) Next-Gen",
+    title: "Game artwork — GTA VI (availability not confirmed)",
     category: "Premium Title",
     src: "/games/gta6.png",
     aspect: "col-span-1 row-span-1",

@@ -8,7 +8,7 @@ export interface NavItem {
 export const MAIN_NAV_ITEMS: NavItem[] = [
   { label: "Home", href: "/", priority: "primary" },
   { label: "TV Rental", href: "/tv-rental", badge: "₹999", priority: "primary" },
-  { label: "PS5 Rental", href: "/rentals", badge: "GTA 6", priority: "primary" },
+  { label: "PS5 Rental", href: "/rentals", badge: "Rental", priority: "primary" },
   { label: "Games", href: "/gaming", priority: "primary" },
   { label: "Pricing", href: "/pricing", priority: "primary" },
   { label: "Book Now", href: "/book", badge: "Hot", priority: "primary" },
@@ -28,7 +28,7 @@ export const FOOTER_SECTIONS = [
   {
     title: "TV & Console Rentals",
     links: [
-      { label: "PS5 Rental (From ₹949/day • GTA 6 Ready)", href: "/rentals" },
+      { label: "PS5 Rental (From ₹949/day)", href: "/rentals" },
       { label: "43\" Smart TV (₹1,499 | 10+d: ₹999/day)", href: "/tv-rental" },
       { label: "Online Rental Booking Calculator", href: "/book" },
       { label: "PS5 Games (Free & Premium List)", href: "/gaming" },

@@ -34,7 +34,7 @@ export function Hero() {
   };
 
   const comboMessage =
-    "Hello DPS Gaming Hub! I want to rent the PS5 + 43\" 4K Smart TV Combo (starting at ₹2,299/day). Please share availability, game options (including GTA 6) & delivery charges for my location.";
+    "Hello DPS Gaming Hub! I want to rent the PS5 + 43\" 4K Smart TV Combo (starting at ₹2,299/day). Please share availability, game options & delivery charges for my location.";
 
   return (
     <>
@@ -43,7 +43,7 @@ export function Hero() {
         <div className="absolute inset-0 z-0">
           <Image
             src="/hero-bg.png"
-            alt="DPS Gaming Hub - 43 Inch Smart TV Rental, PS5 Rental (with GTA 6) & PS5 + TV Combo in Trivandrum"
+            alt="DPS Gaming Hub - 43 Inch Smart TV Rental, PS5 Rental & PS5 + TV Combo in Trivandrum"
             fill
             priority
             className="object-cover object-center opacity-25 scale-105 filter blur-[1px]"
@@ -62,7 +62,7 @@ export function Hero() {
             className="mb-4"
           >
             <BadgeTag variant="glow" icon={<Rocket className="w-3.5 h-3.5 text-[#38BDF8]" />}>
-              🔥 43&quot; TV RENTAL • PS5 RENTAL (GTA 6) • PS5 + TV COMBO • TRIVANDRUM
+              🔥 43&quot; TV RENTAL • PS5 RENTAL • PS5 + TV COMBO • TRIVANDRUM
             </BadgeTag>
           </motion.div>
 
@@ -74,7 +74,7 @@ export function Hero() {
             className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.08] text-white max-w-5xl"
           >
             <span className="text-gradient-cyan">43&quot; Smart TV Rental</span>,{" "}
-            <span className="text-gradient-blue">PS5 Rental (GTA 6)</span> &amp;{" "}
+            <span className="text-gradient-blue">PS5 Rental</span> &amp;{" "}
             <span className="text-white">Event Combo</span> in Trivandrum
           </motion.h1>
 
@@ -84,7 +84,7 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="mt-4 text-sm sm:text-lg md:text-xl text-[#CBD5E1] max-w-3xl leading-relaxed font-normal px-2"
           >
-            Rent a <strong className="text-white">43&quot; 4K Smart TV with Tripod Stand</strong> for weddings, corporate expos &amp; parties, a <strong className="text-white">PS5 Console (GTA 6 &amp; EA FC)</strong> for home gaming, or our <strong className="text-[#38BDF8]">PS5 + TV Combo Package</strong>. Doorstep delivery &amp; full setup across Thiruvananthapuram!
+            Rent a <strong className="text-white">43&quot; 4K Smart TV with Tripod Stand</strong> for weddings, corporate expos &amp; parties, a <strong className="text-white">PS5 Console</strong> for home gaming, or our <strong className="text-[#38BDF8]">PS5 + TV Combo Package</strong>. Doorstep delivery &amp; full setup across Thiruvananthapuram!
           </motion.p>
 
           {/* Quick Jump Category Pills */}
@@ -257,7 +257,7 @@ export function Hero() {
                     </div>
                   </div>
                   <span className="bg-[#2563EB]/20 border border-[#38BDF8]/40 px-2.5 py-1 rounded-full text-[11px] font-bold text-[#38BDF8] shrink-0">
-                    🔥 GTA 6 Ready
+                    Game availability by enquiry
                   </span>
                 </div>
 
@@ -288,7 +288,7 @@ export function Hero() {
                   <li className="flex items-start gap-2.5">
                     <Sparkles className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
                     <span>
-                      <strong>GTA 6 &amp; Premium Games:</strong> Add GTA 6, Spider-Man 2 or God of War (extra charge applies)
+                      <strong>Game options:</strong> Ask about available titles and extra game charges
                     </span>
                   </li>
                   <li className="flex items-start gap-2.5">
@@ -384,7 +384,7 @@ export function Hero() {
                   <li className="flex items-start gap-2.5">
                     <Sparkles className="w-4 h-4 text-purple-400 shrink-0 mt-0.5" />
                     <span>
-                      <strong>Games &amp; Controllers:</strong> DualSense controllers + Free games (GTA 6 add-on available)
+                      <strong>Games &amp; Controllers:</strong> DualSense controllers + Free games (confirm included titles)
                     </span>
                   </li>
                   <li className="flex items-start gap-2.5">
@@ -443,7 +443,7 @@ export function Hero() {
               <span className="text-2xl">🎮</span>
               <div>
                 <span className="font-bold text-white block">
-                  Want to calculate exact multi-day costs or book our 24/7 Korani Gaming Lounge (from ₹89/hr)?
+                  Want to estimate multi-day rental costs? Our Korani Gaming Lounge is opening soon.
                 </span>
                 <p className="text-xs text-[#94A3B8]">
                   Use our interactive booking calculator to customize TV-Only (₹999/day for 10+ days), PS5-Only (starting at ₹949/day), or PS5 + TV Combo.

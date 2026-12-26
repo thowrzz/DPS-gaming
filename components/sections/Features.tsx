@@ -29,8 +29,8 @@ const FEATURES_DATA = [
   },
   {
     icon: Clock,
-    title: "24/7 Pre-Booking Access",
-    description: "Book early morning, late night, or anytime 24 hours a day, 7 days a week via online pre-booking.",
+    title: "Online Rental Enquiries",
+    description: "Send a rental enquiry online. Confirm delivery timing and equipment availability with our team.",
   },
   {
     icon: Wifi,
@@ -70,7 +70,7 @@ export function Features() {
             <span className="text-gradient-blue">Zero Compromises.</span>
           </h2>
           <p className="text-[#CBD5E1] text-base sm:text-lg">
-            We stripped away cheap gamer gimmicks to create a technology lounge that feels like an Apple flagship store built for PlayStation.
+            Our planned Korani lounge is opening soon. PS5 and Smart TV rentals are available by enquiry.
           </p>
         </div>
 

@@ -83,58 +83,11 @@ export default async function TvRentalLocationPage({
   // Structured data for TV rental product
   const tvProductSchema = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: `43 Inch Smart TV Rental in ${pageData.cityName}`,
-    description: pageData.metaDescription,
-    offers: {
-      "@type": "AggregateOffer",
-      priceCurrency: "INR",
-      lowPrice: "999",
-      highPrice: "1499",
-      offerCount: "4",
-      offers: TV_RENTAL_TIERS.map((tier) => ({
-        "@type": "Offer",
-        name: `${tier.duration} TV Rental`,
-        price: tier.price.replace("₹", ""),
-        priceCurrency: "INR",
-        availability: "https://schema.org/InStock",
-      })),
-    },
-    brand: {
-      "@type": "Brand",
-      name: "DPS Gaming Hub",
-    },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "87",
-      bestRating: "5",
-      worstRating: "1",
-    },
-    review: [
-      {
-        "@type": "Review",
-        author: { "@type": "Person", name: "Rajan Pillai" },
-        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        reviewBody: `Rented a 43 inch Smart TV for an event in ${pageData.cityName}. Setup was quick, tripod stand was sturdy and screen quality was great!`,
-        datePublished: "2026-07-20",
-      },
-      {
-        "@type": "Review",
-        author: { "@type": "Person", name: "Anish Nair" },
-        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        reviewBody: `Great TV rental service in ${pageData.cityName}. On-time doorstep delivery and hassle-free pickup by DPS Gaming Hub.`,
-        datePublished: "2026-08-05",
-      },
-    ],
-    areaServed: {
-      "@type": "City",
-      name: pageData.cityName,
-      containedInPlace: {
-        "@type": "AdministrativeArea",
-        name: "Thiruvananthapuram",
-      },
-    },
+    "@type": "Service",
+    name: `43-inch Smart TV Rental in ${pageData.cityName}`,
+    serviceType: "Television rental for home and events",
+    provider: { "@id": `${SITE_CONFIG.url}/#localbusiness` },
+    areaServed: { "@type": "Place", name: pageData.cityName },
   };
 
   const faqSchema = {

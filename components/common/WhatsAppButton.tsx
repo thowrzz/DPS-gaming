@@ -42,7 +42,7 @@ export function WhatsAppButton() {
             >
               <div className="flex items-center gap-2.5">
                 <Gamepad2 className="w-4 h-4 text-[#38BDF8]" />
-                <span>Rent PS5 (GTA 6 Ready)</span>
+                <span>Rent PS5</span>
               </div>
               <span className="px-2 py-0.5 rounded bg-[#2563EB]/20 text-[#38BDF8] font-bold text-[10px]">
                 From ₹949/day
@@ -72,7 +72,7 @@ export function WhatsAppButton() {
             >
               <div className="flex items-center gap-2.5">
                 <MapPin className="w-4 h-4 text-[#A855F7]" />
-                <span>Book Korani Lounge Station</span>
+                <span>Korani lounge opening updates</span>
               </div>
               <span className="px-2 py-0.5 rounded bg-white/10 text-white font-bold text-[10px]">
                 from ₹89/hr

@@ -14,19 +14,6 @@ export interface GameItem {
 
 export const GAMES_LIBRARY: GameItem[] = [
   {
-    id: "gta-6-ps5",
-    title: "Grand Theft Auto VI (GTA 6)",
-    category: "Action",
-    players: "Single & Online",
-    fps: "Next-Gen 60 FPS",
-    resolution: "4K Ray-Traced UHD",
-    badge: "🔥 GTA 6 Available",
-    pricingTier: "Premium Add-On",
-    pricingNote: "Extra Game Charge Applies",
-    description: "Experience Vice City and Leonida on PlayStation 5 with breathtaking next-gen ray tracing, DualSense adaptive triggers, and haptic immersion. Available for doorstep rental & lounge sessions.",
-    image: "/games/gta6.png",
-  },
-  {
     id: "ea-fc-24",
     title: "FIFA / EA SPORTS FC",
     category: "Sports",

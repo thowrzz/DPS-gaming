@@ -14,44 +14,29 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "gta-6-ps5-rental-trivandrum-kerala",
-    title: "Rent PS5 with GTA 6 in Trivandrum: Free Games vs Premium Titles Guide",
-    excerpt: "Everything you need to know about renting a PlayStation 5 in Trivandrum for ₹949/day — including our free included games bundle and how to add Grand Theft Auto VI (GTA 6).",
+    title: "PS5 Rental Trivandrum: Game Choices and TV Combo Guide",
+    excerpt: "How to enquire about PS5 console rental, confirm game availability, and arrange a Smart TV setup in Thiruvananthapuram.",
     date: "November 2026",
     readTime: "4 min read",
-    category: "PS5 & GTA 6 Rentals",
+    category: "PS5 Rentals",
     author: "DPS Gaming Hub",
-    keywords: [
-      "GTA 6 PS5 Rental Trivandrum",
-      "Rent PS5 with GTA 6 Kerala",
-      "PS5 Rental Trivandrum Price",
-      "43 Inch TV Rental Trivandrum 10 Days",
-    ],
-    image: "/games/gta6.png",
+    keywords: ["PS5 Rental Trivandrum", "PS5 Rental Attingal", "PS5 TV Combo Varkala"],
+    image: "/ps5-controller.png",
     content: `
-# Rent PS5 with GTA 6 in Trivandrum: Free Games vs Premium Titles Guide
+# PS5 Rental Trivandrum: Game Choices and TV Combo Guide
 
-Looking to play **Grand Theft Auto VI (GTA 6)**, **EA SPORTS FC**, or **Tekken 8** on a PlayStation 5 at home in Thiruvananthapuram without spending ₹55,000+ on hardware? **DPS Gaming Hub** offers doorstep PS5 console rentals at **₹949/day** across Attingal, Kazhakkoottam, Technopark, Varkala, and all Trivandrum neighborhoods.
+Choose a PS5 console rental for gaming at home or an event in Thiruvananthapuram, Attingal, Kazhakkoottam or Varkala.
 
----
+### Confirm your games and equipment
+Tell us your preferred games and number of players. Availability and any premium charges must be confirmed for your dates; a specific game is not guaranteed.
 
-### 1. What Games Are Included Free with Your ₹949/Day PS5 Rental?
-Every PS5 rental includes a curated bundle of **limited free games** at zero extra cost:
-- **FIFA / EA SPORTS FC** (1–4 Player Local Co-op)
-- **eFootball (PES)**
-- **Tekken 8**
-- **Grand Theft Auto V (GTA V)**
-- **It Takes Two**
+### Add a TV if you need a display
+Ask about the 43-inch Smart TV rental with tripod stand, or a PS5 and TV combo.
 
-### 2. How Do Premium Titles Like GTA 6 Work?
-Blockbuster new releases and high-demand titles like **Grand Theft Auto VI (GTA 6)**, **Marvel's Spider-Man 2**, **God of War Ragnarök**, and **Call of Duty: Modern Warfare III** can be added to your rental with a small extra game charge accordingly.
+### Arrange delivery and pickup
+Share your location and dates so the team can confirm equipment, delivery charges and availability before booking.
 
-### 3. Need a 43-Inch 4K Smart TV as Well?
-Pair your PS5 with our **43-inch 4K Smart TV + heavy-duty tripod stand**:
-- **1-Day Event Rate**: ₹1,499/day
-- **10+ Days Special Long-Term Rate**: Just **₹999/day**!
-- *Note: Free delivery in nearby Korani/Attingal hub areas; extra location delivery charges apply according to distance.*
-
-Book online today via our [Interactive Booking Calculator](/book)!
+[Send a rental enquiry](/book).
 `,
   },
   {

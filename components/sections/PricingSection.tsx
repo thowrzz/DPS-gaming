@@ -237,14 +237,14 @@ export function PricingSection() {
                       </MagneticButton>
                     </a>
                   ) : (
-                    <Link href={`/book?pass=${tier.id}`}>
+                    <Link href="/#coming-soon">
                       <MagneticButton
                         variant={tier.popular ? "primary" : "secondary"}
                         size="sm"
                         className="w-full justify-center"
                       >
                         <Gamepad2 className="w-4 h-4" />
-                        {tier.ctaText}
+                        Lounge opening soon
                       </MagneticButton>
                     </Link>
                   )}

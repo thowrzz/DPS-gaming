@@ -68,9 +68,9 @@ export function MembershipSection() {
               </div>
 
               <div className="pt-8">
-                <Link href={`/book?membership=${tier.id}`}>
+                <Link href="/#coming-soon">
                   <MagneticButton variant="outline" size="sm" className="w-full">
-                    <span>Join {tier.name}</span>
+                    <span>Opening soon</span>
                     <ArrowRight className="w-4 h-4 text-[#38BDF8]" />
                   </MagneticButton>
                 </Link>

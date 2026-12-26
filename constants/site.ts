@@ -2,16 +2,17 @@ export const SITE_CONFIG = {
   name: "DPS Gaming Hub",
   legalName: "DPS Gaming Hub - Digital Product Solutions",
   parentCompany: "Digital Product Solutions",
+  parentCompanyUrl: "https://www.digitalproductsolutions.in/",
   tagline: "Rent. Play. Repeat.",
   domain: "gaming.digitalproductsolutions.in",
   url: "https://gaming.digitalproductsolutions.in",
-  launchStatus: "🚀 NOW RENTING PS5 (WITH GTA 6) & 43\" SMART TV",
+  launchStatus: "🚀 NOW RENTING PS5 & 43\" SMART TV",
   expectedLaunch: "Doorstep Delivery in Trivandrum & Korani Lounge",
   lastUpdated: "2026-11-27",
-  googleSiteVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "GSC-DPS-GAMING-HUB-VERIFICATION-TOKEN",
-  metaTitle: "TV & PS5 Rental Trivandrum | GTA 6 PS5 & 43\" Smart TV for Rent | DPS Gaming Hub",
+  googleSiteVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION,
+  metaTitle: "PS5 & TV Rental Trivandrum | DPS Gaming Hub",
   metaDescription:
-    "#1 PS5 & TV Rental in Trivandrum. Rent PS5 Console (starting at ₹949/day with limited free games included; GTA 6 & premium titles extra as applicable) & 43\" Smart TV (₹1,499/day for 1-day, ₹999/day for 10+ days). Doorstep delivery across Attingal, Alamcode, Mangalapuram, Pothencode, Pallippuram, Kilimanoor, Varkala & Kazhakkoottam (extra delivery charges apply by location).",
+    "Enquire about PS5 console, 43-inch Smart TV and combo rentals in Thiruvananthapuram, Attingal, Varkala and Kazhakkoottam. Check dates, delivery charges and availability.",
 
   rentals: {
     ps5PerDay: "₹949",
@@ -21,7 +22,7 @@ export const SITE_CONFIG = {
     tvSpecs: "43\" Smart TV with Heavy Duty Tripod Stand",
     deliveryAreas: "Attingal, Alamcode, Mangalapuram, Thonnakkal, Pothencode, Pallippuram, Murukkumpuzha, Kaniyapuram, Kilimanoor, Venjaramoodu, Varkala, Chirayinkeezhu, Kadakkavoor, Kallambalam, Navaikulam, Parippally, Nedumangad, Vembayam, Kallara, Kariavattom, Sreekaryam, Ulloor, Thiruvallam, Thirumala, Kattakada, Kazhakkoottam & Technopark",
     deliveryNote: "Free delivery in select nearby hubs; extra delivery charges apply depending on your exact location and distance.",
-    gamesPolicy: "Includes a curated selection of limited free games. Premium blockbuster titles (such as GTA 6) or custom game installations carry a small extra charge accordingly.",
+    gamesPolicy: "Includes a curated selection of limited free games. Confirm available titles and any additional game charges with the team.",
   },
 
   location: {
@@ -43,24 +44,24 @@ export const SITE_CONFIG = {
     phone: "+91 94003 55185",
     whatsappNumber: "919400355185",
     whatsappMessage:
-      "Hello DPS Gaming Hub, I want to inquire about renting a PS5 (GTA 6 / FIFA) or 43\" Smart TV, or booking a lounge session.",
+      "Hello DPS Gaming Hub, I want to inquire about renting a PS5 or 43\" Smart TV, and delivery availability.",
     whatsappPs5Message:
-      "Hello DPS Gaming Hub! I want to rent a PS5 Console (starting at ₹949/day). Please share available free games, GTA 6 / premium game charges & delivery details for my location.",
+      "Hello DPS Gaming Hub! I want to rent a PS5 Console (starting at ₹949/day). Please share available free games, game choices and any premium charges & delivery details for my location.",
     whatsappTvMessage:
       "Hello DPS Gaming Hub! I want to rent a 43\" Smart TV (₹1,499 for 1 day / ₹999/day for 10+ days). Please share availability and delivery details for my location.",
     whatsappLoungeMessage:
-      "Hello DPS Gaming Hub! I want to pre-book a 24/7 PS5 station at the Korani lounge.",
+      "Hello DPS Gaming Hub! I would like updates about the Korani lounge opening.",
     email: "hello@digitalproductsolutions.in",
     instagram: "@dpsgaminghub",
     instagramUrl: "https://www.instagram.com/dpsgaminghub/",
     facebookUrl: "https://facebook.com/dpsgaminghub",
     twitterUrl: "https://x.com/dpsgaminghub",
     youtubeUrl: "https://youtube.com/@dpsgaminghub",
-    linkedinUrl: "https://linkedin.com/company/dpsgaminghub",
+    linkedinUrl: "https://in.linkedin.com/showcase/dps-gaming-hub/",
   },
 
   openingHours: [
-    { days: "Monday - Sunday", hours: "24/7 (Doorstep Rental Delivery & Lounge Pre-Booking)" },
+    { days: "Monday - Sunday", hours: "Online rental enquiries; delivery by arrangement. Korani lounge opening soon." },
   ],
   pricingStart: "₹89/hr (Lounge) | ₹949/day (PS5 Rental) | ₹1,499/day (TV 1-Day) | ₹999/day (TV 10+ Days)",
 };

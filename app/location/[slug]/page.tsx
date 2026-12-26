@@ -29,16 +29,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     };
   }
 
+  const title = `PS5 & TV Rentals in ${pageData.cityName} | Doorstep Rental Enquiries`;
+  const description = `Enquire about PS5, 43-inch Smart TV and combo rentals in ${pageData.cityName}. Confirm delivery, availability and price with DPS Gaming Hub.`;
   return {
-    title: pageData.metaTitle,
-    description: pageData.metaDescription,
-    keywords: pageData.keywords,
+    title,
+    description,
+    keywords: pageData.keywords.filter((keyword) => !/lounge/i.test(keyword)),
     alternates: {
       canonical: `${SITE_CONFIG.url}/location/${pageData.slug}`,
     },
     openGraph: {
-      title: pageData.metaTitle,
-      description: pageData.metaDescription,
+      title,
+      description,
       url: `${SITE_CONFIG.url}/location/${pageData.slug}`,
       type: "website",
     },
@@ -71,25 +73,25 @@ export default async function LocalSEOPage({ params }: { params: Promise<{ slug:
         {/* Local Page Hero */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-6">
           <BadgeTag variant="glow" icon={<MapPin className="w-3.5 h-3.5 text-[#38BDF8]" />}>
-            Local Gaming Destination • {pageData.cityName}
+            Doorstep Rental Enquiries • {pageData.cityName}
           </BadgeTag>
           <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight leading-tight">
-            {pageData.heroHeading}
+            PS5 &amp; TV Rentals in {pageData.cityName}
           </h1>
           <p className="text-[#CBD5E1] text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-            {pageData.subheading}
+            Enquire about PS5 console, 43-inch Smart TV and combo rentals for home gaming and events in {pageData.cityName}. Confirm availability, delivery charges and dates. Korani lounge opening soon.
           </p>
 
           <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
-            <Link href="/book">
+            <Link href="/book?type=ps5">
               <MagneticButton variant="primary" size="lg">
                 <Gamepad2 className="w-5 h-5" />
-                Book PS5 Station
+                Enquire about PS5 Rental
               </MagneticButton>
             </Link>
             <a href="#location-details">
               <MagneticButton variant="secondary" size="lg">
-                View Driving Route
+                Check Rental Service Area
               </MagneticButton>
             </a>
           </div>
@@ -100,14 +102,14 @@ export default async function LocalSEOPage({ params }: { params: Promise<{ slug:
           <GlassCard glow className="p-8 sm:p-12 space-y-8 bg-[#0B1220]/90">
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-white/10 pb-6">
               <div>
-                <span className="text-xs uppercase font-bold text-[#38BDF8] tracking-widest block">Proximity Guide</span>
-                <h2 className="text-2xl font-extrabold text-white mt-1">{pageData.distanceInfo}</h2>
+                <span className="text-xs uppercase font-bold text-[#38BDF8] tracking-widest block">Local Rental Service</span>
+                <h2 className="text-2xl font-extrabold text-white mt-1">Delivery enquiries in {pageData.cityName}</h2>
               </div>
-              <BadgeTag variant="glow">Fast Highway Connection</BadgeTag>
+              <BadgeTag variant="glow">Delivery by arrangement</BadgeTag>
             </div>
 
             <div className="prose prose-invert max-w-none text-[#CBD5E1] text-sm sm:text-base leading-relaxed space-y-4">
-              <p>{pageData.contentStory}</p>
+              <p>For a rental near {pageData.landmarks.slice(0, 3).join(", ")}, tell us your venue, dates and equipment requirements. We can confirm delivery and pickup arrangements before booking.</p><p>Compare our <Link href="/rentals" className="text-[#38BDF8] underline">PS5 and combo rentals</Link> or <Link href="/tv-rental" className="text-[#38BDF8] underline">Smart TV rentals</Link> for events and home use.</p>
             </div>
 
             <div className="pt-4 border-t border-white/10">
@@ -115,7 +117,7 @@ export default async function LocalSEOPage({ params }: { params: Promise<{ slug:
                 Key Highlights for {pageData.cityName} Gamers
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {pageData.highlights.map((highlight) => (
+                {["PS5 console rental enquiries","43-inch Smart TV rental enquiries","PS5 and TV combo rental enquiries","Confirm availability, rental duration and delivery charges"].map((highlight) => (
                   <div key={highlight} className="flex items-center gap-3 text-xs sm:text-sm text-[#CBD5E1]">
                     <CheckCircle2 className="w-4 h-4 text-[#38BDF8] shrink-0" />
                     <span>{highlight}</span>
@@ -130,7 +132,7 @@ export default async function LocalSEOPage({ params }: { params: Promise<{ slug:
         <section className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <BadgeTag variant="outline">Landmarks & Connectivity</BadgeTag>
-            <h2 className="text-2xl sm:text-4xl font-black text-white mt-2">Nearby Hubs & Access Points</h2>
+            <h2 className="text-2xl sm:text-4xl font-black text-white mt-2">Nearby Areas & Landmarks</h2>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -138,7 +140,7 @@ export default async function LocalSEOPage({ params }: { params: Promise<{ slug:
               <GlassCard key={landmark} className="p-4 text-center space-y-2">
                 <Navigation className="w-5 h-5 text-[#38BDF8] mx-auto" />
                 <span className="text-xs font-bold text-white block">{landmark}</span>
-                <span className="text-[10px] text-[#94A3B8]">Direct NH66 Access</span>
+                <span className="text-[10px] text-[#94A3B8]">Include in delivery enquiry</span>
               </GlassCard>
             ))}
           </div>

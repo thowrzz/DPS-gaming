@@ -32,18 +32,14 @@ function BookingFormContent() {
   const initialPassId = searchParams.get("pass") || PRICING_TIERS[1].id;
 
   const [mode, setMode] = useState<BookingMode>(
-    initialTypeParam && ["ps5", "tv", "combo", "lounge"].includes(initialTypeParam)
+    initialTypeParam && ["ps5", "tv", "combo"].includes(initialTypeParam)
       ? initialTypeParam
-      : searchParams.get("pass")
-      ? "lounge"
       : "ps5"
   );
 
   const [selectedPass, setSelectedPass] = useState(initialPassId);
   const [selectedFreeGame, setSelectedFreeGame] = useState("FIFA / EA SPORTS FC");
-  const [selectedPremiumGames, setSelectedPremiumGames] = useState<string[]>([
-    "Grand Theft Auto VI (GTA 6)",
-  ]);
+  const [selectedPremiumGames, setSelectedPremiumGames] = useState<string[]>([]);
   const [rentalDays, setRentalDays] = useState<number>(1);
   const [deliveryLocation, setDeliveryLocation] = useState<string>("Attingal (Hub Zone)");
   const [name, setName] = useState("");
@@ -91,24 +87,10 @@ function BookingFormContent() {
 
   const handleBookingSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (mode === "lounge") return;
 
     let bookingSummary = "";
 
-    if (mode === "lounge") {
-      bookingSummary = `🎮 *DPS GAMING HUB - LOUNGE RESERVATION*
-----------------------------------------
-*Name:* ${name || "Guest Gamer"}
-*Phone:* ${phone || "Not provided"}
-*Pass Selected:* ${currentPass.name} (${currentPass.price})
-*Free Game:* ${selectedFreeGame}
-*Premium Add-On Game(s):* ${selectedPremiumGames.length > 0 ? selectedPremiumGames.join(", ") + " (Extra charge applies)" : "None"}
-*Players:* ${players}
-*Date:* ${date}
-*Time Slot:* ${time}
-----------------------------------------
-Location: Korani Lounge (Between Attingal & Kazhakkoottam)
-Please confirm my station reservation!`;
-    } else {
       const serviceLabel =
         mode === "ps5"
           ? "PS5 Console Doorstep Rental"
@@ -138,7 +120,6 @@ ${
 }
 ----------------------------------------
 Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
-    }
 
     const whatsappUrl = `https://wa.me/${SITE_CONFIG.contact.whatsappNumber}?text=${encodeURIComponent(
       bookingSummary
@@ -164,20 +145,20 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
           Instant Online &amp; WhatsApp Booking Calculator
         </BadgeTag>
         <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-          Book <span className="text-gradient-blue">PS5 (GTA 6), 43&quot; TV</span> or Lounge
+          Book <span className="text-gradient-blue">PS5, 43&quot; TV</span> or Combo
         </h1>
+        <p className="text-[#CBD5E1] text-sm sm:text-base">Korani lounge is opening soon. This form is for rental enquiries only.</p>
         <p className="text-[#CBD5E1] text-sm sm:text-base">
-          Customize your rental duration (special <strong className="text-[#38BDF8]">₹999/day for 10+ days TV rental</strong>), choose free or premium games like <strong className="text-white">GTA 6</strong>, and select your Trivandrum delivery location.
+          Customize your rental duration (special <strong className="text-[#38BDF8]">₹999/day for 10+ days TV rental</strong>), choose preferred games (subject to availability), and select your Trivandrum delivery location.
         </p>
       </div>
 
       {/* Mode Switcher Tabs */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-8">
+      <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3 mb-8">
         {[
           { id: "ps5", label: "PS5 Rental", sub: "Starting at ₹949/day", icon: Gamepad2 },
           { id: "tv", label: "43\" TV Rental", sub: "₹1,499 (10+d: ₹999)", icon: Tv },
           { id: "combo", label: "PS5 + TV Combo", sub: "Starting at ₹2,299/d", icon: Sparkles },
-          { id: "lounge", label: "Korani Lounge", sub: "Starting at ₹89/hr", icon: Users },
         ].map((tab) => {
           const Icon = tab.icon;
           const active = mode === tab.id;
@@ -222,7 +203,7 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
                 <span className="text-[11px] text-[#38BDF8] bg-[#2563EB]/15 px-3 py-1 rounded-full border border-[#38BDF8]/30 font-semibold">
                   {mode === "tv"
                     ? "💡 Tip: Select 10+ Days for ₹999/day special rate!"
-                    : "💡 Free games included • GTA 6 & premium games available"}
+                    : "💡 Free games included • confirm game availability"}
                 </span>
               </div>
 
@@ -352,7 +333,7 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <label className="text-xs font-bold uppercase tracking-widest text-[#38BDF8] flex items-center gap-2">
                   <Gamepad2 className="w-4 h-4" />
-                  2. Select Free Games &amp; Premium Add-On Titles (GTA 6 Available)
+                  2. Select Free Games &amp; Premium Add-On Titles
                 </label>
                 <span className="text-[11px] text-[#94A3B8]">
                   Limited free games included • Premium games have extra charge accordingly
@@ -421,7 +402,7 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
                     })}
                   </div>
                   <p className="text-[11px] text-[#94A3B8]">
-                    Select GTA 6 or other premium titles; extra game fee will be shared on WhatsApp according to your rental days.
+                    Choose preferred games; we will confirm availability and any extra game fees via WhatsApp.
                   </p>
                 </div>
               </div>
@@ -446,7 +427,7 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
             <div className="space-y-2">
               <label className="text-xs font-bold uppercase tracking-widest text-[#38BDF8] flex items-center gap-1.5">
                 <Clock className="w-3.5 h-3.5" />
-                Preferred Time Slot (24/7 Service)
+                Preferred Delivery Time (subject to confirmation)
               </label>
               <select
                 value={time}

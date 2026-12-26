@@ -8,14 +8,14 @@ import { LocationMapSection } from "@/components/sections/LocationMapSection";
 import { SITE_CONFIG } from "@/constants/site";
 
 export const metadata: Metadata = {
-  title: "PS5 Rental Trivandrum (Starting at ₹949/day • GTA 6) | 43\" Smart TV for Rent",
+  title: "PS5 Rental Trivandrum | Console and TV Combo Rentals",
   description:
-    "Rent PS5 Console starting at ₹949/day (limited free games included; GTA 6 & premium titles available with extra charge accordingly) and 43\" Smart TV starting at ₹1,499/day (₹999/day for 10+ days) in Trivandrum, Attingal, Kazhakkoottam & Varkala. Doorstep delivery & setup (delivery charges apply by location).",
+    "Enquire about PS5 console rentals and console plus Smart TV combos in Trivandrum, Attingal, Varkala and Kazhakkoottam. Confirm availability, game choices and delivery.",
   keywords: [
     // PS5 & GTA 6 Keywords
     "PS5 Rental Trivandrum",
-    "GTA 6 PS5 Rental Trivandrum",
-    "Rent GTA 6 PS5 Kerala",
+
+
     "PS5 Console Rental Attingal",
     "PS5 Rental Kazhakkoottam",
     "PS5 Rental Technopark",

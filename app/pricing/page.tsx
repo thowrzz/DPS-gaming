@@ -9,14 +9,14 @@ import { GraduationCap, Moon, Gift } from "lucide-react";
 export const metadata = {
   title: "PS5 & TV Rental Rates + Gaming Passes | DPS Gaming Hub",
   description:
-    "Explore transparent PS5 rental rates (₹949/day with limited free games; GTA 6 & premium games extra), 43\" Smart TV rental plans (₹1,499/day for 1-day, ₹999/day for 10+ days), and PS5 lounge hourly passes at Korani, Trivandrum.",
+    "Explore transparent PS5 rental rates (₹949/day with limited free games; confirm premium game availability and charges), 43\" Smart TV rental plans (₹1,499/day for 1-day, ₹999/day for 10+ days), and PS5 lounge hourly passes at Korani, Trivandrum.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/pricing`,
   },
   openGraph: {
     title: "PS5 & TV Rental Rates + Gaming Passes | DPS Gaming Hub",
     description:
-      "Explore transparent PS5 rental rates (₹949/day with limited free games; GTA 6 & premium games extra), 43\" Smart TV rental plans (₹1,499/day for 1-day, ₹999/day for 10+ days), and PS5 lounge hourly passes at Korani, Trivandrum.",
+      "Explore transparent PS5 rental rates (₹949/day with limited free games; confirm premium game availability and charges), 43\" Smart TV rental plans (₹1,499/day for 1-day, ₹999/day for 10+ days), and PS5 lounge hourly passes at Korani, Trivandrum.",
     url: `${SITE_CONFIG.url}/pricing`,
     type: "website",
   },
@@ -65,7 +65,7 @@ export default function PricingPage() {
             <Gift className="w-8 h-8 text-[#38BDF8]" />
             <h3 className="text-lg font-bold text-white">Birthday Squad Party</h3>
             <p className="text-xs text-[#94A3B8]">
-              Reserve the private multi-station lounge for 3 hours for up to 6 friends. Includes snacks, drinks, and dedicated butler.
+              The planned private lounge is opening soon and is not accepting reservations.
             </p>
           </GlassCard>
         </div>

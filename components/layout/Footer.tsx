@@ -36,7 +36,7 @@ export function Footer() {
             </Link>
 
             <p className="text-sm text-[#94A3B8] leading-relaxed max-w-md">
-              Kerala's most premium PS5 gaming lounge experience. Engineered with Ultra High-Definition displays, DualSense Edge technology, and luxury lounge seating at Korani, between Attingal and Kazhakkoottam.
+              PS5 console and 43-inch Smart TV rental enquiries across Trivandrum and nearby areas. The planned Korani gaming lounge is opening soon.
             </p>
 
             {/* Address & Direct Contact Pill */}
@@ -141,7 +141,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-2">
             <span>Engineered &amp; Powered by</span>
             <a
-              href="https://digitalproductsolutions.in"
+              href={SITE_CONFIG.parentCompanyUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#7DD3FC] hover:text-white font-bold transition-colors inline-flex items-center gap-1 underline underline-offset-2"

@@ -32,17 +32,17 @@ export const metadata: Metadata = {
   keywords: [
     // PS5 & GTA 6 Rental Keywords
     "PS5 Rental Trivandrum",
-    "GTA 6 PS5 Rental Trivandrum",
-    "Rent PS5 with GTA 6 Kerala",
-    "GTA 6 Gaming Lounge Trivandrum",
+
+
+
     "PS5 Rental Attingal",
     "PS5 Rental Kazhakkoottam",
     "PS5 Rental Technopark",
     "Rent PS5 1 Day Kerala",
-    "PS5 Gaming Lounge Kerala",
-    "Gaming Lounge Trivandrum",
-    "Gaming Lounge Attingal",
-    "Gaming Lounge Kazhakkoottam",
+
+
+
+
     "Gaming Korani",
     "Gaming Hub Kerala",
     // TV Rental Keywords — Trivandrum

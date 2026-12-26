@@ -8,9 +8,9 @@ export interface FAQItem {
 export const FAQS_LIST: FAQItem[] = [
   {
     id: "faq-gta6-games-policy",
-    question: "Is GTA 6 available, and are all PS5 games free with the rental?",
+    question: "Is titles subject to availability, and are all PS5 games free with the rental?",
     answer:
-      "Yes, we have Grand Theft Auto VI (GTA 6) along with 50+ flagship PS5 titles! Every PS5 rental (starting at ₹949/day) includes a curated bundle of limited free games (such as EA FC / FIFA, eFootball, Tekken 8, GTA V, and It Takes Two). Specific premium or blockbuster titles like GTA 6, Marvel's Spider-Man 2, or custom game requests carry a small extra game charge accordingly.",
+      "Ask about title availability before booking. The team can confirm included games and any premium game charges for your dates.",
     category: "Hardware & Displays",
   },
   {
@@ -31,28 +31,28 @@ export const FAQS_LIST: FAQItem[] = [
     id: "faq-247-prebooking",
     question: "What are your operating hours and how do I book?",
     answer:
-      "DPS Gaming Hub operates 24/7 for doorstep rental bookings and Korani lounge pre-bookings! Use our online booking page (/book) to pick your rental gear (PS5, 43\" Smart TV, or Combo) or lounge pass, select your games and location, and send an instant booking ticket via WhatsApp.",
+      "Send online rental enquiries anytime. Choose PS5, Smart TV or combo and send an enquiry. Equipment availability and delivery timing must be confirmed. The Korani lounge is opening soon.",
     category: "Bookings & Rates",
   },
   {
     id: "faq-location",
     question: "Where is DPS Gaming Hub located?",
     answer:
-      "DPS Gaming Hub is located at Korani Junction along the main NH66 highway, situated precisely between Attingal and Kazhakkoottam in Thiruvananthapuram (Trivandrum), Kerala. It is just a 5-minute drive from Attingal and 10 minutes from Technopark Kazhakkoottam.",
+      "We are based near Korani Junction between Attingal and Kazhakkoottam in Thiruvananthapuram. Contact us about delivery; the lounge is not open for visits yet.",
     category: "Location & Access",
   },
   {
     id: "faq-near-attingal",
     question: "Is there a PS5 Gaming Lounge & Rental hub near Attingal?",
     answer:
-      "Yes! DPS Gaming Hub in Korani is the premier 24/7 PS5 gaming lounge and rental delivery hub serving Attingal, Alamcode, Mangalapuram, Kaniyapuram, and Kazhakkoottam. We feature Apple-inspired luxury interiors, Ultra High-Definition Displays, and DualSense Edge controllers.",
+      "DPS Gaming Hub offers PS5 and TV rental enquiries in Attingal and nearby areas. The planned Korani lounge is opening soon.",
     category: "Location & Access",
   },
   {
     id: "faq-near-technopark",
     question: "Is DPS Gaming Hub accessible from Technopark Kazhakkoottam?",
     answer:
-      "Absolutely. Technopark IT professionals can reach our lounge in approximately 10 to 12 minutes via the NH66 highway, or order doorstep PS5 & 43\" Smart TV delivery directly to apartments and office campuses in Kazhakkoottam and Kariavattom.",
+      "Ask about doorstep PS5 and Smart TV rental delivery around Kazhakkoottam and Kariavattom. The lounge is not yet open.",
     category: "Location & Access",
   },
   {
@@ -66,14 +66,14 @@ export const FAQS_LIST: FAQItem[] = [
     id: "faq-parking",
     question: "Is free parking available at the lounge?",
     answer:
-      "Yes, DPS Gaming Hub offers complimentary dedicated car and two-wheeler parking directly in front of the venue for all guests.",
+      "The planned Korani lounge is not open for visits yet.",
     category: "Location & Access",
   },
   {
     id: "faq-tournaments",
     question: "Do you host esports gaming tournaments in Kerala?",
     answer:
-      "We host competitive esports tournaments for EA FC, Tekken 8, and Call of Duty with cash prize pools, trophies, and regional leaderboard rankings.",
+      "Tournaments are planned for the future gaming lounge. Contact us for launch updates.",
     category: "Tournaments & Events",
   },
   {
@@ -92,9 +92,9 @@ export const FAQS_LIST: FAQItem[] = [
   },
   {
     id: "faq-ps5-tv-combo",
-    question: "Can I rent both a PS5 (with GTA 6) and a 43\" Smart TV together?",
+    question: "Can I rent both a PS5 and a 43\" Smart TV together?",
     answer:
-      "Yes! We offer a PS5 + 43\" Smart TV combo rental package starting at ₹2,299/day, perfect for gaming events, weddings, and birthday parties. You can choose from our included free games or add premium titles like GTA 6.",
+      "Yes! We offer a PS5 + 43\" Smart TV combo rental package starting at ₹2,299/day, perfect for gaming events, weddings, and birthday parties. Confirm game choices and availability when enquiring.",
     category: "TV Rental",
   },
 ];

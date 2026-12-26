@@ -16,14 +16,14 @@ export function LocationMapSection() {
           {/* Left Details */}
           <div className="lg:col-span-6 space-y-6">
             <BadgeTag variant="glow" icon={<MapPin className="w-3.5 h-3.5 text-[#38BDF8]" />}>
-              Google Business & Directions
+              Rental Service Area
             </BadgeTag>
             <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-              Located at Korani. <br />
-              <span className="text-gradient-blue">Minutes from You.</span>
+              Based near Korani. <br />
+              <span className="text-gradient-blue">Doorstep Rentals.</span>
             </h2>
             <p className="text-[#CBD5E1] text-base leading-relaxed">
-              Situated precisely on the main NH66 highway corridor between Attingal and Kazhakkoottam. Easy highway access with dedicated frontage parking.
+              Rental delivery enquiries are open for Attingal, Kazhakkoottam, Varkala and Trivandrum. The planned lounge is not open for visits yet.
             </p>
 
             {/* NAP Info Card */}
@@ -44,7 +44,7 @@ export function LocationMapSection() {
                     <Navigation className="w-4 h-4" />
                     <span>From Attingal</span>
                   </div>
-                  <p className="text-xs text-[#94A3B8]">5 mins drive (3.2 km) south via NH66</p>
+                  <p className="text-xs text-[#94A3B8]">Rental delivery by arrangement</p>
                 </GlassCard>
 
                 <GlassCard className="p-4 space-y-1">
@@ -52,23 +52,23 @@ export function LocationMapSection() {
                     <Navigation className="w-4 h-4" />
                     <span>From Kazhakkoottam</span>
                   </div>
-                  <p className="text-xs text-[#94A3B8]">10 mins drive (8.5 km) north via NH66</p>
+                  <p className="text-xs text-[#94A3B8]">Rental delivery by arrangement</p>
                 </GlassCard>
 
                 <GlassCard className="p-4 space-y-1">
                   <div className="flex items-center gap-2 text-xs text-[#38BDF8] font-bold">
                     <Clock className="w-4 h-4" />
-                    <span>Opening Hours</span>
+                    <span>Lounge Status</span>
                   </div>
-                  <p className="text-xs text-[#94A3B8]">24/7 (Pre-Booking Only)</p>
+                  <p className="text-xs text-[#94A3B8]">Opening soon — no walk-in visits</p>
                 </GlassCard>
 
                 <GlassCard className="p-4 space-y-1">
                   <div className="flex items-center gap-2 text-xs text-[#38BDF8] font-bold">
                     <Car className="w-4 h-4" />
-                    <span>Parking</span>
+                    <span>Rental Delivery</span>
                   </div>
-                  <p className="text-xs text-[#94A3B8]">Free spacious vehicle parking</p>
+                  <p className="text-xs text-[#94A3B8]">Confirm charges and availability</p>
                 </GlassCard>
               </div>
             </div>
@@ -80,7 +80,7 @@ export function LocationMapSection() {
                 rel="noopener noreferrer"
               >
                 <MagneticButton variant="primary">
-                  <span>Get Driving Directions</span>
+                  <span>View Korani Area Map</span>
                   <ExternalLink className="w-4 h-4" />
                 </MagneticButton>
               </a>

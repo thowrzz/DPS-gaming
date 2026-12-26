@@ -69,60 +69,11 @@ export default function TvRentalHubPage() {
 
   const tvProductSchema = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: "43 Inch Smart TV Rental in Trivandrum",
-    description:
-      "Rent a 43-inch Smart TV in Thiruvananthapuram (Trivandrum) starting from ₹1,499/day (10+ days special rate ₹999/day). Doorstep delivery with full setup and pickup (delivery charges apply by location). Available for events, birthday parties, weddings, gaming, and home use.",
-    brand: { "@type": "Brand", name: "DPS Gaming Hub" },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "87",
-      bestRating: "5",
-      worstRating: "1",
-    },
-    review: [
-      {
-        "@type": "Review",
-        author: { "@type": "Person", name: "Rajan Pillai" },
-        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        reviewBody: "Rented a 43 inch TV for my son's birthday party in Attingal. Delivery was on time, setup was fast, and the TV quality was excellent. Highly recommend DPS Gaming Hub!",
-        datePublished: "2026-07-15",
-      },
-      {
-        "@type": "Review",
-        author: { "@type": "Person", name: "Meera Nair" },
-        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        reviewBody: "Used the TV rental for a wedding function in Varkala. The team was professional, the tripod stand was very sturdy, and the price was very reasonable. Will use again!",
-        datePublished: "2026-06-22",
-      },
-      {
-        "@type": "Review",
-        author: { "@type": "Person", name: "Arun Kumar" },
-        reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-        reviewBody: "Rented TV and PS5 combo for a gaming event near Kazhakkoottam. Very smooth process from booking to pickup. Great service!",
-        datePublished: "2026-08-01",
-      },
-    ],
-    offers: {
-      "@type": "AggregateOffer",
-      priceCurrency: "INR",
-      lowPrice: "999",
-      highPrice: "1499",
-      offerCount: "4",
-      availability: "https://schema.org/InStock",
-      offers: TV_RENTAL_TIERS.map((t) => ({
-        "@type": "Offer",
-        name: `TV Rental – ${t.duration}`,
-        price: t.price.replace("₹", ""),
-        priceCurrency: "INR",
-        availability: "https://schema.org/InStock",
-      })),
-    },
-    areaServed: {
-      "@type": "AdministrativeArea",
-      name: "Thiruvananthapuram District, Kerala",
-    },
+    "@type": "Service",
+    name: "43-inch Smart TV Rental",
+    serviceType: "Television rental for home and events",
+    provider: { "@id": `${SITE_CONFIG.url}/#localbusiness` },
+    areaServed: { "@type": "AdministrativeArea", name: "Thiruvananthapuram District, Kerala" },
   };
 
   const faqSchema = {

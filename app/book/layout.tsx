@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/constants/site";
 
 export const metadata: Metadata = {
-  title: "Book PS5 Lounge Station | 24/7 Pre-Booking | DPS Gaming Hub",
+  title: "PS5 and TV Rental Booking Enquiries | Trivandrum",
   description:
-    "Reserve your 24/7 PS5 gaming station at DPS Gaming Hub Korani (between Attingal and Kazhakkoottam). Instant WhatsApp confirmation with student passes starting at ₹89/hr.",
+    "Estimate PS5, TV or combo rental costs and send a WhatsApp enquiry for availability and delivery charges in Trivandrum.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/book`,
   },
   openGraph: {
-    title: "Book PS5 Lounge Station | 24/7 Pre-Booking | DPS Gaming Hub",
+    title: "PS5 and TV Rental Booking Enquiries | Trivandrum",
     description:
-      "Reserve your 24/7 PS5 gaming station at DPS Gaming Hub Korani (between Attingal and Kazhakkoottam). Instant WhatsApp confirmation.",
+      "Estimate PS5, TV or combo rental costs and send a WhatsApp enquiry for availability and delivery charges in Trivandrum.",
     url: `${SITE_CONFIG.url}/book`,
     type: "website",
   },

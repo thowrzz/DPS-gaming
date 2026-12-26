@@ -8,16 +8,16 @@ import { SITE_CONFIG } from "@/constants/site";
 import { Sparkles, Shield, Cpu, HeartHandshake, ArrowRight } from "lucide-react";
 
 export const metadata = {
-  title: "About DPS Gaming Hub | Luxury PS5 Lounge in Korani, Kerala",
+  title: "About DPS Gaming Hub | PS5 and TV Rentals in Trivandrum",
   description:
-    "Learn about DPS Gaming Hub, created by Digital Product Solutions. Kerala's premier luxury technology lounge and PS5 & 43\" Smart TV rental hub situated between Attingal and Kazhakkoottam.",
+    "Learn about DPS Gaming Hub, part of Digital Product Solutions. PS5 and Smart TV rental enquiries in Trivandrum, with a planned gaming lounge in Korani.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/about`,
   },
   openGraph: {
-    title: "About DPS Gaming Hub | Luxury PS5 Lounge in Korani, Kerala",
+    title: "About DPS Gaming Hub | PS5 and TV Rentals in Trivandrum",
     description:
-      "Learn about DPS Gaming Hub, created by Digital Product Solutions. Kerala's premier luxury technology lounge situated between Attingal and Kazhakkoottam.",
+      "Learn about DPS Gaming Hub, part of Digital Product Solutions. PS5 and Smart TV rental enquiries in Trivandrum, with a planned gaming lounge in Korani.",
     url: `${SITE_CONFIG.url}/about`,
     type: "website",
   },
@@ -36,7 +36,7 @@ export default function AboutPage() {
           <span className="text-gradient-blue">PlayStation Heritage</span>
         </h1>
         <p className="text-[#CBD5E1] text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-          DPS Gaming Hub was founded to dismantle outdated gaming café tropes. We engineered a quiet, luxurious technology sanctuary at Korani, between Attingal and Kazhakkoottam.
+          DPS Gaming Hub is a gaming and entertainment rental service by Digital Product Solutions. The planned Korani lounge is opening soon.
         </p>
       </section>
 
@@ -46,13 +46,13 @@ export default function AboutPage() {
           <div className="lg:col-span-6 space-y-6">
             <BadgeTag variant="outline">Our Story</BadgeTag>
             <h2 className="text-3xl font-extrabold text-white tracking-tight">
-              Kerala's First Apple-Grade Console Lounge
+              Our Planned Console Lounge
             </h2>
             <p className="text-[#CBD5E1] text-sm sm:text-base leading-relaxed">
               Digital Product Solutions envisioned a venue where gamers, software developers from Technopark, and console enthusiasts from Attingal could experience PlayStation 5 hardware in an environment designed with Apple HIG principles.
             </p>
             <p className="text-[#94A3B8] text-sm leading-relaxed">
-              We replaced noisy, dim rooms with acoustic wall paneling, clean ambient lighting, Ultra High-Definition displays, and ergonomic leather recliners. Everything is measured on an 8px grid system for visual harmony.
+              The planned lounge brings together a calm design and a comfortable console gaming experience. In the meantime, PS5 and TV rentals are available by enquiry.
             </p>
           </div>
 
@@ -60,7 +60,7 @@ export default function AboutPage() {
             <GlassCard glow className="relative h-80 sm:h-96 w-full rounded-3xl overflow-hidden">
               <Image
                 src="/lounge-setup.png"
-                alt="DPS Gaming Hub Premium Lounge Interior"
+                alt="DPS Gaming Hub planned lounge design"
                 fill
                 className="object-cover"
               />
@@ -105,7 +105,7 @@ export default function AboutPage() {
       </section>
 
       <section className="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-6 pt-12">
-        <h2 className="text-2xl sm:text-4xl font-extrabold text-white">Ready to Experience the Lounge?</h2>
+        <h2 className="text-2xl sm:text-4xl font-extrabold text-white">Ask About PS5 or TV Rentals</h2>
         <Link href="/book">
           <MagneticButton variant="primary" size="lg">
             <span>Reserve PS5 Station</span>

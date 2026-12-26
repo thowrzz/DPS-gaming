@@ -90,7 +90,7 @@ export function RentalSection() {
             <span className="text-white">Combo</span>
           </h2>
           <p className="mt-4 text-[#94A3B8] text-sm sm:text-lg">
-            Whether you need a standalone <strong className="text-white">43&quot; Smart TV with Tripod Stand</strong> for an event, a <strong className="text-white">PS5 Console (GTA 6 Ready)</strong> for home gaming, or the <strong className="text-white">Complete PS5 + TV Combo</strong>, explore each dedicated service below.
+            Whether you need a standalone <strong className="text-white">43&quot; Smart TV with Tripod Stand</strong> for an event, a <strong className="text-white">PS5 Console</strong> for home gaming, or the <strong className="text-white">Complete PS5 + TV Combo</strong>, explore each dedicated service below.
           </p>
         </div>
 
@@ -298,7 +298,7 @@ export function RentalSection() {
                   <div className="space-y-2.5 pt-3 border-t border-white/10">
                     <div className="flex items-center justify-between">
                       <span className="text-xs font-bold text-[#38BDF8] uppercase tracking-wider">
-                        🔥 Premium Titles (GTA 6 Ready)
+                        Premium title enquiries
                       </span>
                       <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#2563EB]/30 text-[#7DD3FC] font-bold">
                         Extra Charge Applies
@@ -319,7 +319,7 @@ export function RentalSection() {
                       ))}
                     </div>
                     <p className="text-[11px] text-[#94A3B8] pt-1">
-                      Select your free included game or add premium titles like <strong>GTA 6</strong> in our booking calculator; extra game charges apply accordingly.
+                      Ask us which titles are available for your dates; extra game charges may apply.
                     </p>
                   </div>
 
@@ -328,14 +328,14 @@ export function RentalSection() {
                     <div className="relative h-24 rounded-xl overflow-hidden border border-[#38BDF8]/40">
                       <Image
                         src="/games/gta6.png"
-                        alt="GTA 6 PS5 Rental Trivandrum"
+                        alt="Game artwork; title availability by enquiry"
                         fill
                         className="object-cover"
                         sizes="200px"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex items-end p-2">
                         <span className="text-[10px] font-extrabold text-white">
-                          🔥 GTA 6 (Premium)
+                          GTA VI — ask about availability
                         </span>
                       </div>
                     </div>
@@ -369,7 +369,7 @@ export function RentalSection() {
                 </div>
 
                 <h3 className="text-2xl sm:text-4xl font-black text-white tracking-tight leading-tight">
-                  PS5 Console Doorstep Rental — Starting at ₹949/Day (GTA 6 Available)
+                  PS5 Console Doorstep Rental — Starting at ₹949/Day
                 </h3>
 
                 <p className="text-[#CBD5E1] text-sm sm:text-base leading-relaxed">
@@ -387,8 +387,8 @@ export function RentalSection() {
                       desc: "Play EA SPORTS FC (FIFA), eFootball, Tekken 8, GTA V & It Takes Two at no extra game cost.",
                     },
                     {
-                      title: "🔥 GTA 6 & Blockbuster Add-Ons",
-                      desc: "Request Grand Theft Auto VI (GTA 6), Spider-Man 2, or God of War Ragnarök with an extra game charge accordingly.",
+                      title: "Game options by enquiry",
+                      desc: "Confirm available titles and any extra game charges before booking.",
                     },
                     {
                       title: "🚚 Express Doorstep Delivery",
@@ -465,7 +465,7 @@ export function RentalSection() {
                   {[
                     "PS5 Console + DualSense Controllers",
                     "43\" 4K Smart TV + Tripod Stand",
-                    "Limited Free Games Included (GTA 6 Add-On Available)",
+                    "Limited Free Games Included (confirm game availability)",
                     "Complete On-Site Setup & Pickup (Location delivery applies)",
                   ].map((feat) => (
                     <span
@@ -529,7 +529,7 @@ export function RentalSection() {
                 We Deliver TV Rentals, PS5 Rentals &amp; Combos Across Trivandrum
               </h3>
               <p className="text-sm text-[#94A3B8] mt-1 max-w-3xl">
-                On-time doorstep delivery for <strong className="text-white">43&quot; Smart TV rentals</strong> (₹1,499/day | ₹999/day for 10+ days), <strong className="text-white">PS5 console rentals</strong> (starting at ₹949/day • GTA 6 available, limited free games included), and <strong className="text-white">PS5 + TV Combos</strong> (starting at ₹2,299/day). Extra delivery charges apply according to location.
+                On-time doorstep delivery for <strong className="text-white">43&quot; Smart TV rentals</strong> (₹1,499/day | ₹999/day for 10+ days), <strong className="text-white">PS5 console rentals</strong> (starting at ₹949/day • confirm included games), and <strong className="text-white">PS5 + TV Combos</strong> (starting at ₹2,299/day). Extra delivery charges apply according to location.
               </p>
             </div>
             <Link href="/book" className="shrink-0">

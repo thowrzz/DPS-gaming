@@ -202,7 +202,7 @@ async function submitBingWebmaster(urls) {
 async function main() {
   const rootDir = path.join(__dirname, "..");
   const credsPath = path.join(rootDir, "gsc-credentials.json");
-  const sitemapPath = path.join(rootDir, "public", "sitemap.xml");
+  const sitemapPath = path.join(rootDir, ".next", "server", "app", "sitemap.xml.body");
 
   if (!fs.existsSync(credsPath)) {
     console.error("Credentials file not found at", credsPath);
@@ -214,7 +214,7 @@ async function main() {
 
   const sitemapXml = fs.readFileSync(sitemapPath, "utf8");
   const urls = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
-  console.log(`Loaded ${urls.length} URLs from public/sitemap.xml`);
+  console.log(`Loaded ${urls.length} URLs from the built app sitemap`);
 
   const gscToken = await getAccessToken(creds, [
     "https://www.googleapis.com/auth/webmasters",

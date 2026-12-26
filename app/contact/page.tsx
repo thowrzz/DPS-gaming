@@ -4,16 +4,16 @@ import { BookingCTA } from "@/components/sections/BookingCTA";
 import { SITE_CONFIG } from "@/constants/site";
 
 export const metadata = {
-  title: "Contact & Directions | DPS Gaming Hub Korani, Kerala",
+  title: "Contact DPS Gaming Hub | PS5 and TV Rental Enquiries",
   description:
-    "Get driving directions, Google Maps location, opening hours, and WhatsApp contact for DPS Gaming Hub located at Korani Junction between Attingal and Kazhakkoottam.",
+    "Contact DPS Gaming Hub for PS5 and TV rental enquiries in Trivandrum, Attingal and Varkala. The Korani lounge is opening soon.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/contact`,
   },
   openGraph: {
-    title: "Contact & Directions | DPS Gaming Hub Korani, Kerala",
+    title: "Contact DPS Gaming Hub | PS5 and TV Rental Enquiries",
     description:
-      "Get driving directions, Google Maps location, opening hours, and WhatsApp contact for DPS Gaming Hub located at Korani Junction between Attingal and Kazhakkoottam.",
+      "Contact DPS Gaming Hub for PS5 and TV rental enquiries in Trivandrum, Attingal and Varkala. The Korani lounge is opening soon.",
     url: `${SITE_CONFIG.url}/contact`,
     type: "website",
   },

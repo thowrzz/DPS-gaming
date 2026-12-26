@@ -22,7 +22,7 @@ export function ComingSoonSection() {
 
   return (
     <>
-      <section className="relative py-24 bg-[#0B1220] border-y border-white/10 overflow-hidden">
+      <section id="coming-soon" className="relative py-24 bg-[#0B1220] border-y border-white/10 overflow-hidden">
         {/* Soft Background Spotlight */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-[#2563EB]/15 blur-[120px] pointer-events-none rounded-full" />
 

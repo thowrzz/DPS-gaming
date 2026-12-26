@@ -26,14 +26,14 @@ export default function GamingPage() {
       {/* Gaming Hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-6">
         <BadgeTag variant="glow" icon={<Gamepad2 className="w-3.5 h-3.5 text-[#38BDF8]" />}>
-          PS5 Games Library • GTA 6 Available
+          PS5 Game Enquiries
         </BadgeTag>
         <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight">
-          GTA 6 &amp; 50+ PS5 Titles. <br />
+          PS5 Game Choices. <br />
           <span className="text-gradient-blue">Free Bundle + Premium Add-Ons.</span>
         </h1>
         <p className="text-[#CBD5E1] text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-          Every PS5 console rental (<strong className="text-white">starting at ₹949/day</strong>) includes a curated bundle of <strong className="text-white">limited free games</strong> (EA FC, eFootball, Tekken 8, GTA V, It Takes Two). Want <strong className="text-[#38BDF8]">Grand Theft Auto VI (GTA 6)</strong>, Spider-Man 2, or other blockbuster releases? Add any premium title for a small extra charge accordingly!
+          Every PS5 console rental (<strong className="text-white">starting at ₹949/day</strong>) includes a curated bundle of <strong className="text-white">limited free games</strong> (EA FC, eFootball, Tekken 8, GTA V, It Takes Two). Tell us your preferred games; we will confirm which titles are available and any additional charges.
         </p>
 
         {/* Transparent Policy Pill */}
@@ -44,7 +44,7 @@ export default function GamingPage() {
               <strong className="text-white block">How Our PS5 Game Pricing Works:</strong>
               <span className="text-[#94A3B8]">
                 • <strong className="text-[#22C55E]">Limited Free Games:</strong> Included free with every PS5 rental (starting at ₹949/day).<br />
-                • <strong className="text-[#38BDF8]">Premium Titles (GTA 6, etc.):</strong> Extra game charges apply accordingly per title/duration.
+                • <strong className="text-[#38BDF8]">Premium title enquiries:</strong> Extra game charges apply accordingly per title/duration.
               </span>
             </div>
           </div>
@@ -155,7 +155,7 @@ export default function GamingPage() {
             <Gamepad2 className="w-8 h-8 text-[#38BDF8]" />
             <h3 className="text-lg font-bold text-white">DualSense Edge Controllers</h3>
             <p className="text-xs text-[#94A3B8] leading-relaxed">
-              Pro wireless controllers with customizable back paddles, hair-trigger locks, and anti-slip rubber grips for GTA 6, EA FC &amp; Tekken 8.
+              Pro wireless controllers with customizable back paddles, hair-trigger locks, and anti-slip rubber grips for PS5 games.
             </p>
           </GlassCard>
 
