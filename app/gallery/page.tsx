@@ -7,14 +7,15 @@ import { SITE_CONFIG } from "@/constants/site";
 import { Camera, Sparkles } from "lucide-react";
 
 export const metadata = {
-  title: "Lounge Gallery & Visual Showcase | DPS Gaming Hub Korani",
+  robots: { index: false, follow: true },
+  title: "Planned Lounge Design Preview | DPS Gaming Hub",
   description:
     "Explore the high-resolution visual gallery of DPS Gaming Hub Korani. Luxury dark gaming interior, Ultra High-Definition displays, DualSense Edge controllers, and VIP recliners.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/gallery`,
   },
   openGraph: {
-    title: "Lounge Gallery & Visual Showcase | DPS Gaming Hub Korani",
+    title: "Planned Lounge Design Preview | DPS Gaming Hub",
     description:
       "Explore the high-resolution visual gallery of DPS Gaming Hub Korani. Luxury dark gaming interior, Ultra High-Definition displays, DualSense Edge controllers, and VIP recliners.",
     url: `${SITE_CONFIG.url}/gallery`,
@@ -24,7 +25,7 @@ export const metadata = {
 
 const GALLERY_IMAGES = [
   {
-    title: "Cinematic Lounge Interior",
+    title: "Planned Lounge Interior Concept",
     category: "Atmosphere",
     src: "/hero-bg.png",
     aspect: "col-span-2 row-span-2",

@@ -22,6 +22,7 @@ export const metadata = {
 export default function ContactPage() {
   return (
     <div className="pt-8 sm:pt-12 pb-20 bg-[#030712] space-y-16">
+      <h1 className="max-w-5xl mx-auto px-4 sm:px-6 text-center text-4xl sm:text-5xl font-black">Contact DPS Gaming Hub for Rental Enquiries</h1>
       <LocationMapSection />
       <BookingCTA />
     </div>

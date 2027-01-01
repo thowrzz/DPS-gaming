@@ -125,7 +125,7 @@ export default function TvRentalHubPage() {
         name: "How do I book a TV rental in Trivandrum?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Simply WhatsApp us with your rental date, location in Trivandrum, and rental duration. We confirm availability and delivery within 30 minutes.",
+          text: "Simply WhatsApp us with your rental date, location in Trivandrum, and rental duration. We confirm availability, delivery timing and total rental costs before booking.",
         },
       },
       {
@@ -409,7 +409,7 @@ export default function TvRentalHubPage() {
               { q: "Can I rent a TV for just 1 day in Trivandrum?", a: "Yes! 1-day TV rental is available at ₹1,499 + delivery charges. We deliver, set up, and pick up the TV on your chosen date." },
               { q: "Can I rent a TV for a wedding or birthday party?", a: "Absolutely. Our 43-inch Smart TV with tripod stand is perfect for weddings, birthday parties, and local functions. We deliver to event halls, homes, and venues across Trivandrum." },
               { q: "Is PS5 available with the TV rental?", a: "Yes! We offer a PS5 + TV combo package for gaming parties. WhatsApp us for combo pricing and availability." },
-              { q: "How do I book a TV rental in Trivandrum?", a: "WhatsApp us with your rental date, location, and duration. We confirm within 30 minutes and schedule delivery at a convenient time for you." },
+              { q: "How do I book a TV rental in Trivandrum?", a: "WhatsApp us with your rental date, location, and duration. We confirm availability and arrange delivery and pickup before booking." },
             ].map((faq, i) => (
               <GlassCard key={i} className="space-y-2">
                 <h3 className="text-sm sm:text-base font-bold text-white">{faq.q}</h3>
@@ -452,6 +452,7 @@ export default function TvRentalHubPage() {
           </GlassCard>
         </section>
 
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center"><Link href="/tv-rental-for-exhibitions-trivandrum" className="text-[#38BDF8] font-semibold hover:underline">Planning an exhibition or corporate demo? Read the compact display setup guide →</Link></div>
         <BookingCTA />
       </div>
     </>

@@ -3,8 +3,8 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Check, Clock, Gamepad2, Tv, Truck, MessageCircle, MapPin } from "lucide-react";
-import { PRICING_TIERS, RENTAL_TIERS, TV_RENTAL_TIERS, TV_RENTAL_NOTES } from "@/constants/pricing";
+import { Check, Clock, Tv, Truck, MessageCircle, MapPin } from "lucide-react";
+import { RENTAL_TIERS, TV_RENTAL_TIERS, TV_RENTAL_NOTES } from "@/constants/pricing";
 import { TV_LOCATION_PAGES } from "@/constants/tv-locations";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { MagneticButton } from "@/components/ui/MagneticButton";
@@ -12,14 +12,14 @@ import { BadgeTag } from "@/components/ui/BadgeTag";
 import { SITE_CONFIG } from "@/constants/site";
 
 export function PricingSection() {
-  const [activeTab, setActiveTab] = useState<"rental" | "lounge" | "tv">("rental");
+  const [activeTab, setActiveTab] = useState<"rental" | "tv">("rental");
 
   const getWhatsAppLink = (messageText?: string) => {
     const text = messageText || SITE_CONFIG.contact.whatsappMessage;
     return `https://wa.me/${SITE_CONFIG.contact.whatsappNumber}?text=${encodeURIComponent(text)}`;
   };
 
-  const displayedTiers = activeTab === "rental" ? RENTAL_TIERS : PRICING_TIERS;
+  const displayedTiers = RENTAL_TIERS;
 
   return (
     <section id="pricing" className="relative py-24 bg-[#030712] border-t border-white/5 overflow-hidden">
@@ -29,11 +29,11 @@ export function PricingSection() {
             TRANSPARENT &amp; HONEST PRICING
           </BadgeTag>
           <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Doorstep Rentals &amp; <br />
-            <span className="text-gradient-blue">Lounge Hourly Passes</span>
+            PS5 &amp; Smart TV <br />
+            <span className="text-gradient-blue">Rental Pricing</span>
           </h2>
           <p className="text-[#CBD5E1] text-base sm:text-lg">
-            Rent top-tier gaming hardware &amp; 43&quot; Smart TV delivered in Trivandrum, or visit our Korani lounge.
+            Compare PS5 console, 43-inch Smart TV and combo rental options. Confirm total charges and availability for your dates.
           </p>
 
           {/* Tab Switcher */}
@@ -62,18 +62,7 @@ export function PricingSection() {
               <Tv className="w-4 h-4" />
               📺 TV Rental Rates
             </button>
-            <button
-              id="tab-in-lounge-passes"
-              onClick={() => setActiveTab("lounge")}
-              className={`px-5 py-2.5 rounded-xl font-bold text-sm transition-all duration-300 flex items-center gap-2 ${
-                activeTab === "lounge"
-                  ? "bg-gradient-to-r from-[#2563EB] to-[#38BDF8] text-white shadow-lg"
-                  : "text-[#94A3B8] hover:text-white"
-              }`}
-            >
-              <Gamepad2 className="w-4 h-4" />
-              🎮 In-Lounge Passes
-            </button>
+
           </div>
         </div>
 
@@ -236,18 +225,7 @@ export function PricingSection() {
                         {tier.ctaText}
                       </MagneticButton>
                     </a>
-                  ) : (
-                    <Link href="/#coming-soon">
-                      <MagneticButton
-                        variant={tier.popular ? "primary" : "secondary"}
-                        size="sm"
-                        className="w-full justify-center"
-                      >
-                        <Gamepad2 className="w-4 h-4" />
-                        Lounge opening soon
-                      </MagneticButton>
-                    </Link>
-                  )}
+                  ) : null}
                 </div>
               </GlassCard>
             ))}

@@ -38,15 +38,15 @@ export async function generateMetadata({
   if (!pageData) return { title: "TV Rental | DPS Gaming Hub" };
 
   return {
-    title: pageData.metaTitle,
-    description: pageData.metaDescription,
+    title: `43-inch Smart TV Rental in ${pageData.cityName} | Events & Home`,
+    description: `Enquire about 43-inch Smart TV rental with stand in ${pageData.cityName}. Ask for date availability, setup, delivery and pickup charges.`,
     keywords: pageData.keywords,
     alternates: {
       canonical: `${SITE_CONFIG.url}/tv-rental/${pageData.slug}`,
     },
     openGraph: {
-      title: pageData.metaTitle,
-      description: pageData.metaDescription,
+      title: `43-inch Smart TV Rental in ${pageData.cityName} | Events & Home`,
+      description: `Enquire about 43-inch Smart TV rental with stand in ${pageData.cityName}. Ask for date availability, setup, delivery and pickup charges.`,
       url: `${SITE_CONFIG.url}/tv-rental/${pageData.slug}`,
       type: "website",
     },
@@ -90,10 +90,15 @@ export default async function TvRentalLocationPage({
     areaServed: { "@type": "Place", name: pageData.cityName },
   };
 
+  const rentalFAQs = [
+    { q: `What is the TV rental price in ${pageData.cityName}?`, a: "Published TV rental rates: ₹1,499/day for 1 day, ₹1,299/day for 2–4 days, ₹1,149/day for 5–9 days and ₹999/day for 10+ days. Confirm availability and total cost including delivery and pickup." },
+    { q: `How do I arrange delivery to ${pageData.cityName}?`, a: "Share your venue address, dates and setup requirements. Delivery and pickup charges and timing are confirmed by arrangement." },
+    { q: "Can I use the TV for an event or home gaming?", a: "Yes, ask about the 43-inch Smart TV with tripod stand for your venue, or a PS5 and TV combo. Confirm the equipment, HDMI inputs, games and controller count before booking." },
+  ];
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: pageData.faqs.map((faq) => ({
+    mainEntity: rentalFAQs.map((faq) => ({
       "@type": "Question",
       name: faq.q,
       acceptedAnswer: {
@@ -120,7 +125,7 @@ export default async function TvRentalLocationPage({
             {pageData.heroHeading}
           </h1>
           <p className="text-[#CBD5E1] text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-            {pageData.subheading}
+            43-inch Smart TV rental with tripod stand for events or home use in {pageData.cityName}. Confirm delivery, setup, pickup and availability for your exact location.
           </p>
           <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
             <a href={tvWhatsApp} target="_blank" rel="noopener noreferrer">
@@ -147,7 +152,7 @@ export default async function TvRentalLocationPage({
               <span className="text-gradient-blue">{pageData.cityName}</span>
             </h2>
             <p className="text-[#94A3B8] text-sm">
-              43-inch Smart TV rental — no hidden charges.
+              43-inch Smart TV rental. Ask for a complete quote with delivery and pickup.
             </p>
           </div>
 
@@ -250,8 +255,7 @@ export default async function TvRentalLocationPage({
             <p className="text-[#CBD5E1] max-w-xl mx-auto text-sm sm:text-base">
               Rent a PS5 console and a 43-inch Smart TV together for an unbeatable gaming
               experience at birthday parties, gaming events, and family get-togethers in{" "}
-              {pageData.cityName}. Includes 2 DualSense controllers, top games, TV stand,
-              and full setup.
+              {pageData.cityName}. Ask about available controllers, games, TV stand and setup.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <a href={comboWhatsApp} target="_blank" rel="noopener noreferrer">
@@ -283,14 +287,14 @@ export default async function TvRentalLocationPage({
               </div>
             </div>
             <p className="text-[#CBD5E1] text-sm sm:text-base leading-relaxed">
-              {pageData.contentStory}
+              For an event or home rental near {pageData.landmarks.slice(0, 3).join(", ")}, tell us your address, rental dates and room or venue access. Discuss your source device, stand placement and setup needs so we can confirm suitability before booking.
             </p>
 
             <div className="pt-4 border-t border-white/10">
               <h3 className="text-sm font-bold text-white mb-4 uppercase tracking-widest flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-[#38BDF8]" /> Delivery Coverage
               </h3>
-              <p className="text-sm text-[#94A3B8] mb-4">{pageData.deliveryNote}</p>
+              <p className="text-sm text-[#94A3B8] mb-4">Delivery and pickup are by arrangement. Share the location and preferred times for a complete quote.</p>
               <div className="flex flex-wrap gap-2">
                 {pageData.nearbyAreas.map((area) => (
                   <span
@@ -335,7 +339,7 @@ export default async function TvRentalLocationPage({
             </h2>
           </div>
           <div className="space-y-4">
-            {pageData.faqs.map((faq, i) => (
+            {rentalFAQs.map((faq, i) => (
               <GlassCard key={i} className="space-y-2">
                 <h3 className="text-base font-bold text-white">{faq.q}</h3>
                 <p className="text-sm text-[#94A3B8] leading-relaxed">{faq.a}</p>

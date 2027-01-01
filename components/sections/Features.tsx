@@ -4,11 +4,10 @@ import React from "react";
 import { motion } from "framer-motion";
 import {
   Tv,
-  Headphones,
-  Wifi,
-  Armchair,
-  Snowflake,
-  Trophy,
+    Truck,
+  Calendar,
+  MapPin,
+  Wrench,
   Users,
   Gamepad2,
   Clock,
@@ -20,12 +19,12 @@ const FEATURES_DATA = [
   {
     icon: Gamepad2,
     title: "PS5 Flagship Consoles",
-    description: "Every station features high-speed custom SSDs and ray-tracing performance.",
+    description: "Enquire about a PS5 console for gaming at home or your own event.",
   },
   {
     icon: Tv,
     title: "Ultra High-Definition Displays",
-    description: "Ultra-responsive high-definition display panels with Variable Refresh Rate (VRR) for zero input lag.",
+    description: "43-inch Smart TV rental with tripod stand for compact indoor setups.",
   },
   {
     icon: Clock,
@@ -33,29 +32,29 @@ const FEATURES_DATA = [
     description: "Send a rental enquiry online. Confirm delivery timing and equipment availability with our team.",
   },
   {
-    icon: Wifi,
+    icon: Truck,
     title: "Ultra Fast Internet",
     description: "Dedicated high-speed line delivering sub-5ms low ping for fluid online multiplayer battles.",
   },
   {
-    icon: Armchair,
+    icon: Calendar,
     title: "Executive Luxury Seating",
     description: "Ergonomic leather lounge recliners built for hours of intense gameplay in complete comfort.",
   },
   {
-    icon: Snowflake,
+    icon: MapPin,
     title: "Air Conditioned Lounge",
     description: "Climate-controlled ambient room temperature with clean air filtration and subtle scenting.",
   },
   {
-    icon: Trophy,
+    icon: Wrench,
     title: "Weekend Tournaments",
     description: "Regular esports championships for EA FC 24, Tekken 8, and COD with prize pools.",
   },
   {
     icon: Users,
-    title: "Thriving Tech Community",
-    description: "Connect with fellow console enthusiasts, college gamers, and Technopark professionals.",
+    title: "Home & Event Gaming",
+    description: "Choose a console-only rental or ask about a complete PS5 and TV combination.",
   },
 ];
 

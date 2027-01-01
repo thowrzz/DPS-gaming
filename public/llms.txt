@@ -27,7 +27,7 @@
 - [TV Rental Pallippuram](https://gaming.digitalproductsolutions.in/tv-rental/pallippuram) & [PS5 Rental Pallippuram](https://gaming.digitalproductsolutions.in/location/gaming-lounge-pallippuram)
 - [TV Rental Murukkumpuzha](https://gaming.digitalproductsolutions.in/tv-rental/murukkumpuzha) & [PS5 Rental Murukkumpuzha](https://gaming.digitalproductsolutions.in/location/gaming-lounge-murukkumpuzha)
 - [TV Rental Kaniyapuram](https://gaming.digitalproductsolutions.in/tv-rental/kaniyapuram) & [PS5 Rental Kaniyapuram](https://gaming.digitalproductsolutions.in/location/gaming-lounge-kaniyapuram)
-- [TV Rental Kazhakkoottam](https://gaming.digitalproductsolutions.in/tv-rental/kazhakkoottam) & [PS5 Lounge Kazhakkoottam](https://gaming.digitalproductsolutions.in/location/gaming-lounge-kazhakkoottam)
+- [TV Rental Kazhakkoottam](https://gaming.digitalproductsolutions.in/tv-rental/kazhakkoottam) & [PS5 Rental Kazhakkoottam](https://gaming.digitalproductsolutions.in/location/gaming-lounge-kazhakkoottam)
 - [TV Rental Kariavattom](https://gaming.digitalproductsolutions.in/tv-rental/kariavattom) & [PS5 Rental Kariavattom](https://gaming.digitalproductsolutions.in/location/gaming-lounge-kariavattom)
 - [TV Rental Sreekaryam](https://gaming.digitalproductsolutions.in/tv-rental/sreekaryam) & [PS5 Rental Sreekaryam](https://gaming.digitalproductsolutions.in/location/gaming-lounge-sreekaryam)
 - [TV Rental Ulloor](https://gaming.digitalproductsolutions.in/tv-rental/ulloor) & [PS5 Rental Ulloor](https://gaming.digitalproductsolutions.in/location/gaming-lounge-ulloor)
@@ -53,3 +53,7 @@
 - Instagram: https://www.instagram.com/dpsgaminghub/
 - Parent Company: Digital Product Solutions (https://digitalproductsolutions.in)
 - Location: DPS Gaming Hub, Korani Junction, NH66 Highway (Between Attingal and Kazhakkoottam), Thiruvananthapuram, Kerala 695104, India.
+
+## Rental planning guides
+- https://gaming.digitalproductsolutions.in/tv-rental-for-exhibitions-trivandrum
+- https://gaming.digitalproductsolutions.in/ps5-party-rental-trivandrum

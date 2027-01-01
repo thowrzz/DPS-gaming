@@ -526,7 +526,7 @@ Please confirm availability and exact delivery charge for ${deliveryLocation}!`;
 
 export default function BookPage() {
   return (
-    <Suspense fallback={<div className="text-center py-24 text-white">Loading booking calculator...</div>}>
+    <Suspense fallback={<div className="text-center py-24 px-6 text-white"><h1 className="text-4xl font-bold">PS5 and TV Rental Booking Enquiries</h1><p className="mt-4">Loading booking calculator...</p></div>}>
       <BookingFormContent />
     </Suspense>
   );

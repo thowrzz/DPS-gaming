@@ -38,9 +38,9 @@ export function RentalSection() {
   const premiumGames = GAMES_LIBRARY.filter((g) => g.pricingTier === "Premium Add-On");
 
   const deliveryPlaces: { label: string; href?: string }[] = [
-    { label: "Attingal (⚡ Express Hub)", href: "/tv-rental/attingal" },
+    { label: "Attingal & Korani", href: "/tv-rental/attingal" },
     { label: "Alamcode & Attingal Bypass", href: "/tv-rental/alamcode" },
-    { label: "Mangalapuram (5-Min Delivery)", href: "/tv-rental/mangalapuram" },
+    { label: "Mangalapuram", href: "/tv-rental/mangalapuram" },
     { label: "Thonnakkal & Technocity", href: "/tv-rental/thonnakkal" },
     { label: "Pallippuram & CRPF Camp", href: "/tv-rental/pallippuram" },
     { label: "Murukkumpuzha", href: "/tv-rental/murukkumpuzha" },
@@ -373,7 +373,7 @@ export function RentalSection() {
                 </h3>
 
                 <p className="text-[#CBD5E1] text-sm sm:text-base leading-relaxed">
-                  Already have a TV or monitor at home? Rent our <strong className="text-white">PlayStation 5 Console starting at ₹949/day</strong> delivered straight to your doorstep in Trivandrum. Every console is 100% sanitized, comes with DualSense wireless controller(s) and HDMI 2.1 cable kit, and includes a curated selection of <strong className="text-white">limited free games</strong>.
+                  Already have a TV or monitor at home? Rent our <strong className="text-white">PlayStation 5 Console starting at ₹949/day</strong> delivered straight to your doorstep in Trivandrum. Confirm the DualSense controller(s), HDMI cable kit, and selection of <strong className="text-white">limited free games</strong>.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -384,14 +384,14 @@ export function RentalSection() {
                     },
                     {
                       title: "✅ Limited Free Games Included",
-                      desc: "Play EA SPORTS FC (FIFA), eFootball, Tekken 8, GTA V & It Takes Two at no extra game cost.",
+                      desc: "Ask whether EA SPORTS FC, eFootball, Tekken 8, GTA V or It Takes Two are included for your dates.",
                     },
                     {
                       title: "Game options by enquiry",
                       desc: "Confirm available titles and any extra game charges before booking.",
                     },
                     {
-                      title: "🚚 Express Doorstep Delivery",
+                      title: "🚚 Doorstep Delivery by Arrangement",
                       desc: "Delivered across Attingal, Kazhakkoottam, Technopark, Varkala & Trivandrum (delivery charges apply by location).",
                     },
                   ].map((item) => (

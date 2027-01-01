@@ -8,7 +8,7 @@ export interface FAQItem {
 export const FAQS_LIST: FAQItem[] = [
   {
     id: "faq-gta6-games-policy",
-    question: "Is titles subject to availability, and are all PS5 games free with the rental?",
+    question: "Are PS5 games subject to availability, and are all games included?",
     answer:
       "Ask about title availability before booking. The team can confirm included games and any premium game charges for your dates.",
     category: "Hardware & Displays",
@@ -24,7 +24,7 @@ export const FAQS_LIST: FAQItem[] = [
     id: "faq-delivery-charges-location",
     question: "Are there extra delivery charges based on location?",
     answer:
-      "We offer free doorstep delivery within our immediate Korani and Attingal hub zone. For other areas across Thiruvananthapuram (such as Kazhakkoottam, Varkala, Pothencode, Nedumangad, Thiruvallam, Thirumala, Sreekaryam, Ulloor, Parippally, or Kattakada), an extra delivery and pickup charge applies according to your exact location and distance.",
+      "Delivery and pickup charges depend on your exact location and dates. Ask for a complete quote before booking.",
     category: "Location & Access",
   },
   {
@@ -59,7 +59,7 @@ export const FAQS_LIST: FAQItem[] = [
     id: "faq-displays",
     question: "What display technology and controllers do you provide?",
     answer:
-      "Every gaming station features high-grade Ultra High-Definition HDR displays supporting Variable Refresh Rate (VRR). Gamers play on PlayStation 5 consoles using DualSense and DualSense Edge wireless controllers.",
+      "Ask about the PS5 console, DualSense controller, HDMI kit and 43-inch Smart TV with tripod stand. Confirm quantities, model and compatibility before booking.",
     category: "Hardware & Displays",
   },
   {

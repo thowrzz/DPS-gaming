@@ -9,16 +9,16 @@ import { SITE_CONFIG } from "@/constants/site";
 import { BookOpen, Clock, ArrowRight } from "lucide-react";
 
 export const metadata = {
-  title: "DPS Gaming Journal & SEO Blog | PS5 Lounge Trivandrum",
+  title: "PS5 and TV Rental Guides in Trivandrum",
   description:
-    "Read guides on best PS5 games, high-definition display optimizations, esports tournament tips, and gaming lounge reviews near Attingal & Technopark.",
+    "Practical rental guides for PS5 gaming at home, game selection, TV setup and planning events near Attingal and Technopark.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/blog`,
   },
   openGraph: {
-    title: "DPS Gaming Journal & SEO Blog | PS5 Lounge Trivandrum",
+    title: "PS5 and TV Rental Guides in Trivandrum",
     description:
-      "Read guides on best PS5 games, high-definition display optimizations, esports tournament tips, and gaming lounge reviews near Attingal & Technopark.",
+      "Practical rental guides for PS5 gaming at home, game selection, TV setup and planning events near Attingal and Technopark.",
     url: `${SITE_CONFIG.url}/blog`,
     type: "website",
   },
@@ -32,7 +32,7 @@ export default function BlogHubPage() {
           Official Gaming Journal
         </BadgeTag>
         <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight">
-          Articles, Guides & <span className="text-gradient-blue">Local Culture</span>
+          Rental Planning &amp; <span className="text-gradient-blue">Game Guides</span>
         </h1>
         <p className="text-[#CBD5E1] text-base sm:text-lg max-w-2xl mx-auto">
           Insights on console technology, competitive strategy, and gaming culture in Kerala.

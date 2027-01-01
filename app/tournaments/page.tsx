@@ -7,6 +7,7 @@ import { SITE_CONFIG } from "@/constants/site";
 import { Trophy, Award, ShieldCheck, Flame, Bell } from "lucide-react";
 
 export const metadata = {
+  robots: { index: false, follow: true },
   title: "Tournaments Coming Soon | DPS Gaming Hub Korani, Kerala",
   description:
     "Official PS5 esports tournaments for EA FC 24, Tekken 8, and Call of Duty are coming soon at DPS Gaming Hub Korani. Sign up for early registration notifications.",

@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   domain: "gaming.digitalproductsolutions.in",
   url: "https://gaming.digitalproductsolutions.in",
   launchStatus: "🚀 NOW RENTING PS5 & 43\" SMART TV",
-  expectedLaunch: "Doorstep Delivery in Trivandrum & Korani Lounge",
+  expectedLaunch: "Doorstep Rental Enquiries in Trivandrum",
   lastUpdated: "2026-11-27",
   googleSiteVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION,
   metaTitle: "PS5 & TV Rental Trivandrum | DPS Gaming Hub",
@@ -63,5 +63,5 @@ export const SITE_CONFIG = {
   openingHours: [
     { days: "Monday - Sunday", hours: "Online rental enquiries; delivery by arrangement. Korani lounge opening soon." },
   ],
-  pricingStart: "₹89/hr (Lounge) | ₹949/day (PS5 Rental) | ₹1,499/day (TV 1-Day) | ₹999/day (TV 10+ Days)",
+  pricingStart: "₹949/day (PS5 Rental) | ₹1,499/day (TV 1-Day) | ₹999/day (TV 10+ Days)",
 };

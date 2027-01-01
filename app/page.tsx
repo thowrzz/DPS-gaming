@@ -3,10 +3,7 @@ import { Hero } from "@/components/sections/Hero";
 import { RentalSection } from "@/components/sections/RentalSection";
 import { ComingSoonSection } from "@/components/sections/ComingSoonSection";
 import { Features } from "@/components/sections/Features";
-import { ExperienceSection } from "@/components/sections/ExperienceSection";
 import { PricingSection } from "@/components/sections/PricingSection";
-import { MembershipSection } from "@/components/sections/MembershipSection";
-import { TournamentsSection } from "@/components/sections/TournamentsSection";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
 import { FAQSection } from "@/components/sections/FAQSection";
 import { LocationMapSection } from "@/components/sections/LocationMapSection";
@@ -34,16 +31,13 @@ export default function Home() {
       <Features />
 
       {/* Experience Section */}
-      <ExperienceSection />
 
       {/* Pricing Section (Rentals & In-Lounge Passes) */}
       <PricingSection />
 
       {/* Membership Tiers Section */}
-      <MembershipSection />
 
       {/* Esports Tournaments Section */}
-      <TournamentsSection />
 
       {/* Community Testimonials */}
       <TestimonialsSection />

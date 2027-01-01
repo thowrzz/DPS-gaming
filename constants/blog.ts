@@ -22,106 +22,42 @@ export const BLOG_POSTS: BlogPost[] = [
     author: "DPS Gaming Hub",
     keywords: ["PS5 Rental Trivandrum", "PS5 Rental Attingal", "PS5 TV Combo Varkala"],
     image: "/ps5-controller.png",
-    content: `
-# PS5 Rental Trivandrum: Game Choices and TV Combo Guide
-
-Choose a PS5 console rental for gaming at home or an event in Thiruvananthapuram, Attingal, Kazhakkoottam or Varkala.
-
-### Confirm your games and equipment
-Tell us your preferred games and number of players. Availability and any premium charges must be confirmed for your dates; a specific game is not guaranteed.
-
-### Add a TV if you need a display
-Ask about the 43-inch Smart TV rental with tripod stand, or a PS5 and TV combo.
-
-### Arrange delivery and pickup
-Share your location and dates so the team can confirm equipment, delivery charges and availability before booking.
-
-[Send a rental enquiry](/book).
-`,
+    content: `<p>Choose a PS5 console rental for gaming at home or an event in Thiruvananthapuram, Attingal, Kazhakkoottam or Varkala.</p><h2>Confirm your games and equipment</h2><p>Tell us your preferred games and number of players. Availability and any premium charges must be confirmed for your dates; a specific game is not guaranteed.</p><h2>Add a TV if you need a display</h2><p>Ask about the 43-inch Smart TV rental with tripod stand, or a PS5 and TV combo.</p><h2>Arrange delivery and pickup</h2><p>Share your location and dates so the team can confirm equipment, delivery charges and availability before booking.</p><p><a href="/book">Send a rental enquiry</a>.</p>`,
   },
   {
     slug: "best-ps5-games-in-kerala",
-    title: "Top 8 Must-Play PS5 Games at DPS Gaming Hub Kerala in 2026",
-    excerpt: "From high frame-rate matches in EA FC 24 and eFootball to the visceral haptics of Tekken 8, explore the ultimate game lineup in Trivandrum.",
-    date: "August 2026",
-    readTime: "5 min read",
+    title: "Choosing PS5 Games for a Rental in Kerala",
+    excerpt: "Choose games for local multiplayer, family gatherings and home gaming. Confirm title availability and any premium charges before booking.",
+    date: "Updated January 2027",
+    readTime: "3 min read",
     category: "Game Guides",
-    author: "DPS Gaming Staff",
-    keywords: ["Best PS5 Games Kerala", "EA FC 24 Trivandrum", "Tekken 8 Kerala", "PS5 Multiplayer Games"],
-    image: "/games/gtav.png",
-    content: `
-# Top 8 Must-Play PS5 Games at DPS Gaming Hub Kerala
-
-When stepping into a luxury PS5 lounge equipped with Ultra High-Definition displays and DualSense Edge controllers, not all games are created equal. Some titles truly shine when paired with flagship display hardware and tactile haptic feedback.
-
-Here is our curated list of the top games to experience at **DPS Gaming Hub** in Korani, between Attingal and Kazhakkoottam.
-
----
-
-### 1. FIFA / EA SPORTS FC 24 (Smooth Performance)
-Football gaming in Kerala is a lifestyle. On our Ultra High-Definition setups, EA FC 24 runs with fluid motion responsiveness, making precision pass timing and tactical defense feel instantaneous.
-
-### 2. Tekken 8 (Unreal Engine 5 Fighting Mastery)
-With zero input latency on wired DualSense controllers, Tekken 8 delivers bone-crunching combos and 60FPS lock essential for competitive fighting tournaments.
-
-### 3. Gran Turismo 7 (Adaptive Trigger Simulation)
-Experience real gear shifting and braking pressure through adaptive triggers while racing around Nürburgring in Ray-Tracing mode.
-
-### 4. Marvel's Spider-Man 2
-Traverse New York City with zero loading screen delays using PS5's high-speed custom SSD.
-
-### 5. God of War Ragnarök
-Immerse yourself in Kratos' journey enhanced by 3D Spatial Audio headsets and deep bass resonance in our acoustic lounge.
-
----
-
-## Visit DPS Gaming Hub
-Book your gaming session today at Korani, between Attingal and Kazhakkoottam.
-`,
+    author: "DPS Gaming Hub",
+    keywords: ["PS5 rental games Kerala", "local multiplayer PS5 games", "PS5 rental Trivandrum"],
+    image: "/ps5-controller.png",
+    content: `<h2>Choose games for your group</h2><p>For a home gaming session, decide whether you prefer one-on-one football or fighting games, co-op play, or a single-player adventure. Check each game's supported local player count and age rating.</p><h2>Confirm the titles before booking</h2><p>Some rental games may be included and others may have additional charges. Ask about title availability, controller count and whether internet or a game account is required. A specific title or controller model is not guaranteed.</p><h2>Plan your display</h2><p>Use a compatible TV with HDMI or enquire about the PS5 and 43-inch Smart TV combo with tripod stand. Confirm equipment and delivery arrangements for your dates.</p><p><a href="/gaming">View game choices</a> · <a href="/rentals">Compare rentals</a></p>`,
   },
   {
     slug: "gaming-lounge-near-attingal-guide",
-    title: "Why DPS Gaming Hub is Attingal's Premier Destination for Gamers",
-    excerpt: "Discover how Korani Junction became the epicenter for console enthusiasts, college students, and tech professionals from Attingal.",
-    date: "August 2026",
-    readTime: "4 min read",
-    category: "Local SEO & Culture",
-    author: "Digital Product Solutions",
-    keywords: ["Gaming Lounge near Attingal", "Console Gaming Attingal", "Trivandrum Hangouts", "Attingal PS5 Lounge"],
-    image: "https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?q=80&w=1200&auto=format&fit=crop",
-    content: `
-# Why DPS Gaming Hub is Attingal's Premier Destination for Gamers
-
-Located just 5 minutes from Attingal KSRTC station, DPS Gaming Hub was built with a singular vision: to bring Apple-grade design standards to console gaming in Kerala.
-
-## What Makes Us Different?
-
-- **No Overloaded Cyberpunk Clichés**: Clean, sleek, acoustic dark rooms built for comfort.
-- **Ultra High-Definition Displays**: Zero motion blur during fast-paced multiplayer duels.
-- **Comfortable Seating**: Executive leather recliners designed for long gaming sessions.
-- **Complimentary Parking**: Highway frontage with direct parking for cars and bikes.
-
-Visit us at Korani Junction today!
-`,
+    title: "PS5 Rental Near Attingal: How to Arrange Home Gaming",
+    excerpt: "Plan a console-only or PS5 with TV rental near Attingal and Korani. Confirm delivery, game options and total rental costs.",
+    date: "Updated January 2027",
+    readTime: "3 min read",
+    category: "Local Rental Guides",
+    author: "DPS Gaming Hub",
+    keywords: ["PS5 rental Attingal", "rent PlayStation near Attingal", "PS5 TV combo Korani"],
+    image: "/ps5-controller.png",
+    content: `<h2>Rent at your own venue</h2><p>DPS Gaming Hub is based near Korani Junction between Attingal and Kazhakkoottam. The planned gaming lounge is not open for visits. You can enquire about equipment rental for home gaming or an event instead.</p><h2>Choose equipment</h2><p>If your home already has a suitable HDMI TV, ask about a console-only rental. For a complete setup, ask about the PS5 and a 43-inch Smart TV with tripod stand. Confirm available games and controllers.</p><h2>Delivery and pickup</h2><p>Provide your address, dates and preferred setup time. Ask for the total rental quote with delivery and pickup charges, and confirm appropriate payment and security requirements before booking.</p><p><a href="/location/gaming-lounge-attingal">Attingal rental service area</a> · <a href="/pricing">Compare pricing</a></p>`,
   },
   {
     slug: "things-to-do-in-trivandrum-with-friends",
-    title: "Best Weekend Activities for Friends near Kazhakkoottam & Technopark",
-    excerpt: "Looking for fun weekend plans around Technopark and Kazhakkoottam? Experience high-stakes multiplayer gaming at DPS Lounge.",
-    date: "August 2026",
-    readTime: "4 min read",
-    category: "Lifestyle",
-    author: "DPS Editorial",
-    keywords: ["Things to do in Trivandrum", "Weekend Hangout Kazhakkoottam", "Technopark Weekend Activity"],
-    image: "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop",
-    content: `
-# Best Weekend Activities for Friends near Kazhakkoottam & Technopark
-
-After a demanding work week in Technopark, gathering friends for a multiplayer gaming session is one of the best ways to decompress.
-
-At DPS Gaming Hub in Korani (between Attingal and Kazhakkoottam), we host 2v2 EA FC 24 showdowns, 4-player co-op adventures, and late night sessions until 1:00 AM.
-
-Reserve your squad station online today!
-`,
+    title: "Weekend Gaming at Home near Kazhakkoottam & Technopark",
+    excerpt: "Plan a local multiplayer gaming night at your own venue in Trivandrum. Compare console-only and PS5 plus TV rentals.",
+    date: "Updated January 2027",
+    readTime: "3 min read",
+    category: "Home Gaming",
+    author: "DPS Gaming Hub",
+    keywords: ["weekend PS5 rental Trivandrum", "home gaming Kazhakkoottam", "gaming party Technopark"],
+    image: "/ps5-controller.png",
+    content: `<h2>A weekend gaming plan</h2><p>Choose a home or private venue, then decide the games and how many users can play per round. For larger groups, arrange rotations and allow space for the equipment.</p><h2>Equipment and game checks</h2><p>Confirm console availability, controller count and compatible display. If your venue has no TV, ask about the console plus 43-inch Smart TV combo. Choose games with local multiplayer support and confirm included titles.</p><h2>Arrange dates and transport</h2><p>For a venue around Kazhakkoottam or Technopark, send the exact address, rental dates and pickup preferences. Ask for current charges and availability. The gaming lounge is not open for visits.</p><p><a href="/ps5-party-rental-trivandrum">Plan your PS5 party rental</a> · <a href="/book">Rental calculator</a></p>`,
   },
 ];

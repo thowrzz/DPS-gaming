@@ -14,10 +14,6 @@ export const MAIN_NAV_ITEMS: NavItem[] = [
   { label: "Book Now", href: "/book", badge: "Hot", priority: "primary" },
   { label: "FAQ", href: "/faq", priority: "primary" },
   { label: "Contact", href: "/contact", priority: "primary" },
-  { label: "Membership", href: "/membership", priority: "secondary" },
-  { label: "Tournaments", href: "/tournaments", priority: "secondary" },
-  { label: "Gallery", href: "/gallery", priority: "secondary" },
-  { label: "Reviews", href: "/reviews", priority: "secondary" },
   { label: "Blog", href: "/blog", priority: "secondary" },
   { label: "About", href: "/about", priority: "secondary" },
 ];
@@ -36,22 +32,20 @@ export const FOOTER_SECTIONS = [
     ],
   },
   {
-    title: "Plans & Lounge Pass",
+    title: "Rental Planning",
     links: [
-      { label: "Hourly Passes (from ₹89/hr)", href: "/pricing" },
-      { label: "Night Gaming Session", href: "/pricing#night-pass" },
-      { label: "Membership Clubs", href: "/membership" },
-      { label: "Student Discount", href: "/pricing#student" },
-      { label: "Birthday Party Package", href: "/pricing#parties" },
+      { label: "Rental pricing", href: "/pricing" },
+      { label: "TV for exhibitor demos", href: "/tv-rental-for-exhibitions-trivandrum" },
+      { label: "PS5 birthday & house parties", href: "/ps5-party-rental-trivandrum" },
+      { label: "Rental guides", href: "/blog" },
     ],
   },
   {
-    title: "Esports & Community",
+    title: "About & Enquiries",
     links: [
-      { label: "EA FC 24 Tournaments", href: "/tournaments" },
-      { label: "Tekken 8 Championship", href: "/tournaments#tekken" },
-      { label: "Community Leaderboard", href: "/tournaments#leaderboard" },
-      { label: "Weekend Gaming Events", href: "/tournaments#weekend" },
+      { label: "Rental FAQs", href: "/faq" },
+      { label: "About DPS Gaming Hub", href: "/about" },
+      { label: "Contact", href: "/contact" },
     ],
   },
   {

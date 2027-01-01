@@ -54,7 +54,7 @@ export const TV_RENTAL_NOTES = [
   },
   {
     label: "Location-Based Delivery",
-    value: "Free doorstep delivery in select nearby hubs around Korani/Attingal. For other places across Trivandrum, an extra delivery & pickup charge applies according to your location and distance.",
+    value: "Delivery and pickup charges depend on the location. Confirm the full quote and any local delivery benefit before booking.",
   },
   {
     label: "Games & Add-On Policy (PS5)",
@@ -80,7 +80,7 @@ export const RENTAL_TIERS: PricingTier[] = [
       "Extra Charges Apply for Select Premium Games",
       "Doorstep Delivery Across Trivandrum (Delivery charges apply by location)",
       "DualSense Wireless Controller & High-Speed HDMI Cable Kit",
-      "Well Maintained, 100% Tested & Sanitized Console",
+      "Confirm equipment and setup before booking",
       "WhatsApp rental enquiries",
     ],
     ctaText: "Book PS5 Rental",

@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { RentalSection } from "@/components/sections/RentalSection";
@@ -75,6 +76,7 @@ export default function RentalsPage() {
       <Hero />
       <RentalSection />
       <PricingSection />
+      <div className="p-6 text-center"><Link href="/ps5-party-rental-trivandrum" className="text-[#38BDF8] font-semibold hover:underline">Planning a birthday or house party? Explore the PS5 party rental guide →</Link></div>
       <FAQSection />
       <LocationMapSection />
     </div>

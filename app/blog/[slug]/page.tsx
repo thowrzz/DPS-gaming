@@ -69,8 +69,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         url: `${SITE_CONFIG.url}/logo-circle.jpg`,
       },
     },
-    datePublished: "2026-08-01",
-    dateModified: SITE_CONFIG.lastUpdated,
+    datePublished: post.date === "November 2026" ? "2026-11-01" : "2026-08-01",
+    dateModified: post.date.startsWith("Updated January") ? "2027-01-01" : SITE_CONFIG.lastUpdated,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `${SITE_CONFIG.url}/blog/${post.slug}`,
@@ -118,8 +118,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Image src={post.image} alt={post.title} fill className="object-cover" />
         </div>
 
-        <GlassCard className="p-8 sm:p-12 space-y-6 prose prose-invert max-w-none text-[#CBD5E1] text-sm sm:text-base leading-relaxed">
-          <div dangerouslySetInnerHTML={{ __html: post.content.replace(/\n/g, "<br/>") }} />
+        <GlassCard className="p-8 sm:p-12 space-y-6 prose prose-invert max-w-none text-[#CBD5E1] text-sm sm:text-base leading-relaxed [&_h2]:font-bold [&_h2]:text-xl [&_h2]:text-white [&_h2]:mt-6 [&_p]:mt-3 [&_a]:underline [&_a]:text-[#38BDF8]">
+          <div dangerouslySetInnerHTML={{ __html: post.content }} />
         </GlassCard>
       </div>
 

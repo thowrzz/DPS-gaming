@@ -6,16 +6,17 @@ import { SITE_CONFIG } from "@/constants/site";
 import { Star } from "lucide-react";
 
 export const metadata = {
-  title: "Gamer Reviews & Google Ratings | DPS Gaming Hub Korani",
+  robots: { index: false, follow: true },
+  title: "Rental Planning & Feedback",
   description:
-    "Read verified reviews from console gamers, event organizers, college students, and Technopark software engineers about DPS Gaming Hub in Korani, Kerala.",
+    "Contact DPS Gaming Hub about your rental experience or ask about equipment, availability and delivery.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/reviews`,
   },
   openGraph: {
-    title: "Gamer Reviews & Google Ratings | DPS Gaming Hub Korani",
+    title: "Rental Planning & Feedback",
     description:
-      "Read verified reviews from console gamers, event organizers, college students, and Technopark software engineers about DPS Gaming Hub in Korani, Kerala.",
+      "Contact DPS Gaming Hub about your rental experience or ask about equipment, availability and delivery.",
     url: `${SITE_CONFIG.url}/reviews`,
     type: "website",
   },
@@ -26,14 +27,14 @@ export default function ReviewsPage() {
     <div className="pt-10 sm:pt-14 pb-20 bg-[#030712] space-y-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center space-y-4">
         <BadgeTag variant="glow" icon={<Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />}>
-          Verified Community Ratings
+          Rental Enquiries & Feedback
         </BadgeTag>
         <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight">
-          What Gamers Say <br />
-          <span className="text-gradient-blue">About DPS Lounge</span>
+          Rental Planning <br />
+          <span className="text-gradient-blue">And Feedback</span>
         </h1>
         <p className="text-[#CBD5E1] text-base sm:text-lg max-w-2xl mx-auto">
-          Rated 4.9/5 stars across Google Business reviews for display latency, cleanliness, seating comfort, and hospitality.
+          Contact the team to share feedback about your rental or discuss a new booking.
         </p>
       </div>
 
